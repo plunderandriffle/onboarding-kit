@@ -15,6 +15,16 @@ only as deep as that Space needs.
   Vercel Board, no Mission Control, no /build prompt. Scoped setups are
   a front door INTO the ecosystem — P&R arrives after the first win,
   never as a gate before it.
+  **One named exception — Thank You Engine (Dave, 2026-12-03):**
+  scoped **plus bridge-lite**. Its prompt is delivered with a bridge
+  code and opens with a single bridge connect used for exactly three
+  things: the attribution snapshot (who referred the member), the
+  thanks.io signup-link resolution from the referrer's record, and
+  the member's own affiliate-code save. Still no unlocks, no Agent37,
+  no Mission Control, no /build prompt, no BYOK spend — the connect
+  exists because a cold download of the public kit cannot resolve
+  the signup link, and an unattributed signup cannot be fixed
+  afterward. See entry 1.
 - **`full`** — the Space is part of the Super Muse route. The handover
   is the Day-0 Handover Packet
   (`~/workspace/onboarding-playbook/DAY0-HANDOVER-PACKET.md`), which runs
@@ -53,8 +63,9 @@ checked server-side, is the gate.
 - **Repo URL:** https://github.com/plunderandriffle/thank-you-engine-kit
   — **created 2026-12-03** (space-to-git-to-whop run, Dave's tap):
   PUBLIC (instructions-only kit, inert without a member's own
-  thanks.io account / Muse; the S2 visibility rule), kit **v1.0.0**,
-  pinned commit `a9bc898fff258f4c7512257e10f8e751fb47b4f7`. Verified
+  thanks.io account / Muse; the S2 visibility rule), kit **v1.0.1**,
+  pinned commit `5922751e6ef4e4fdcc56afb54839a80a7b33b306`
+  (v1.0.0 was `a9bc898fff258f4c7512257e10f8e751fb47b4f7`). Verified
   live 2026-12-03 from the anonymous side: repo page 200 + visibility
   `public`, README raw fetch at the pin 200 with bytes matching the
   local original, MANIFEST.json re-verified against the live repo
@@ -75,10 +86,19 @@ checked server-side, is the gate.
   2. The member's own customer list — CSV/spreadsheet, a list inside
      another tool, or names they dictate. Their Muse connects/imports
      and cleans it.
-  3. The member's own Thanks.io account (their signup, their hands on
+  3. The member's own Thanks.io account (their signup **through the
+     link resolved from the referrer's record** — ladder in the
+     bridge-lite note below and in Giver fill-ins; their hands on
      every password and payment), connected so their Muse can prepare
-     orders in it.
-  Nothing else. No P&R connection of any kind.
+     orders in it. After signup their Muse saves the member's OWN
+     thanks.io code on their own record, read back — joining ≠ owning.
+  Nothing else — **except bridge-lite (Dave, 2026-12-03 09:55,
+  superseding the older "no P&R connection" line):** the member
+  arrives through a prompt carrying a bridge code (the gift invite
+  carries the inviter), so their Muse can resolve the INVITER's
+  thanks.io link for the signup, snapshot the attribution, and save
+  the member's own thanks.io code after signup. Still NO BYOK spend,
+  NO Mission Control requirement, NO full onboarding route.
 - **First proof (day-0 win):** the first batch — drafts for real
   customers shown to the member with the exact total, approved by their
   tap, ordered in their Thanks.io account, and the order state read
@@ -87,9 +107,13 @@ checked server-side, is the gate.
   takes more credits in their account). **No-upgrade allowance: the
   member's first 50 sends** — Muse-side drafting/list/search work
   on their own Muse, never gated, never pitched (Dave, 2026-12-03).
-- **Giver fill-ins:** the giver's own Muse invite code; the giver's own
-  saved Thanks.io signup link (step `thanksio` on their record — or the
-  plain fallback "sign up at thanks.io"). Nothing else.
+- **Giver fill-ins:** the giver's own Muse invite code — and that is
+  the only fill-in (REFERRAL CHAIN, Dave 2026-12-03 09:52): the
+  thanks.io signup link is NEVER filled in or handed over as a raw
+  link; the member's Muse resolves the inviter's saved thanks.io
+  link from the inviter's record at signup time (no referrer → admin
+  default; inviter with no saved link → honest gap, member chooses,
+  never a silent substitution).
 - **Hard boundary (RELAXED — Dave, 2026-12-03):** the Grow / Find New
   Customers side stays locked server-side until the member joins the
   P&R ecosystem, but the lock is NEVER pitched during onboarding: the
@@ -136,6 +160,16 @@ checked server-side, is the gate.
   `~/workspace/thank-you-engine/GIT-KIT-RUN-2026-12-03.md`. A
   fresh-account rebuild from the kit alone has NOT yet run — that leg
   is Unverified, and the kit README labels it so.
+- **Verified (v1.0.1, 2026-12-03):** the referral-chain + bridge-code
+  gate release — kit v1.0.1 at pin
+  `5922751e6ef4e4fdcc56afb54839a80a7b33b306`, read back anonymously:
+  repo 200 + `public`, README at the pin byte-identical, live manifest
+  re-verified **17/17**, S2 secret scan zero real hits before the push
+  (incl. the `dashboard.thanks.io/r/` literal pattern and Dave's
+  invite-code pattern), filtered AgentShield PASS. The paste-in
+  `<<YOUR THANKS.IO SIGNUP LINK>>` fill-in is removed from the scoped
+  prompt (both canonical copies, kept byte-identical). Run report:
+  `~/workspace/thank-you-engine/KIT-V101-RUN-2026-12-03.md`.
 
 ## 2. Super Muse Studios
 
@@ -192,16 +226,71 @@ checked server-side, is the gate.
 - **Giver fill-ins:** the packet's own fill-in card.
 - **Verified:** 2026-12-02 — kit page HTTP 200 (curl + crawl-first fetch
   this run, full file list read); kit-model decision from `~/MEMORY.md`.
+- **KEYLESS-USER WARNING (added 2026-12-03, KEY-GATE audit):**
+  Mission Control 2 is a **full route — a P&R bridge key is
+  required** (the kit is inert without the member's own bridge key,
+  and every panel value reads through that connection). **Keyless
+  scoped users (e.g. a Thank You Engine Send or SEO Lite member who
+  has not yet had their first win) must NOT be sent here** — they
+  will stall at the connect step. Mission Control arrives after the
+  first win, as a graduation step, never as a Day-0 door. (Labelling
+  inside the Space UI itself is a separate deploy, not yet done.)
+
+## 4. SEO Lite
+
+- **Onboarding depth:** `scoped`
+- **Kit page URL:** none — free kit, no catalog/kit page (decided in
+  the 2026-12-03 build run: free Spaces get no Whop product and no
+  kit page in this pipeline pass).
+- **Repo URL:** https://github.com/plunderandriffle/seo-lite-kit
+  — **created 2026-12-03** (Git Agent run, Dave's tap): PUBLIC
+  (inert rule: instructions + a stdlib-only scanner; no keys, no
+  P&R call, no credits — it runs entirely inside the member's own
+  Muse), kit **v1.0.0**, pinned commit
+  `36051797c942b5c93cf325645f607ff0c1a6bbc2`. Verified live
+  2026-12-03 from the anonymous side: repo page 200 + visibility
+  `public`, raw README at the pin byte-identical to the local
+  original, MANIFEST.json re-verified against the live repo
+  **8/8** (sha256 + bytes), secret scan + filtered AgentShield
+  clean before push. Recorded on the P&R record via
+  `save_affiliate_link` (step `custom_seo_lite_kit_repo`,
+  `list_my_offers` read-back confirmed).
+- **Prompt variant:** scoped —
+  `SEO-LITE-SCOPED-PROMPT.md` inside the kit repo (the member pastes
+  it into their own Muse; it runs entirely there).
+- **Required connections (this Space only):** Muse itself — and
+  nothing else. No P&R key, no bridge, no Mission Control, no
+  account, no credits. The scanner fetches public web pages only.
+- **First proof (day-0 win):** the audit itself — the member's Muse
+  runs the bundled seo-gaps scanner twice on the one confirmed site
+  and hands back the tier-labelled report (`live_confirmed` facts
+  vs `replay_stable` reproduced signals) plus the +14/+30-day
+  retest contract. Proof run at build time (2026-12-03, on
+  plunderandriffle.com, from the assembled kit): run 1 = 81/B,
+  11 findings; run 2 = 82/B, 10 findings — 10/11 codes reproduced;
+  the one difference was the timing-derived `slow-ttfb`, exactly
+  the flap the tier rules exist for.
+- **Giver fill-ins:** none. The repo link + pin is the whole handover.
+- **Hard boundary:** SEO Lite never mentions the hosted SEO Audit
+  Stage beyond one closing line in the scoped prompt, never edits
+  the member's site, and never publishes/sends a report without the
+  member's approval. Fresh-account rebuild from the kit is
+  **Unverified** (desk-checked only at build time).
 
 ---
 
 ## Not yet registered (named so the helper never improvises)
 
-- **SEO Audit Stage** — a live, offerable Space (Whop $19 one-time for
-  the replication kit/app; audits themselves free), but no kit page on
-  the live kits index and no kit repo was verified in the 2026-12-02
-  run, and Dave has not named its onboarding shape. It enters this
-  registry when its kit/repo link verifies live or Dave names the shape.
+- **SEO Audit Stage (hosted)** — **P&R-KEY-REQUIRED / graduation-only,
+  never a Day-0 door** (KEY-GATE audit, Dave 2026-12-03): audits run
+  as a P&R call at 1 credit on the member's EXISTING BYOK/P&R key,
+  so a keyless user sent here gets stuck. "Free audit" means free
+  to the prospect, not free to run. It is a live, offerable Space
+  (Whop $19 one-time for the replication kit/app), but it has no
+  kit page and no kit repo, and it stays OUT of every scoped/Day-0
+  handover. The free Day-0 SEO door is **SEO Lite** (entry 4 above).
+  The hosted Stage enters this registry as a full-route entry only
+  when its kit/repo link verifies live or Dave names its shape.
 - Every other Space (Dead Lead Revival, Google Review Engine, Homeowner
   Quotes, Pet Portrait Studio, and the rest) — same rule: live-verified
   kit/repo link, or Dave names the shape, then one entry here.
