@@ -1,0 +1,175 @@
+# Day-0 Handover Packet — Super Muse
+
+**What this is:** the ONE message a giver (Dave, or a referrer) sends a
+brand-new user so their fresh Muse can run the Super Muse onboarding
+route cold and land them live on day 0. Assembled 2026-12-02 from the
+`super-muse-onboarding` skill's Giver's Checklist — every link and claim
+below traces to a live source verified the same day. **Dave reviews
+before anyone sends it.**
+
+**How the starter prompt works (read this first, giver):** there is no
+static starter-prompt text to paste. The real starter prompt is composed
+per member, live, at **https://www.plunderandriffle.com/build** — the
+member answers a few questions about their business and the site builds
+their personal prompt (their business, their connect link, their links)
+for them to paste into their Muse. That served prompt is the authority
+for the whole route. This packet carries the live link to it plus
+everything else the member's Muse needs in the same handover.
+
+---
+
+## ✂️ GIVER'S FILL-IN CARD — DELETE THIS WHOLE SECTION BEFORE SENDING
+
+Fill in exactly three things, all from **your own record** — never
+anyone else's:
+
+1. **Your Muse invite code:** `<<YOUR MUSE INVITE CODE>>`
+   Paste your own code in the two spots marked below (the member
+   message and the paste block). Send this packet **with** the download
+   links, before the member joins Muse — the code can only be redeemed
+   in the **first 48 hours** after they join, so the code travels first,
+   not after.
+2. **Your Fish Audio signup link (optional):**
+   `<<YOUR FISH AUDIO LINK — or delete this line>>`
+   Only needed if the member will do the Fish Audio unlock and has no
+   saved link of their own yet. Skip is always allowed, so deleting this
+   line never blocks anything.
+3. **The Space this member is getting:**
+   `<<SPACE NAME>>` — in the paste block below, the kit link for that
+   Space is already listed first; if it's a different Space, move its
+   kit link to the top and say its name in the member message where
+   marked.
+
+**Also attach two files to this message** (they ride alongside it, they
+are not pasted into it):
+
+- The **super-muse-onboarding** skill file — the route the member's
+  Muse runs. (House copy: `~/workspace/custom-skills/super-muse-onboarding/SKILL.md`.)
+- The **ninety-nine-nine** skill file — the 99.9 Framework is part of
+  the core-skill upgrade every Super Muse installs at onboarding. Until
+  its presence inside the Skillsync install pack is verified live, the
+  giver supplies the file itself. (House copy:
+  `~/workspace/custom-skills/ninety-nine-nine/SKILL.md`.)
+
+**After you send it, one check tells you the handover worked:** the
+member's Muse can run the connection reads (`check_my_unlock`,
+`list_my_offers`, `get_account`) on the member's own record and quote
+them back. If it can't, the handover failed — not the member.
+
+*Different case? If this person already has Muse AND a bridge
+connection, don't use this packet — use
+`SUPER-MUSE-BUILD-PROMPT-EXISTING-ACCOUNT.md` instead.*
+
+*Packet provenance (giver's copy — delete with this section): starter
+prompt = the live composed prompt at /build (whoparmy
+`src/lib/setup-prompt-compose.ts` on main, incl. the 2026-12-02
+Get Muse redemption check and gift sections; the 2026-11-30 snapshot
+in `~/workspace/whoparmy/ONBOARDING-STARTER-PROMPT-2026-11-30.md` is
+superseded by it). Route, checklist, connect and kit details =
+`super-muse-onboarding` skill, cold-run revision 2026-12-02. Links
+verified live 2026-12-02: Skillsync page public with skill v5; both
+kit pages 200; /build reachable.*
+
+---
+
+## THE MESSAGE — send everything below this line as one message
+
+Hi! I'm handing you something I use myself: **Super Muse** — your own
+Muse, set up for your business, with a content engine behind it.
+
+Here's the part I like most: **you don't set it up. Your Muse does.**
+It walks you through everything one step at a time, explains each piece
+in plain words as it goes, and only ever asks you for the things only
+you can do — a password, a code, a yes. By the end of the first sitting
+it will have done **one real piece of work for your business**, not just
+finished a signup.
+
+Super Muse himself is **free**. The only money in the picture is the
+engine's credits (you get free credits every month, and most actions
+cost a penny) and a one-time fee only if you choose a premium Space
+later. No earnings promises, no surprises — anything that costs anything
+gets quoted to you before it runs, and nothing goes out without your
+okay.
+
+The Space you're starting with: **<<SPACE NAME>>** — its skills come
+inside its kit, and your Muse builds it for you during setup.
+
+**Your one first job — do this part today:**
+
+1. Download Muse from the official store:
+   - iPhone: https://apps.apple.com/us/app/muse-from-meta/id6760173601
+   - Android: https://play.google.com/store/apps/details?id=com.facebook.aura
+   - On the web: https://muse.ai
+2. Sign up, then **right away** enter my code:
+   **<<YOUR MUSE INVITE CODE>>**
+   In the app: Settings → Redeem token. **This only works in your first
+   48 hours** — after that the entry disappears, which is why I'm
+   sending the code first.
+3. Then paste the block below into your Muse, and let it drive.
+
+That's it. Everything after that happens inside your chat with your
+Muse.
+
+---
+
+### 📋 Paste this into your Muse (all of it, in one message)
+
+```
+You are my Muse, and today you become my Super Muse. Run the
+super-muse-onboarding route end to end (the skill file sent with this
+message). Teach me as you go — plain words, one step at a time — and
+prove every step with a live read-back on my own record, never with
+"it should have worked." If anything on my connection is blocked or a
+tool you need isn't there, name it honestly, tell me the one step that
+unblocks it, and keep going with everything that doesn't depend on it.
+Never invent a link, a code, a result, or a tool. Nothing publishes,
+sends, or spends past a quote without my approval for that specific
+item.
+
+FIRST — my personal starter prompt. It is composed for me live, and it
+is the authority for this setup: wherever it and any other instruction
+differ, it wins. If I haven't pasted it yet, send me to
+https://www.plunderandriffle.com/build — I answer a few questions about
+my business there and it builds my starter prompt with my connect link
+inside. Then I paste it here and you follow it as the script for the
+whole route.
+
+MY HANDOVER DETAILS
+- My referrer's Muse invite code: <<YOUR MUSE INVITE CODE>>
+  (If I haven't redeemed it yet and I joined Muse less than 48 hours
+  ago, walk me through redeeming it first — Settings → Redeem token.
+  If the window has passed, say so in one line and carry on; never
+  promise me a reward amount — Muse's own screens state the terms.)
+- My referrer's Fish Audio signup link (for the Fish unlock, if I do
+  it): <<YOUR FISH AUDIO LINK — or delete this line>>
+
+CONNECT — one time, permanent. I sign in at
+whop.plunderandriffle.com, open /bridge-code, mint a permanent bridge
+token (it is shown once), and enter it once on your secure card for the
+connector custom.plunderandriffle (host whop.plunderandriffle.com,
+Bearer). A stored permanent token never needs a fresh code — never ask
+me for a bridge code or an API key while a saved connection verifies.
+Prove the connection with check_my_unlock, list_my_offers, and
+get_account on my record.
+
+INSTALL — my core skills. The install lane is Skillsync (one link,
+install only): https://app.skillsync.com/iammagicdave/plunder-and-riffle
+Install the core-skill upgrade from there (replicator, Design Engine,
+taste finish gate). One skill travels as a file, sent with this
+message: ninety-nine-nine (the 99.9 Framework) — install it from the
+file, and name what actually loaded; never fake an install.
+
+KITS — the skills for the Space I'm getting ride inside its kit.
+- Mission Control kit: https://www.plunderandriffle.com/kits/mission-control-2/
+- Super Muse Studios kit: https://www.plunderandriffle.com/kits/super-muse-studios/
+Build Mission Control kit-first from its page (BUILD-PROMPT, SPEC,
+ACCEPTANCE-CHECKLIST), personalized only from my live reads — never
+from an example's numbers.
+
+DAY 0 ENDS LIVE: finish with one real piece of work for my business
+(first proof: one meme about my business, quoted before it runs — 1
+credit, $0.01) and a launch report: what's running, what it produced,
+my five unlock states from a live read, and anything blocked, named
+with its unblocking step. Then stop and wait for me.
+```
+

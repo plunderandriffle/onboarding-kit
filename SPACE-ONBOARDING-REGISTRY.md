@@ -1,0 +1,159 @@
+# Space Onboarding Registry — one entry per Space
+
+**What this is:** the data source the **Onboarding Helper** skill
+(`~/workspace/custom-skills/onboarding-helper/SKILL.md`) reads before any
+handover. One entry per Space. Adding a Space to onboarding = adding one
+entry here — never a code change, never a skill edit.
+
+**The rule the registry encodes (Dave, 2026-12-02):** the prompt a member
+gets is based on the Space they are STARTING with, and the onboarding is
+only as deep as that Space needs.
+
+- **`scoped`** — the Space runs inside the member's Muse on its own. The
+  handover is that Space's prompt variant + its own connections only.
+  No P&R route: no bridge connect, no five unlocks, no Agent37, no
+  Vercel Board, no Mission Control, no /build prompt. Scoped setups are
+  a front door INTO the ecosystem — P&R arrives after the first win,
+  never as a gate before it.
+- **`full`** — the Space is part of the Super Muse route. The handover
+  is the Day-0 Handover Packet
+  (`~/workspace/onboarding-playbook/DAY0-HANDOVER-PACKET.md`), which runs
+  the `super-muse-onboarding` skill's full route, with this Space's kit
+  link carried in the packet's paste block.
+
+**Entry fields (every entry, same shape):** Space name · Onboarding
+depth · Kit page URL · Repo URL · Prompt variant · Required connections
+(for THIS Space only) · First proof (the day-0 win) · Giver fill-ins ·
+Verified (date + evidence).
+
+**Admission rule:** an entry exists only when its kit page and/or repo
+link was verified live in the run that added it. A Space with no live
+kit and no live repo gets a prompt-only entry ONLY if Dave has named its
+onboarding shape (as he did for Thank You Engine). Everything else waits
+outside the registry until its links verify — the helper reports it as
+not-yet-registered instead of improvising a handover.
+
+**Canonical source (2026-12-02):** this registry, the Day-0 Handover
+Packet, the scoped prompts, and the member-facing skills live in the
+public repo **https://github.com/plunderandriffle/onboarding-kit** —
+the repo is canonical; the workspace copies are the working copies.
+A handover cites the repo + commit it was assembled from. The files are
+inert without a member's own P&R bridge key; the engine entitlement,
+checked server-side, is the gate.
+
+---
+
+## 1. Thank You Engine
+
+- **Onboarding depth:** `scoped`
+- **Kit page URL:** none — verified 2026-12-02: the live kits index
+  (https://www.plunderandriffle.com/kits/, HTTP 200) lists exactly two
+  kits (Super Muse Studios, Mission Control 2); no Thank You Engine kit
+  page exists.
+- **Repo URL:** none — verified 2026-12-02: no Thank You Engine kit repo
+  under the `plunderandriffle` GitHub org. **This handover is
+  prompt-only.**
+- **Prompt variant:** scoped —
+  `~/workspace/onboarding-playbook/THANK-YOU-ENGINE-SCOPED-PROMPT.md`
+  (the member pastes it into their own Muse; it runs entirely there).
+- **Required connections (this Space only):**
+  1. Muse itself (download + the giver's invite code, redeemed inside
+     the member's first 48 hours).
+  2. The member's own customer list — CSV/spreadsheet, a list inside
+     another tool, or names they dictate. Their Muse connects/imports
+     and cleans it.
+  3. The member's own Thanks.io account (their signup, their hands on
+     every password and payment), connected so their Muse can prepare
+     orders in it.
+  Nothing else. No P&R connection of any kind.
+- **First proof (day-0 win):** the first batch — drafts for real
+  customers shown to the member with the exact total, approved by their
+  tap, ordered in their Thanks.io account, and the order state read
+  back. Trying it is **$10, enough for 4–8 thank-yous depending on
+  format** (Dave's math; the exact count settles at the preview total
+  on the member's account). Sending more takes more credits in their
+  account.
+- **Giver fill-ins:** the giver's own Muse invite code; the giver's own
+  saved Thanks.io signup link (step `thanksio` on their record — or the
+  plain fallback "sign up at thanks.io"). Nothing else.
+- **Hard boundary:** the Grow / Find New Customers side is LOCKED until
+  the member joins the P&R ecosystem. The scoped prompt mentions the
+  ecosystem once, as an invitation, and offers nothing from the locked
+  side. Outbound prospecting is DM-only and is never part of this
+  handover. The Gratitude Department layer (Muse managing the program
+  ongoing) is priced by a custom onboarding fee quoted per customer —
+  never a percentage, never quoted in this handover.
+- **Verified:** 2026-12-02 — kits index fetched live (crawl-first,
+  $0.00) listing two kits only; org repo search returned no Thank You
+  Engine kit repo; standing decisions read from `~/MEMORY.md` (Thank You
+  Engine product + scoped-setup + funnel-#1 entries, all Dave
+  2026-12-02).
+
+## 2. Super Muse Studios
+
+- **Onboarding depth:** `full`
+- **Kit page URL:** https://www.plunderandriffle.com/kits/super-muse-studios/
+- **Repo URL:** https://github.com/plunderandriffle/super-muse-studios-kit
+  (private — source of truth; anonymous fetch returns 404 by design, the
+  kit page above is the delivery surface. Repo existence verified
+  2026-12-02 via `gh repo view`: name + PRIVATE visibility returned.)
+- **Prompt variant:** full route — the Day-0 Handover Packet
+  (`~/workspace/onboarding-playbook/DAY0-HANDOVER-PACKET.md`) with this
+  kit link carried in its paste block; the served starter prompt from
+  https://www.plunderandriffle.com/build is the route's authority.
+- **Required connections (this Space only):** the full route's — Muse
+  + invite code, the /bridge-code permanent bridge connect, the mail
+  decision, and the five unlocks as the `super-muse-onboarding` skill
+  runs them. The funnel: the member's first personalized commercial is
+  FREE and comes first → then Whop, **$19 one-time**, which includes
+  this kit → then Super Muse free (the fee never buys Super Muse).
+- **First proof (day-0 win):** their first personalized commercial,
+  free — before any payment is discussed.
+- **Giver fill-ins:** the packet's own fill-in card (invite code,
+  optional Fish link, Studios named as the Space, the two attached skill
+  files per the packet).
+- **Verified:** 2026-12-02 — kit page HTTP 200 (curl + crawl-first fetch
+  this run); repo verified via gh (above); funnel terms from
+  `~/MEMORY.md` (Studios funnel, Dave corrected 2026-12-02).
+
+## 3. Mission Control 2
+
+- **Onboarding depth:** `full`
+- **Kit page URL:** https://www.plunderandriffle.com/kits/mission-control-2/
+- **Repo URL:** https://github.com/plunderandriffle/mission-control-2-kit
+  (public — Dave's 2026-12-02 ruling: the instructions are inert without
+  a member's own P&R bridge key, so the repo is public for easy
+  consumption; the engine entitlement is the gate. The repo carries the
+  verified kit export v1.0.0, 22 files, MANIFEST.md hashes re-verified
+  against the export 21/21 in the 2026-12-02 run; the kit page above
+  remains a delivery surface. Canonical source = the repo; the workspace
+  export at `~/workspace/kits/mission-control-2-kit-final/` is the
+  working copy.)
+- **Prompt variant:** full route — the Day-0 Handover Packet with this
+  kit link carried in its paste block. Mission Control is also installed
+  as part of the standard full route (it is the shell every full member
+  lands in); this entry covers a member whose STARTING Space is Mission
+  Control itself.
+- **Required connections (this Space only):** the full route's — the
+  panel pulls every live value through the member's own P&R MCP
+  connection; nothing is hard-coded. The Affiliate Manager is a VIEW
+  inside this shell, not a separate Space or a separate handover.
+- **First proof (day-0 win):** Mission Control built in the member's
+  Muse from the kit, rendering their own live values (unlocks, offers,
+  account) read through their own connection.
+- **Giver fill-ins:** the packet's own fill-in card.
+- **Verified:** 2026-12-02 — kit page HTTP 200 (curl + crawl-first fetch
+  this run, full file list read); kit-model decision from `~/MEMORY.md`.
+
+---
+
+## Not yet registered (named so the helper never improvises)
+
+- **SEO Audit Stage** — a live, offerable Space (Whop $19 one-time for
+  the replication kit/app; audits themselves free), but no kit page on
+  the live kits index and no kit repo was verified in the 2026-12-02
+  run, and Dave has not named its onboarding shape. It enters this
+  registry when its kit/repo link verifies live or Dave names the shape.
+- Every other Space (Dead Lead Revival, Google Review Engine, Homeowner
+  Quotes, Pet Portrait Studio, and the rest) — same rule: live-verified
+  kit/repo link, or Dave names the shape, then one entry here.
