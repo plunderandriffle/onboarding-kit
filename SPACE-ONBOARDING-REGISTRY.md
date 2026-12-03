@@ -46,10 +46,10 @@ checked server-side, is the gate.
 ## 1. Thank You Engine
 
 - **Onboarding depth:** `scoped`
-- **Kit page URL:** none — verified 2026-12-02: the live kits index
-  (https://www.plunderandriffle.com/kits/, HTTP 200) lists exactly two
-  kits (Super Muse Studios, Mission Control 2); no Thank You Engine kit
-  page exists.
+- **Kit page URL:** none — verified 2026-12-02: no Thank You Engine kit
+  page exists. (The kits index has since become the Space store: it now
+  carries Thank You Engine (Send) as a FREE card that explains the
+  invite route — still no kit page and no download for this Space.)
 - **Repo URL:** none — verified 2026-12-02: no Thank You Engine kit repo
   under the `plunderandriffle` GitHub org. **This handover is
   prompt-only.**
@@ -83,6 +83,21 @@ checked server-side, is the gate.
   handover. The Gratitude Department layer (Muse managing the program
   ongoing) is priced by a custom onboarding fee quoted per customer —
   never a percentage, never quoted in this handover.
+- **Find Leads (the Grow unlock — added 2026-12-02, Dave's 99.9 picks):**
+  the Grow side is now a store item on https://www.plunderandriffle.com/kits/
+  — **"Thank You Engine — Find Leads", $19 one-time** on Whop: product
+  `prod_XHA3zkkuW2Xha`, plan `plan_d3hZGpI3ypT1I`, checkout
+  https://whop.com/checkout/plan_d3hZGpI3ypT1I (created + read back from
+  the Whop production API, 2026-12-02). **Key-first gating:** the unlock
+  opens only with BOTH the purchase entitlement AND a P&R record (bridge
+  record) — a buyer without a key routes to connect first. The purchase
+  bundles 950 API credits (50% rule, idempotent per membership). The
+  whoparmy-side dual-gate read lives in `src/lib/kit-gate.ts`
+  (`resolveFindLeadsAccess`) + `kit-gate-server.ts`, exposed at
+  `GET /api/kits/find-leads/access` (`unlock: open | needs-key |
+  needs-purchase | needs-both`) — the Thank You Engine Space checks that
+  read before opening Grow. This does NOT change the Send handover above:
+  Send stays scoped and free; Find Leads is never part of it.
 - **Verified:** 2026-12-02 — kits index fetched live (crawl-first,
   $0.00) listing two kits only; org repo search returned no Thank You
   Engine kit repo; standing decisions read from `~/MEMORY.md` (Thank You
