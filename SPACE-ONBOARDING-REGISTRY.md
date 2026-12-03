@@ -69,20 +69,29 @@ checked server-side, is the gate.
 - **First proof (day-0 win):** the first batch — drafts for real
   customers shown to the member with the exact total, approved by their
   tap, ordered in their Thanks.io account, and the order state read
-  back. Trying it is **$10, enough for 4–8 thank-yous depending on
-  format** (Dave's math; the exact count settles at the preview total
-  on the member's account). Sending more takes more credits in their
-  account.
+  back. Trying it starts with the **$10 trial** (the exact mail cost
+  settles at the preview total on the member's account; sending more
+  takes more credits in their account). **No-upgrade allowance: the
+  member's first 50 sends** — Muse-side drafting/list/search work
+  on their own Muse, never gated, never pitched (Dave, 2026-12-03).
 - **Giver fill-ins:** the giver's own Muse invite code; the giver's own
   saved Thanks.io signup link (step `thanksio` on their record — or the
   plain fallback "sign up at thanks.io"). Nothing else.
-- **Hard boundary:** the Grow / Find New Customers side is LOCKED until
-  the member joins the P&R ecosystem. The scoped prompt mentions the
-  ecosystem once, as an invitation, and offers nothing from the locked
-  side. Outbound prospecting is DM-only and is never part of this
-  handover. The Gratitude Department layer (Muse managing the program
-  ongoing) is priced by a custom onboarding fee quoted per customer —
-  never a percentage, never quoted in this handover.
+- **Hard boundary (RELAXED — Dave, 2026-12-03):** the Grow / Find New
+  Customers side stays locked server-side until the member joins the
+  P&R ecosystem, but the lock is NEVER pitched during onboarding: the
+  member's Muse must not ask about the $19 package — not once, not
+  repeatedly. The upgrade surfaces only when the member themselves
+  tries to use Grow / Find Leads. **Send allowance is now 50 sends**
+  with no upgrade ask (the work runs on the member's own Muse and
+  search and their own Thanks.io account; mail costs still settle at
+  the preview total on their account). The scoped prompt mentions
+  the ecosystem once, as an invitation. The Thank You app is built
+  BEFORE Mission Control. Outbound prospecting is DM-only and is
+  never part of this handover. The Gratitude Department layer
+  (Muse managing the program ongoing) is priced by a custom
+  onboarding fee quoted per customer — never a percentage, never
+  quoted in this handover.
 - **Find Leads (the Grow unlock — added 2026-12-02, Dave's 99.9 picks):**
   the Grow side is now a store item on https://www.plunderandriffle.com/kits/
   — **"Thank You Engine — Find Leads", $19 one-time** on Whop: product
@@ -98,6 +107,10 @@ checked server-side, is the gate.
   needs-purchase | needs-both`) — the Thank You Engine Space checks that
   read before opening Grow. This does NOT change the Send handover above:
   Send stays scoped and free; Find Leads is never part of it.
+  **Presentation rule (Dave, 2026-12-03):** that gate is enforced
+  silently by the read above — Muse never raises the purchase in
+  chat ahead of use. It is mentioned once, in context, only when the
+  member actually tries to use Find Leads / Grow.
 - **Verified:** 2026-12-02 — kits index fetched live (crawl-first,
   $0.00) listing two kits only; org repo search returned no Thank You
   Engine kit repo; standing decisions read from `~/MEMORY.md` (Thank You

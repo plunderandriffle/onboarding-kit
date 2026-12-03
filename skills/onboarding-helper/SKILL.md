@@ -118,8 +118,15 @@ line back from the file you actually read.
    paste block, as one sendable message.
 
 *Proof the step closed:* the leak check — search the assembled handover
-for the full-route terms (bridge, unlock, Agent37, Board, Mission
-Control, /build, Skillsync). Zero hits, or the handover does not ship.
+for the full-route terms (bridge, unlock, Board, Mission Control,
+/build, Skillsync) and for ANY $19 / Grow / Find Leads upgrade pitch.
+Zero hits, or the handover does not ship. **One named exception
+(Dave, 2026-12-03):** the Thank You Engine variant's own offer step
+may name Fish Audio and Agent37 as quiz-matched starter-offer
+recommendations Muse offers to sign the member up for — that is
+part of that Space's scoped flow now, not a full-route leak. The
+upgrade rule still binds absolutely: no paid-package ask anywhere
+in a scoped handover.
 
 ### Step 3B — Full assembly (e.g. Super Muse Studios, Mission Control 2)
 

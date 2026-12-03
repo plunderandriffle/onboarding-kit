@@ -12,28 +12,28 @@
       "bytes": 5088
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
-      "sha256": "278b003a9bbbf3217a52639da6f36a304e4d83505ee32e45885a1cb4f05b3763",
-      "bytes": 9833
+      "sha256": "8841289c6a7e301e09bea9e1d362256dc0fa1f1ff2f94472ed742f0bc48b88cc",
+      "bytes": 10700
     },
     "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
-      "sha256": "d968c04b9b93cfee1b7407bebcf7e240434d578f6ccda6e87947d69a97b7c330",
-      "bytes": 8172
+      "sha256": "cab3ba409b3515afcd123197c81b25b4e7655dea36b64240e3b7785571ddfeb8",
+      "bytes": 10893
+    },
+    "skills/ninety-nine-nine/SKILL.md": {
+      "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25",
+      "bytes": 10877
     },
     "skills/onboarding-helper/SKILL.md": {
-      "sha256": "6be556b142e30f9b13cb924ff35a627c96ab17ca065aa423148d029e615ba28a",
-      "bytes": 10424
+      "sha256": "24fa8d65760955323a5441139ca4114bf3ef9b1e1b19d5239f0eb31ec25922df",
+      "bytes": 10836
     },
     "skills/onboarding-helper/skill.yaml": {
       "sha256": "3e86ca84a07993419e7b3d1a04579e5ee395709ba9a8a9f94a85212373373d3c",
       "bytes": 330
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "sha256": "a44dfdedeb8214652bfff62d1ab34faa9a4ab73e7604bd329f855b7bc28fdb0f",
-      "bytes": 39298
-    },
-    "skills/ninety-nine-nine/SKILL.md": {
-      "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25",
-      "bytes": 10877
+      "sha256": "f9ce4a5f3f987c740ac0360198301da28c173e2cfd41567dfe29ddd2e6b1cc65",
+      "bytes": 41245
     }
   }
 }
