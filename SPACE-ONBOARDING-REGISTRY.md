@@ -63,9 +63,10 @@ checked server-side, is the gate.
 - **Repo URL:** https://github.com/plunderandriffle/thank-you-engine-kit
   — **created 2026-12-03** (space-to-git-to-whop run, Dave's tap):
   PUBLIC (instructions-only kit, inert without a member's own
-  thanks.io account / Muse; the S2 visibility rule), kit **v1.0.1**,
-  pinned commit `5922751e6ef4e4fdcc56afb54839a80a7b33b306`
-  (v1.0.0 was `a9bc898fff258f4c7512257e10f8e751fb47b4f7`). Verified
+  thanks.io account / Muse; the S2 visibility rule), kit **v1.0.2**,
+  pinned commit `64018329e0fcab3cdaa18c970047ded0fb9d63aa`
+  (v1.0.1 was `5922751e6ef4e4fdcc56afb54839a80a7b33b306`;
+  v1.0.0 was `a9bc898fff258f4c7512257e10f8e751fb47b4f7`). Verified
   live 2026-12-03 from the anonymous side: repo page 200 + visibility
   `public`, README raw fetch at the pin 200 with bytes matching the
   local original, MANIFEST.json re-verified against the live repo
@@ -170,6 +171,18 @@ checked server-side, is the gate.
   `<<YOUR THANKS.IO SIGNUP LINK>>` fill-in is removed from the scoped
   prompt (both canonical copies, kept byte-identical). Run report:
   `~/workspace/thank-you-engine/KIT-V101-RUN-2026-12-03.md`.
+- **Verified (v1.0.2, 2026-12-03):** the fold-in release — kit v1.0.2
+  at pin `64018329e0fcab3cdaa18c970047ded0fb9d63aa`, read back
+  anonymously: repo 200 + `public`, README + scoped prompt at the pin
+  byte-identical, live manifest re-verified **17/17**, S2 secret scan
+  zero real hits before the push, filtered AgentShield PASS. The
+  scoped prompt's Day-0 Muse Mail lines + SEO Lite giver's-note
+  bullet (added by parallel runs to the playbook copy only) are now
+  folded into the kit, so the kit, playbook, and onboarding-kit
+  copies of the prompt are byte-identical again; the v1.0.1
+  referral-chain text is unchanged. Run report:
+  `~/workspace/thank-you-engine/KIT-V101-RUN-2026-12-03.md` (v1.0.2
+  section).
 
 ## 2. Super Muse Studios
 
