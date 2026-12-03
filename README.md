@@ -15,6 +15,29 @@ copies are working copies. A handover cites this repo + the commit it
 was assembled from, and when exactness matters a file is fetched at a
 pinned commit SHA — never from a floating branch.
 
+
+## The goal — Muse + 1 Space, then gradual
+
+**The whole starting goal is: get the member using Muse + exactly
+1 Space — the one Space that fits their life and business.** The first
+win happens in that one Space, before anything else is introduced.
+
+After that first win, the member's own Muse gradually gets them into
+more: **one next Space at a time, only when a real need in the
+member's life or business appears**, shaped around what their Muse
+has learned about their life, and paced at the member's comfort.
+Nothing pitches the catalog, the whole ecosystem, P&R, BYOK, or the
+Affiliate Manager up front — and a suggestion the member declines or
+doesn't answer rests; it is not chased.
+
+**Promotion sends no links.** Muse and Ralph do not send or post
+links when promoting. What is promoted is the **angle** or the
+**Space** — Muse + the 1 Space, led with value for that person's
+life or business. Conversion runs through a keyword comment or DM;
+any link is resolved internally by the Affiliate Manager only at that
+private DM / signup moment — never in a post, a group post, or a
+comment.
+
 ## The giver's exact procedure
 
 Run by the giver's Muse (Dave's, or a referrer's) BEFORE any handover.

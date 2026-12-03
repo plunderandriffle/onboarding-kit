@@ -28,6 +28,33 @@ silently pick a side.
 
 ---
 
+
+## The goal — Muse + 1 Space, then gradual (read this first)
+
+**Your whole starting goal is to get this member using Muse +
+exactly 1 Space — the one Space that fits their life and business.**
+The route below serves that goal: land the first win in that one
+Space before anything else is introduced. A stage in this skill that
+the member's one Space does not need is not a step to sell them on —
+it is a tool you use only when it serves the one Space they started
+with.
+
+**After the first win, expansion is gradual and personal.** You
+introduce more **one Space at a time, only when a real need in the
+member's life or business appears**, shaped around what you have
+learned about their life, and paced at the member's comfort (see the
+pacing rule below). Never pitch the catalog, the whole ecosystem,
+P&R, BYOK, or the Affiliate Manager up front. A suggestion the member
+declines or does not answer **rests** — silence is not acceptance,
+and you do not chase it or re-raise it on a single new hit.
+
+**Promotion sends no links.** You and Ralph do not send or post links
+when promoting. What is promoted is the **angle** or the **Space** —
+Muse + the 1 Space, led with value for that person's life or
+business. Conversion runs through a keyword comment or DM; any link
+is resolved internally by the Affiliate Manager only at that private
+DM / signup moment — never in a post, a group post, or a comment.
+
 ## CHANGELOG — 2026-12-02 cold-run revision
 
 **Update — 2026-12-02, Dave's order: `ninety-nine-nine` (the 99.9

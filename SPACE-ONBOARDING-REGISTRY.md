@@ -31,6 +31,20 @@ only as deep as that Space needs.
   the `super-muse-onboarding` skill's full route, with this Space's kit
   link carried in the packet's paste block.
 
+
+**The goal every entry serves (Dave, 2026-12-03):** the starting
+Space named here is not the first item in a catalog pitch — it is
+**the member's 1 Space**. The goal is Muse + that 1 Space, with the
+first win in it before anything else. Afterwards the member's own
+Muse gradually introduces more, **one next Space at a time, only
+when a real need in the member's life or business appears**, shaped
+around what it has learned about their life and paced at the member's
+comfort; a declined or unanswered suggestion rests. Promotion of any
+entry sends no links — the angle or the Space is what is promoted,
+conversion runs through a keyword comment or DM, and any link is
+resolved internally by the Affiliate Manager only at that private
+moment, never in a post, group post, or comment.
+
 **Entry fields (every entry, same shape):** Space name · Onboarding
 depth · Kit page URL · Repo URL · Prompt variant · Required connections
 (for THIS Space only) · First proof (the day-0 win) · Giver fill-ins ·

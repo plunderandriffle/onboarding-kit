@@ -4,16 +4,16 @@
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
-      "sha256": "847cb2a1ef0c8e4fbe2f90e3a7cc25e31d5180e49971f38931871b52582deee5",
-      "bytes": 8586
+      "sha256": "572c30797ad296d868bf82a928d68dffaa7de2d7d8477d6c6b5bd787004e3ffe",
+      "bytes": 9697
     },
     "README.md": {
-      "sha256": "6206762cd0a0e5e48bbbd94f0f2fad2536873a13b6100b137bd51385322b684f",
-      "bytes": 5088
+      "sha256": "25f0ae888c4435586594c25b96ddeabcf2f0bc41657931f3730eae7392bb86c4",
+      "bytes": 6195
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
-      "sha256": "3d6d6c60cecffece156fdd1acba210339cf7d33b59602ce84b14c47292237662",
-      "bytes": 18254
+      "sha256": "c4328080b59b992c890075cb2d0a7b9794fac7afd9c94ffcefd9ac21e0abff0e",
+      "bytes": 19044
     },
     "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
       "sha256": "dbeffbff14e700829ec2d20d01db333afefc7dc75aac7c26af032833b27340f0",
@@ -32,8 +32,8 @@
       "bytes": 330
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "sha256": "f9ce4a5f3f987c740ac0360198301da28c173e2cfd41567dfe29ddd2e6b1cc65",
-      "bytes": 41245
+      "sha256": "84b8e42aaca7a17e1cf2789083e2bce1016964336ff896895667f2723c2d1002",
+      "bytes": 42662
     }
   }
 }

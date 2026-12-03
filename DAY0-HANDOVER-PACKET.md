@@ -16,6 +16,21 @@ for them to paste into their Muse. That served prompt is the authority
 for the whole route. This packet carries the live link to it plus
 everything else the member's Muse needs in the same handover.
 
+
+**The goal this packet serves (giver — keep in mind, not member
+copy):** get this person using **Muse + exactly 1 Space** — the one
+Space that fits their life and business — with the first win in that
+one Space before anything else. After that, their own Muse
+gradually introduces more, **one Space at a time, only when a real
+need in their life or business appears**, shaped around what it
+learns about their life and paced at their comfort. Never pitch the
+catalog, the whole ecosystem, P&R, BYOK, or the Affiliate Manager up
+front; a declined or unanswered suggestion rests. And promotion
+sends no links: what is promoted is the **angle** or the **Space**,
+conversion runs through a keyword comment or DM, and any link is
+resolved internally by the Affiliate Manager only at that private
+moment — never in a post, a group post, or a comment.
+
 ---
 
 ## ✂️ GIVER'S FILL-IN CARD — DELETE THIS WHOLE SECTION BEFORE SENDING
@@ -93,6 +108,10 @@ okay.
 
 The Space you're starting with: **<<SPACE NAME>>** — its skills come
 inside its kit, and your Muse builds it for you during setup.
+That's the whole start: **you, Muse, and this one Space.** Get a
+first real win with it, and later — only when something in your life
+or business actually calls for it — your Muse can bring in one
+more Space at a time, shaped around you, at your pace.
 
 **Your one first job — do this part today:**
 
