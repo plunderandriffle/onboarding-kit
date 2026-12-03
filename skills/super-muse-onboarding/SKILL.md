@@ -257,13 +257,17 @@ You Engine first-win walkthrough.)
   verification.** Never hand the member an errand you can run yourself.
 - **Keep the checklist — it lives with you.** From the first sitting,
   maintain a checklist for the WHOLE setup: connect + verify · the kit
-  followed · Thanks.io account + API key · affiliate code saved via MCP
-  + read-back · best prospects asked · 4–5 past clients gathered ·
-  first win done · Mission Control landing — plus each stage below as
-  it applies. Check an item off only when it is actually verified or
-  done (read-back proof where a read exists), never on intention. Show
-  the member where they are on the checklist whenever they ask, and
-  whenever you resume after a pause.
+  followed · first win in the member's chosen Space · Mission Control
+  landing — plus each stage below as it applies. **Offer-specific legs
+  add their own items only when the member is onboarding into that
+  offer:** Thanks.io account + API key · affiliate code saved via MCP
+  + read-back · best prospects asked · 4–5 past clients gathered are
+  the **Thank You Engine leg's** items — they are NOT universal setup
+  items, and they never appear on the checklist of a member who isn't
+  taking the Thank You Engine offer. Check an item off only when it is
+  actually verified or done (read-back proof where a read exists),
+  never on intention. Show the member where they are on the checklist
+  whenever they ask, and whenever you resume after a pause.
 - **The member sets the pace.** Onboarding runs at the speed the user
   is comfortable with — never rush them. A step can wait without
   penalty; pause and resume freely; one step at a time if that's what
@@ -571,8 +575,9 @@ inside this route. (The same sequence lives in the kit's
 member's pace, checking each item off your setup checklist only as it
 is verified:
 
-1. **Thanks.io account + API key.** Walk the member through signing up
-   for Thanks.io on the free $10 trial (≈4–8 sends). Their only
+1. **Thanks.io account + API key — required for this offer.** Walk
+   the member through signing up for Thanks.io on the free $10 trial
+   (≈4–8 sends). Their only
    hands-on parts are the signup/login and any password or payment
    step. With the member signed in, YOU do the retrieval work — get
    their Thanks.io API key from their account settings. The key is
@@ -589,6 +594,11 @@ is verified:
    with a `list_my_offers` read-back that the Thanks.io link is on
    their record — that read-back is what shows it in their Affiliate
    Manager. If the read-back doesn't show it, the step is not done.
+   **Why this step exists:** the member needs their own Thanks.io
+   account because without an account they have no affiliate code —
+   and without that code saved in Affiliate Manager, they can't earn
+   referral commission. That is what makes step 1's account REQUIRED
+   for this offer, not optional.
 3. **Best prospects.** Ask the member: who are your best prospects?
    Capture the answer into their record/notes as this route directs.
 4. **4–5 past clients.** Ask for 4–5 past clients to send thank-you

@@ -70,7 +70,8 @@ Then, in this order:
    confirm it's really my customers. My list never leaves my accounts.
 
 2. MY THANKS.IO ACCOUNT + API KEY. Thank-yous are mailed as real cards
-   through Thanks.io, from MY account. Walk me to sign up here:
+   through Thanks.io, from MY account. This account is REQUIRED for
+   this offer, not optional — step 3 says why. Walk me to sign up here:
    <<YOUR THANKS.IO SIGNUP LINK>>
    Trying it is the free $10 trial, which covers about 4–8 thank-yous
    depending on the format I pick — you show me the exact total before
@@ -92,7 +93,11 @@ Then, in this order:
    read my record back with list_my_offers and confirm the Thanks.io
    link is there, in my Affiliate Manager. If the read-back doesn't
    show it, this step is not done — say so and fix it, don't just
-   tell me it saved.
+   tell me it saved. Why this matters, plainly: without my own
+   Thanks.io account I would have no affiliate code — and without
+   this code saved in my Affiliate Manager, I can't earn referral
+   commission. That is why the account in step 2 is required for
+   this offer, not optional.
 
 4. MY BEST PROSPECTS. Ask me who my best prospects are, and keep my
    answer with my business notes from step one — it shapes who we
