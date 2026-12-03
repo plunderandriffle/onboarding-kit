@@ -31,6 +31,10 @@
       "sha256": "3e86ca84a07993419e7b3d1a04579e5ee395709ba9a8a9f94a85212373373d3c",
       "bytes": 330
     },
+    "skills/sitdown-muse-callin/SKILL.md": {
+      "sha256": "9463f850b7da216c6f685e011bb40940d1b803532157a29cd14e14e99bb91bd7",
+      "bytes": 9144
+    },
     "skills/super-muse-onboarding/SKILL.md": {
       "sha256": "84b8e42aaca7a17e1cf2789083e2bce1016964336ff896895667f2723c2d1002",
       "bytes": 42662
