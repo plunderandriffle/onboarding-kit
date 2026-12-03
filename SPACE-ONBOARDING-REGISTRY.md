@@ -50,9 +50,22 @@ checked server-side, is the gate.
   page exists. (The kits index has since become the Space store: it now
   carries Thank You Engine (Send) as a FREE card that explains the
   invite route — still no kit page and no download for this Space.)
-- **Repo URL:** none — verified 2026-12-02: no Thank You Engine kit repo
-  under the `plunderandriffle` GitHub org. **This handover is
-  prompt-only.**
+- **Repo URL:** https://github.com/plunderandriffle/thank-you-engine-kit
+  — **created 2026-12-03** (space-to-git-to-whop run, Dave's tap):
+  PUBLIC (instructions-only kit, inert without a member's own
+  thanks.io account / Muse; the S2 visibility rule), kit **v1.0.0**,
+  pinned commit `a9bc898fff258f4c7512257e10f8e751fb47b4f7`. Verified
+  live 2026-12-03 from the anonymous side: repo page 200 + visibility
+  `public`, README raw fetch at the pin 200 with bytes matching the
+  local original, MANIFEST.json re-verified against the live repo
+  **17/17** (sha256 + bytes), secret scan clean before the push (only
+  hits were the manifest's own hashes). The kit carries the Gratitude
+  Agent README, BUILD-PROMPT, SPEC/SCHEMA/EXECUTOR/KEYS, this Space's
+  scoped prompt, two supporting skills, and real screenshots. **The
+  handover stays prompt-only at `scoped` depth** — the repo is the
+  kit's source of truth behind the handover, not a new route into it.
+  No kit page yet (S3 not run — separate approval); no Whop product
+  (Send is free).
 - **Prompt variant:** scoped —
   `~/workspace/onboarding-playbook/THANK-YOU-ENGINE-SCOPED-PROMPT.md`
   (the member pastes it into their own Muse; it runs entirely there).
@@ -116,6 +129,13 @@ checked server-side, is the gate.
   Engine kit repo; standing decisions read from `~/MEMORY.md` (Thank You
   Engine product + scoped-setup + funnel-#1 entries, all Dave
   2026-12-02).
+- **Verified (repo, added 2026-12-03):** the kit repo above was created
+  and read back anonymously in its creation run — repo 200, README at
+  pin `a9bc898fff258f4c7512257e10f8e751fb47b4f7` byte-identical to the
+  assembled kit, live manifest 17/17. Run report:
+  `~/workspace/thank-you-engine/GIT-KIT-RUN-2026-12-03.md`. A
+  fresh-account rebuild from the kit alone has NOT yet run — that leg
+  is Unverified, and the kit README labels it so.
 
 ## 2. Super Muse Studios
 
