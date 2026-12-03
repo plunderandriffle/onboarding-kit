@@ -1,6 +1,6 @@
 {
   "repo": "plunderandriffle/onboarding-kit",
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
@@ -16,8 +16,8 @@
       "bytes": 9833
     },
     "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
-      "sha256": "05ea8c5a431f5ba3329d6e3a2f05240aecd0fabcbdaf09932b976ce9b20f9187",
-      "bytes": 5044
+      "sha256": "d583441ac8c6e63dc87f05caea6713868f168d7f664d0ad09de757800c597989",
+      "bytes": 7824
     },
     "skills/onboarding-helper/SKILL.md": {
       "sha256": "6be556b142e30f9b13cb924ff35a627c96ab17ca065aa423148d029e615ba28a",
@@ -28,8 +28,8 @@
       "bytes": 330
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "sha256": "1852b2b4a5e02467fc03e154f2d01ca9602db232d5c5f8e9b73decc4858fb309",
-      "bytes": 35052
+      "sha256": "ef84a5291944930f41bfcce9423df8bc94b659c9c05fc1a0c9a456e6187dda93",
+      "bytes": 38658
     },
     "skills/ninety-nine-nine/SKILL.md": {
       "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25",
