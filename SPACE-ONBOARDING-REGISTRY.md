@@ -76,25 +76,46 @@ checked server-side, is the gate.
   invite route — still no kit page and no download for this Space.)
 - **Repo URL:** https://github.com/plunderandriffle/thank-you-engine-kit
   — **created 2026-12-03** (space-to-git-to-whop run, Dave's tap):
-  PUBLIC (instructions-only kit, inert without a member's own
-  thanks.io account / Muse; the S2 visibility rule), kit **v1.0.2**,
-  pinned commit `64018329e0fcab3cdaa18c970047ded0fb9d63aa`
+  PUBLIC (buildable kit — full source ships in-kit; inert without a
+  member's own thanks.io account / Muse; the S2 visibility rule),
+  kit **v1.1.3**,
+  pinned commit `a6c7d7c402d8e2ba60111e1e31b9dae24fdf99d0`
+  (teeth-alignment commit, 2026-12-03 — docs only, no source change;
+  see Verified (v1.1.3) below. It supersedes the v1.1.2
+  Phase E N-fix-cycle pin `efe48bff3fa4baed89a8373634812e467ec675a9`,
+  which superseded the v1.1.1
+  pin `69588723d6014dfff52d63e2c3f179ec52e8823a`: N1 vendor-client
+  cold route, N2 paint-lane assets shipped in kit, N3 Find Leads dual
+  gate enforced in code, N4 one-story outreach docs, N5 harness
+  README; see Verified (v1.1.2) below. The v1.1.1 pin was the
+  Phase E correction-cycle commit, 2026-12-03 — superseding the v1.1.0
+  pin `8a21a5e6855d157f427f7e3c63a48849f340a428`: vendored SDK, shipped
+  build configs + local harness, 50-lead caps, Find Leads find-only
+  separation + dual gate, code-enforced draft constraints, Grow
+  copy-CTA export; see Verified (v1.1.1) below. The v1.1.0 pin was the
+  Phase B completion commit, 2026-12-03 — superseding the first v1.1.0
+  pin `72cb444b02deb906aff6fd77120853f878d2e8e5`: actions.ts re-exported
+  with the live bridge hardening + member-skills pin reference added)
   (v1.0.1 was `5922751e6ef4e4fdcc56afb54839a80a7b33b306`;
   v1.0.0 was `a9bc898fff258f4c7512257e10f8e751fb47b4f7`). Verified
   live 2026-12-03 from the anonymous side: repo page 200 + visibility
   `public`, README raw fetch at the pin 200 with bytes matching the
   local original, MANIFEST.json re-verified against the live repo
-  **17/17** (sha256 + bytes), secret scan clean before the push (only
-  hits were the manifest's own hashes). The kit carries the Gratitude
+  at the pin (50/50 at the v1.1.0 pin — see Verified (v1.1.0) below;
+  the 17/17 figure was the v1.0.2 instructions-only manifest), secret
+  scan clean before the push. The kit carries the Gratitude
   Agent README, BUILD-PROMPT, SPEC/SCHEMA/EXECUTOR/KEYS, this Space's
-  scoped prompt, two supporting skills, and real screenshots. **The
+  scoped prompt, the verbatim buildable `source/` export with
+  ACTIONS/PRIVILEGED/AGENT/CATALOGS/VERIFY docs, the bundled `seo-gaps`
+  skill, and real screenshots. **The
   handover stays prompt-only at `scoped` depth** — the repo is the
   kit's source of truth behind the handover, not a new route into it.
   No kit page yet (S3 not run — separate approval); no Whop product
   (Send is free).
-- **Prompt variant:** scoped —
-  `~/workspace/onboarding-playbook/THANK-YOU-ENGINE-SCOPED-PROMPT.md`
-  (the member pastes it into their own Muse; it runs entirely there).
+- **Prompt variant:** scoped — `THANK-YOU-ENGINE-SCOPED-PROMPT.md`
+  in this repo (canonical), with a byte-identical copy in the TYE kit
+  at its pin (the member pastes it into their own Muse; it runs
+  entirely there).
 - **Required connections (this Space only):**
   1. Muse itself (download + the giver's invite code, redeemed inside
      the member's first 48 hours).
@@ -107,8 +128,8 @@ checked server-side, is the gate.
      every password and payment), connected so their Muse can prepare
      orders in it. After signup their Muse saves the member's OWN
      thanks.io code on their own record, read back — joining ≠ owning.
-  Nothing else — **except bridge-lite (Dave, 2026-12-03 09:55,
-  superseding the older "no P&R connection" line):** the member
+  **Plus bridge-lite (Dave, 2026-12-03 09:55, superseding the older
+  "no P&R connection" line):** the member
   arrives through a prompt carrying a bridge code (the gift invite
   carries the inviter), so their Muse can resolve the INVITER's
   thanks.io link for the signup, snapshot the attribution, and save
@@ -130,8 +151,9 @@ checked server-side, is the gate.
   default; inviter with no saved link → honest gap, member chooses,
   never a silent substitution).
 - **Hard boundary (RELAXED — Dave, 2026-12-03):** the Grow / Find New
-  Customers side stays locked server-side until the member joins the
-  P&R ecosystem, but the lock is NEVER pitched during onboarding: the
+  Customers side stays locked server-side behind the dual gate —
+  the $19 Whop purchase AND a P&R bridge record, either alone stays
+  locked — but the lock is NEVER pitched during onboarding: the
   member's Muse must not ask about the $19 package — not once, not
   repeatedly. The upgrade surfaces only when the member themselves
   tries to use Grow / Find Leads. **Send allowance is now 50 sends**
@@ -139,11 +161,32 @@ checked server-side, is the gate.
   search and their own Thanks.io account; mail costs still settle at
   the preview total on their account). The scoped prompt mentions
   the ecosystem once, as an invitation. The Thank You app is built
-  BEFORE Mission Control. Outbound prospecting is DM-only and is
-  never part of this handover. The Gratitude Department layer
+  BEFORE Mission Control. Outreach is NOT a Find Leads / Space
+  feature: it is the member's own Muse working outside the Space
+  (a capability armed by the kit's AGENT.md + skill pack) — search
+  → DM + email drafts, approved per item and per channel, sending
+  via the member's own channels; postal thank-you cards to
+  prospects are retired. Its Day-0 offer step is part of the scoped
+  prompt. The Gratitude Department layer
   (Muse managing the program ongoing) is priced by a custom
   onboarding fee quoted per customer — never a percentage, never
   quoted in this handover.
+- **Whop front door (added 2026-12-03, Wave 1 Phase A):** Thank You
+  Engine is the front door and Whop is its doorframe: the member
+  arrives through Thank You Engine's Whop product (the TYE listing on
+  Whop — Send free; the funnel's only Whop product is Find Leads,
+  `prod_XHA3zkkuW2Xha` / `plan_d3hZGpI3ypT1I`, re-verified live on the
+  Whop production API 2026-12-03: visible, $19 one-time) and/or the
+  public front-door page https://www.plunderandriffle.com/thankyouengine.
+  That arrival is attribution layer 2 (Whop) — it is captured at
+  arrival and never merged with the vendor (thanks.io) layer or the
+  P&R refCode layer; first arrival wins across all three. The member's
+  Muse states, in the Step 0 checklist, which Whop surface the member
+  arrived through and confirms it from the member's record where a
+  read exists; where no read exists it says so plainly instead of
+  assuming. No Whop purchase is required or pitched for Send — the
+  only Whop fee in this funnel is Find Leads, which surfaces only at
+  use (see the presentation rule below).
 - **Find Leads (the Grow unlock — added 2026-12-02, Dave's 99.9 picks):**
   the Grow side is now a store item on https://www.plunderandriffle.com/kits/
   — **"Thank You Engine — Find Leads", $19 one-time** on Whop: product
@@ -159,6 +202,10 @@ checked server-side, is the gate.
   needs-purchase | needs-both`) — the Thank You Engine Space checks that
   read before opening Grow. This does NOT change the Send handover above:
   Send stays scoped and free; Find Leads is never part of it.
+  **Find Leads scope (Dave, 2026-12-03 15:47–15:48):** Find Leads
+  FINDS ONLY — 50 leads, unlimited worldwide, and it contacts no
+  one. Outreach (contacting prospects) is not bundled in it and is
+  not a Space feature — see the Hard boundary above.
   **Presentation rule (Dave, 2026-12-03):** that gate is enforced
   silently by the read above — Muse never raises the purchase in
   chat ahead of use. It is mentioned once, in context, only when the
@@ -197,6 +244,85 @@ checked server-side, is the gate.
   referral-chain text is unchanged. Run report:
   `~/workspace/thank-you-engine/KIT-V101-RUN-2026-12-03.md` (v1.0.2
   section).
+
+- **Verified (v1.1.0, 2026-12-03):** the buildable-git release (Wave 1
+  Phase B, completed + re-verified 2026-12-03) — kit v1.1.0 at pin
+  `8a21a5e6855d157f427f7e3c63a48849f340a428`, read back anonymously:
+  repo 200 + `public`, MANIFEST.json re-verified against the live repo
+  at the pin **50/50** (sha256 + bytes), `source/` export 25/25 files
+  byte-identical to the live Space tree, 64 actions / 14 migrations /
+  12 privileged contracts counted identically in source, ACTIONS.md,
+  PRIVILEGED.md and SPEC.md, secret scan clean, filtered AgentShield
+  PASS, inert test re-run on the buildable contents PASS. The kit now
+  carries the verbatim `source/` export plus ACTIONS.md, PRIVILEGED.md,
+  AGENT.md, CATALOGS.md and VERIFY.md, the bundled `seo-gaps` skill,
+  and a pinned reference to the member skill library
+  (`plunderandriffle/member-skills` PRIVATE @
+  `777d75af6e32b40264ac8f08a18d06d38f9ad180`). README still labelled
+  **Unverified** — the fresh-account rebuild (Phase E) has not run.
+
+- **Verified (v1.1.1, 2026-12-03):** the Phase E correction-cycle
+  release — kit v1.1.1 at pin
+  `69588723d6014dfff52d63e2c3f179ec52e8823a`, read back anonymously:
+  repo `public`, MANIFEST.json re-verified against an anonymous clone
+  at the pin **59/59** (sha256 + bytes, 0 bad / 0 missing), `source/`
+  export 34 files byte-identical to the live Space tree except
+  `source/package.json` (SDK dependency deliberately pointed at the
+  vendored tarball `source/vendor/space-sdk.tgz`), 64 actions / 14
+  migrations / 12 privileged contracts, secret-pattern scan 0 hits,
+  filtered AgentShield PASS, inert test PASS (public, anonymous,
+  nothing in the kit sends or spends on its own). Carries the fixes
+  for all 9 Phase E defects + 5 inventions from the first cold-build
+  run; the Phase E re-run at this pin is the gate for the Unverified
+  label.
+
+- **Verified (v1.1.2, 2026-12-03):** the Phase E N-fix-cycle release —
+  kit v1.1.2 at pin `efe48bff3fa4baed89a8373634812e467ec675a9`, read back anonymously:
+  repo `public`, repo page 200, MANIFEST.json re-verified against an
+  anonymous clone at the pin **63/63** (sha256 + bytes, 0 bad /
+  0 missing / 0 extra), 65 actions / 14 migrations / 12 privileged
+  contracts / 19 tables, secret-pattern scan 0 hits, filtered
+  AgentShield PASS, inert test PASS. Fixes the cold re-run's deeper
+  findings in the shipped source: **N1** the privileged mail-vendor
+  client resolves from the member's own environment
+  (`THANKS_IO_CLIENT_PATH` / `SPACE_WORKSPACE_ROOT` + their
+  custom.thanks-io connector registration) — no house path remains in
+  the shipped server/client source; **N2** the four paint-lane
+  style-reference paintings ship in the kit
+  (`source/assets/style-references/`, byte-identical) with
+  member-relative reference/executor dirs; **N3** the Find Leads dual
+  gate is enforced in code — `recordFindLeadsEntitlement` records the
+  member-Muse read-back of both legs ($19 Whop purchase + P&R
+  bridge record), `startProspectRun` refuses readably with no record
+  or one leg, Autopilot sweeps wait, `getBoard` exposes
+  `find_leads_access`; VERIFY Fixture 5 added, harness executes the
+  gate cases (**18/18 PASS** from the kit tree, after a cold
+  `bun install`; server + client typechecks clean); **N4** VERIFY
+  Fixture 2 + SPEC tell one story (outreach = member-Muse lane
+  outside the unlock; Find Leads finds only, 50 leads); **N5**
+  harness README kit-relative. Kit deviations from the live house
+  Space are documented in the kit README (live Space unchanged, its
+  deploy still held). README still labelled **Unverified** — Phase E
+  Run 4 DID run at this pin (F0/F2/F3/F4 + dual gate PASS, harness
+  18/18, 0 inventions) and a fresh-chat re-run on 2026-12-03
+  re-confirmed it (manifest 63/63, typechecks clean, harness 18/18);
+  F1 (agent-to-agent connect) and F5 (first win) have NOT run, and
+  they are what the Unverified label now rests on.
+
+- **Verified (v1.1.3, 2026-12-03):** the teeth-alignment release —
+  kit v1.1.3 at pin `a6c7d7c402d8e2ba60111e1e31b9dae24fdf99d0`, read
+  back anonymously: repo `public`, MANIFEST.json re-verified against
+  an anonymous clone at the pin **63/63** (sha256 + bytes). Docs
+  only, no source change: README, KEYS.md and the scoped prompt now
+  speak the live teeth build's language — the bridge code is bound
+  to the invite, the exchange claims attribution server-side and
+  returns the `onboarding` grant (`grant.attribution.vendorLink`),
+  and the Day-0 checklist is server-tracked
+  (`get_onboarding_state` / `complete_onboarding_step` /
+  `get_onboarding_help`, with `prepare_gift_handoff` reporting the
+  giver's link state). The scoped prompt in this repo and in the
+  TYE kit at this pin are byte-identical. Still **Unverified** —
+  F1/F5 remain, as above.
 
 ## 2. Super Muse Studios
 

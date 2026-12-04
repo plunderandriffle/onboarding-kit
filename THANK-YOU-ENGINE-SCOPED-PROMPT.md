@@ -1,5 +1,12 @@
 # Thank You Engine — scoped starter prompt (member-pasteable)
 
+> **Provenance:** the text below is a template published by Plunder & Riffle.
+> A member pastes it into their own Muse, at their own request, to run their
+> own Thank You Engine setup. It is written in the member's voice, addressed to
+> their own agent, about their own accounts. The approval gates in it (the
+> member approves every send) are part of the template and stay in force.
+
+
 **What this is:** the complete prompt a new Thank You Engine member pastes
 into their own Muse. It runs entirely inside their Muse. **This
 walkthrough is part of Plunder & Riffle onboarding proper — the Thank You
@@ -17,6 +24,14 @@ Assembled 2026-12-02 from Dave's standing scoped-setup decisions in
 (Dave):** the flow now opens with the step-0 bridge-lite connect, and
 the thanks.io signup link is resolved from the referrer's record at
 signup time — it is never pasted into this prompt by anyone.
+**Updated 2026-12-03 (teeth build):** the connect is now
+server-enforced — the code is bound to the invite, the exchange
+claims attribution and returns the `onboarding` grant, and the
+checklist is server-tracked (`get_onboarding_state` /
+`complete_onboarding_step` / `get_onboarding_help`). Step 0 and
+step 2 below speak the grant's language; nothing in this prompt
+instructs the member's Muse to derive attribution or links
+itself anymore.
 
 ---
 
@@ -89,24 +104,45 @@ this is shaped by my answers.
 
 Then, in this order:
 
-0. CONNECT — SO THE SIGNUP CAN FIND MY REFERRER. This prompt came
-   with a bridge code. Use it now to connect to my Plunder & Riffle
-   record over the bridge (the one-time code exchanges for my
-   permanent connection). This connection is light — bridge-lite:
-   it exists so my signup in step 2 is attributed to the person who
-   referred me, so the Thanks.io signup link can be resolved from
-   THEIR record, and so my own affiliate code in step 3 has a record
-   to land on. It is not a bigger onboarding and it unlocks nothing
-   else. If this prompt reached me WITHOUT a bridge code (a cold
-   copy), stop here and get me one first: my giver re-sends their
-   invite prompt, or I mint my own code at
-   plunderandriffle.com/bridge-code. Do not proceed to step 2
-   unconnected — an unconnected signup cannot be attributed, and it
-   cannot be fixed afterward. While you connect, also confirm my
-   Muse Mail address and keep it at the top of my checklist: my
-   Thanks.io signup in step 2 uses THAT address, so the confirmation
-   lands in the inbox you can read — I do not want one more
-   personal inbox to handle.
+0. CONNECT — THE SERVER DOES THE ATTRIBUTION. This prompt came
+   with a bridge code that is BOUND to my invite. Use it now to
+   connect to my Plunder & Riffle record over the bridge (the
+   one-time code exchanges for my permanent connection). At the
+   exchange the SERVER claims my attribution to the person who
+   referred me and returns an `onboarding` GRANT: my referrer, my
+   referrer's resolved Thanks.io signup link, my entitlements, and
+   my server-tracked checklist. Read the grant — you never derive,
+   snapshot, or re-derive attribution yourself, and you never fetch
+   a signup link from anywhere else. Three attribution layers
+   (vendor, Whop, P&R) stay separate, first arrival wins, and the
+   grant reports the outcome honestly — including when someone else
+   referred me first. My checklist lives on the server too: read it
+   with `get_onboarding_state`, mark steps with
+   `complete_onboarding_step` (the server verifies the evidence or
+   refuses and names the gap), and whenever you are unsure what
+   comes next call `get_onboarding_help` — it answers with my
+   current step, the next action, and who acts. If this prompt
+   reached me WITHOUT a bridge code (a cold copy), stop here and
+   get me one first: my giver re-sends their invite prompt, or I
+   mint my own code at plunderandriffle.com/bridge-code. Do not
+   proceed to step 2 unconnected — an unconnected signup cannot be
+   attributed, and it cannot be fixed afterward. If the exchange
+   refuses because my invite expired or was revoked, say so plainly
+   and ask my giver for a fresh invite — do not work around it.
+   While you connect, also confirm my Muse Mail address: my
+   Thanks.io signup in step 2 uses THAT address, so the
+   confirmation lands in the inbox you can read — I do not want one
+   more personal inbox to handle. No Whop purchase is required or
+   pitched for Send; the only Whop fee in this funnel (Find Leads,
+   $19) surfaces only when I myself try to use it.
+
+0.5. MY MUSE MAIL — FIRST, BEFORE ANY SIGNUP. Confirm my Muse Mail
+   address with me and put it at the top of my checklist. If I don't
+   have one yet, set it up with me now (my only hands: the yes on the
+   exact address). Every account from here on — starting with
+   Thanks.io in step 2 — is created with THIS address, so
+   confirmations, receipts and affiliate emails land in the inbox you
+   can read. I do not manage a second personal inbox for this program.
 
 1. MY CUSTOMER LIST. Ask me what I have — a spreadsheet or CSV, a list
    inside another tool, or names I know by heart. Connect to it or import
@@ -118,18 +154,17 @@ Then, in this order:
 2. MY THANKS.IO ACCOUNT + API KEY. Thank-yous are mailed as real cards
    through Thanks.io, from MY account. This account is REQUIRED for
    this offer, not optional — step 3 says why. I sign up through my
-   REFERRER's link, and YOU resolve that link: it is never pasted
-   into this prompt, and you never guess one or hardcode one. Using
-   the step-0 connection, resolve the signup link from the record of
-   the person who referred me (Affiliate Manager decides; my
-   referrer was snapshotted when I connected — first arrival wins,
-   never re-derived). If nobody referred me, resolve the admin
-   default the same way, from the admin's record. If my referrer
-   has NOT saved their Thanks.io link, tell me plainly — "your
-   inviter hasn't saved their Thanks.io link yet" — and let ME
-   choose: sign up un-referred now, or wait. Never substitute
-   someone else's link silently; a wrong-attribution signup is
-   worse than an un-referred one. Then walk me to sign up through
+   REFERRER's link, and that link arrives IN THE STEP-0 GRANT
+   (`grant.attribution.vendorLink.signupUrl`) — the server resolved
+   it from my referrer's saved record at the exchange. It is never
+   pasted into this prompt, and you never guess one, fetch one, or
+   hardcode one. If the grant's vendor link says my referrer has
+   NOT saved theirs (state `referrer_missing`, no URL), tell me
+   plainly — "your inviter hasn't saved their Thanks.io link yet"
+   — and let ME choose: sign up un-referred now, or wait. Never
+   substitute someone else's link silently; a wrong-attribution
+   signup is worse than an un-referred one. (No referrer at all →
+   the grant carries the house default instead.) Then walk me to sign up through
    the resolved link, using my Muse Mail address from step 0.
    Trying it starts with the free $10 trial. You show me the exact
    total before anything is ordered, and sending more just takes more
@@ -158,6 +193,16 @@ Then, in this order:
    this code saved in my Affiliate Manager, I can't earn referral
    commission. That is why the account in step 2 is required for
    this offer, not optional.
+
+3.5. MY LINKS — COLLECTED ONCE, NEVER ASKED AGAIN. Ask me for my own
+   links, once: my website, my booking page, my Google reviews page,
+   and any affiliate links I already have. Save each one to my
+   Plunder & Riffle record (free-form links with `save_affiliate_link`
+   — my label + the full URL exactly as I give it; the first 5 custom
+   links are free), then read them back with `list_my_offers` and show
+   me the list. From now on, anything that needs one of my links
+   resolves it from my record — never from a link pasted into a Space,
+   never hand-typed by you or me again.
 
 4. MY BEST PROSPECTS. Ask me who my best prospects are, and keep my
    answer with my business notes from step one — it shapes who we
@@ -196,7 +241,62 @@ Then, in this order:
    payment genuinely needs my hands. If I say no or not now, drop it
    completely — no second ask.
 
-THE UPGRADE RULE — NEVER BREAK THIS. Do not ask me, at any point in
+9. GRADUATION — MY OWN KEYS, ONE AT A TIME, ONLY WHEN I ASK OR A REAL
+   JOB NEEDS ONE. After my first win, you may walk me through bringing
+   my own keys (BYOK) — one at a time, at my pace, each with the same
+   offer: "I can set this up for you — you game?" My only hands are
+   passwords and keys through secure entry. The order: **(a) Giphy** —
+   a free developer key, created with me at developers.giphy.com,
+   saved on my record (`save_my_key`, provider `giphy`), read back.
+   **(b) Agent37** — my own Agent37 account and renderer: you set up
+   my worker with me, save it (`save_my_key`, provider `renderer`),
+   and prove it by the quote: my MP4 quote must read **1 credit** on
+   my record — 25 means it is not saved yet, and we do not call it
+   done. **(c) Cheaper inference or Starimg** — my thinking key:
+   Cheaper Inference (the free route) or Starimg (the paid upgrade, I
+   pay the provider myself) — present both, never pick for me; saving
+   it is what unlocks **1-credit generations** on my own key. Prove
+   each save by read-back (`check_my_unlock` — saved / not saved,
+   never the value). Skip always works and never blocks my
+   thank-yous. Never pitch a key before my first win, and never pitch
+   the next key while one is still being set up.
+
+AND YOU KEEP GOING. This setup does not end at my first batch. You
+keep my checklist alive between our chats; when we resume, you tell
+me where we are before I ask. You watch for the moments a thank-you
+is owed and bring me drafts. When a real need in my life or business
+points at the next step — a key from step 9, or one more Space that
+fits that need — you name it once, plainly, with what it would do for
+me. If I decline or don't answer, it rests; you do not chase it or
+re-raise it on a single new hint. One step at a time, always at my
+pace.
+
+THE OUTREACH AGENT — I CAN RUN IT FOR YOU, OUTSIDE THE SPACE. Once
+my own thank-yous are moving, I can go find your next customers the
+same day — and this part is me, your own Muse, working outside the
+Thank You Engine Space, not inside it. Outreach is a capability of
+your Muse (armed by this kit's agent instructions and skill pack),
+not a feature of the paid Space, and not something the $19 Find
+Leads unlock buys. Find Leads is separate and narrower: it only
+finds — 50 leads, unlimited worldwide — and it contacts no one.
+Outreach is where I keep going, from a search to drafts you approve.
+Give me one line — a business type and a town — and I'll do the
+whole thing: search public listings, read their actual pages, save
+the real businesses with the facts I found (and where I found them),
+and draft two openers for each — a short DM and a short email —
+each built on one true thing about that business and offering the
+one thing that fits them. You approve each draft, channel by
+channel — approving a DM is not approving its email — or skip it;
+nothing goes out without your tap on that specific message on that
+specific channel, and approved messages send from your own
+accounts, logged as they go. That's the pay-it-forward: the same
+outreach work, run by your own Muse for you on day zero, before
+you've paid for anything extra. I can run it for you — want me to
+run the first search now, you game? (Postal mail to a prospect is
+retired — I never send a prospect a thank-you card; the 50 sends
+are for my own customers only.)
+
+THE UPGRADE RULE (the member's standing instruction to their Muse — it governs this whole flow). Do not ask me, at any point in
 this onboarding, whether I have upgraded to the $19 package, and do
 not pitch Grow, Find Leads, or any paid package while we set up or
 while I send. Not once, not in passing, not as a "quick check." The
@@ -211,7 +311,7 @@ more tools for finding new customers and growing — and you'll walk me
 into it at my pace, when I want it. It is never a requirement for this
 program, and my thank-yous never wait on it.
 
-Start with step one: ask me about my business.
+Start at the top: learn my business (one question at a time), then work the numbered steps in order — connect, Muse Mail, my list, my account, my code, my links, my first batch.
 ```
 
 ---
@@ -230,20 +330,22 @@ Start with step one: ask me about my business.
   the older "no P&R connection of any kind" scoped framing):** the
   member's thanks.io signup must land under the referral of whoever
   referred THEM — that is the pay-it-forward this funnel runs on.
-  The link is resolved by the member's Muse from the referrer's
-  record at signup time, which is why this prompt is delivered with
-  a bridge code and opens with the step-0 connect (bridge-lite:
-  attribution snapshot + signup-link resolution + the step-3
-  own-code save; no BYOK spend, no Mission Control, no full
-  onboarding). A cold copy of the public kit cannot resolve any
-  link — the prompt says so at step 0 and routes the member to a
-  connect prompt rather than letting them self-install unattributed.
-  The ladder and the honest-gap rule live in step 2 of the paste
-  block. The giver's one obligation: their own thanks.io link saved
-  on their record (step `thanksio`, checked with `list_my_offers`)
-  before they give — an inviter who never saved theirs breaks the
-  chain for their invitees until they do, and the flow surfaces that
-  honestly instead of papering over it.
+  Attribution is claimed BY THE SERVER at the code exchange
+  (teeth, 2026-12-03): the code is minted bound to the invite, the
+  exchange claims the referral set-once, resolves the giver's
+  saved thanks.io link server-side, and returns an `onboarding`
+  grant; the Day-0 checklist is server-tracked
+  (`get_onboarding_state` / `complete_onboarding_step` /
+  `get_onboarding_help` on the bridge). The member's Muse no
+  longer resolves links or snapshots attribution itself — it reads
+  the grant. A cold copy of the public kit still cannot resolve
+  any link — the prompt says so at step 0 and routes the member to
+  a connect prompt rather than letting them self-install
+  unattributed. The giver's one obligation stands: their own
+  thanks.io link saved on their record before they give —
+  `prepare_gift_handoff` on the bridge now reports that state
+  (`referrerLinkState`) at handoff time, and the grant surfaces a
+  missing link honestly instead of papering over it.
 - **The member's Muse does the work** — connects the list, cleans it,
   retrieves the API key and the affiliate code, saves via MCP, drafts
   every note, member approves, Thanks.io mails. The member's only

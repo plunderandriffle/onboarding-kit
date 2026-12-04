@@ -4,28 +4,28 @@
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
-      "sha256": "572c30797ad296d868bf82a928d68dffaa7de2d7d8477d6c6b5bd787004e3ffe",
-      "bytes": 9697
+      "sha256": "19dd5924bb975df51ee58c7d446fadc38de8cd69ef8809ef7344aada2bb12b6f",
+      "bytes": 9968
     },
     "README.md": {
-      "sha256": "25f0ae888c4435586594c25b96ddeabcf2f0bc41657931f3730eae7392bb86c4",
-      "bytes": 6195
+      "sha256": "093aed24cd53b91c1694923b9feef6a175658c3b7c577cd0d5bd4cd2d82e1f77",
+      "bytes": 7055
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
-      "sha256": "c4328080b59b992c890075cb2d0a7b9794fac7afd9c94ffcefd9ac21e0abff0e",
-      "bytes": 19044
+      "sha256": "fec88ad3b9fc35b5f585097a5ac3cbb359e829889d17623a49c9ee78d3bd3f7f",
+      "bytes": 26821
     },
     "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
-      "sha256": "dbeffbff14e700829ec2d20d01db333afefc7dc75aac7c26af032833b27340f0",
-      "bytes": 16032
+      "sha256": "437642c00e5a66e5432336dbe5e2e7e9885e98a36fe9d16ed8e05e93b9bc84af",
+      "bytes": 22440
     },
     "skills/ninety-nine-nine/SKILL.md": {
       "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25",
       "bytes": 10877
     },
     "skills/onboarding-helper/SKILL.md": {
-      "sha256": "24fa8d65760955323a5441139ca4114bf3ef9b1e1b19d5239f0eb31ec25922df",
-      "bytes": 10836
+      "sha256": "f55e23b54cdd91527d1ace621e205d6421a4a8e23010b140354d20829daac808",
+      "bytes": 11079
     },
     "skills/onboarding-helper/skill.yaml": {
       "sha256": "3e86ca84a07993419e7b3d1a04579e5ee395709ba9a8a9f94a85212373373d3c",
@@ -36,8 +36,8 @@
       "bytes": 9144
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "sha256": "84b8e42aaca7a17e1cf2789083e2bce1016964336ff896895667f2723c2d1002",
-      "bytes": 42662
+      "sha256": "502821908dc690993c92b69b5244aceee402e2b22dfccd51d32b4515fe7283ca",
+      "bytes": 43693
     }
   }
 }

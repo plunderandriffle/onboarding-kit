@@ -44,11 +44,12 @@ anyone else's:
    links, before the member joins Muse — the code can only be redeemed
    in the **first 48 hours** after they join, so the code travels first,
    not after.
-2. **Your Fish Audio signup link (optional):**
-   `<<YOUR FISH AUDIO LINK — or delete this line>>`
-   Only needed if the member will do the Fish Audio unlock and has no
-   saved link of their own yet. Skip is always allowed, so deleting this
-   line never blocks anything.
+2. **Your Fish Audio signup link — record-resolved, never hand-carried:**
+   confirm your Fish link is saved on your record (`list_my_offers`,
+   step `fishaudio`) before sending; the member's Muse resolves it
+   from your record, as with thanks.io. Only needed if the member will
+   do the Fish Audio unlock. Skip is always allowed, so this never
+   blocks anything.
 3. **The Space this member is getting:**
    `<<SPACE NAME>>` — in the paste block below, the kit link for that
    Space is already listed first; if it's a different Space, move its
@@ -61,9 +62,9 @@ are not pasted into it):
 - The **super-muse-onboarding** skill file — the route the member's
   Muse runs. (House copy: `~/workspace/custom-skills/super-muse-onboarding/SKILL.md`.)
 - The **ninety-nine-nine** skill file — the 99.9 Framework is part of
-  the core-skill upgrade every Super Muse installs at onboarding. Until
-  its presence inside the Skillsync install pack is verified live, the
-  giver supplies the file itself. (House copy:
+  the core-skill upgrade every Super Muse installs at onboarding. It
+  rides in the onboarding kit git's own `skills/` folder; the giver
+  supplies the file itself from there. (House copy:
   `~/workspace/custom-skills/ninety-nine-nine/SKILL.md`.)
 
 **After you send it, one check tells you the handover worked:** the
@@ -82,8 +83,9 @@ Get Muse redemption check and gift sections; the 2026-11-30 snapshot
 in `~/workspace/whoparmy/ONBOARDING-STARTER-PROMPT-2026-11-30.md` is
 superseded by it). Route, checklist, connect and kit details =
 `super-muse-onboarding` skill, cold-run revision 2026-12-02. Links
-verified live 2026-12-02: Skillsync page public with skill v5; both
-kit pages 200; /build reachable.*
+verified live 2026-12-02: both kit pages 200; /build reachable.
+(Skillsync is an optional mirror only — never the only copy, never a
+step setup waits on.)*
 
 ---
 
@@ -160,7 +162,8 @@ MY HANDOVER DETAILS
   If the window has passed, say so in one line and carry on; never
   promise me a reward amount — Muse's own screens state the terms.)
 - My referrer's Fish Audio signup link (for the Fish unlock, if I do
-  it): <<YOUR FISH AUDIO LINK — or delete this line>>
+  it): resolved from my referrer's record (`list_my_offers`, step
+  `fishaudio`) — never hand-carried, never typed.
 
 CONNECT — one time, permanent. I sign in at
 whop.plunderandriffle.com, open /bridge-code, mint a permanent bridge
@@ -171,12 +174,13 @@ me for a bridge code or an API key while a saved connection verifies.
 Prove the connection with check_my_unlock, list_my_offers, and
 get_account on my record.
 
-INSTALL — my core skills. The install lane is Skillsync (one link,
-install only): https://app.skillsync.com/iammagicdave/plunder-and-riffle
-Install the core-skill upgrade from there (replicator, Design Engine,
-taste finish gate). One skill travels as a file, sent with this
-message: ninety-nine-nine (the 99.9 Framework) — install it from the
-file, and name what actually loaded; never fake an install.
+INSTALL — my core skills. They ride inside the onboarding kit git
+itself (the `skills/` folder: super-muse-onboarding, ninety-nine-nine,
+onboarding-helper, sitdown-muse-callin) — install from the kit files
+sent with this message (replicator, Design Engine, taste finish gate
+ride the Space kits) and name what actually loaded; never fake an
+install. Skillsync, if offered at all, is an optional mirror — never
+the only copy and never a step my setup waits on.
 
 KITS — the skills for the Space I'm getting ride inside its kit.
 - Mission Control kit: https://www.plunderandriffle.com/kits/mission-control-2/

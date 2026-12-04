@@ -55,11 +55,25 @@ the steps are:
      the template, with the Space's kit link first in the paste block.
      The member's Muse runs the full route in
      `skills/super-muse-onboarding/SKILL.md`.
-   - `scoped` → the Space's prompt variant only (today:
-     `THANK-YOU-ENGINE-SCOPED-PROMPT.md`), plus that Space's own
-     connections. Nothing from the full route leaks in — no bridge
-     connect, no five unlocks, no Agent37, no Board, no Mission
-     Control. The assembled handover is leak-checked before it ships.
+   - `scoped` → the Space's prompt variant only, plus that Space's own
+     connections. Nothing from the full route leaks in — no five
+     unlocks, no Board, no Mission Control, no /build prompt. **One
+     named exception, Thank You Engine: its prompt opens with a single
+     bridge-lite connect used only for attribution, signup-link
+     resolution, and the member's own affiliate-code save, and its
+     final step may name Fish Audio and Agent37 as starter offers.
+     That exception is part of the scoped flow, not a leak.** The
+     assembled handover is leak-checked before it ships.
+     **Teeth (2026-12-03):** that connect is now server-enforced —
+     the bridge code is bound to the gift invite, the exchange
+     claims the attribution and returns an `onboarding` grant
+     (referrer, resolved signup link, entitlements, checklist), and
+     the Day-0 checklist is server-tracked on the bridge
+     (`get_onboarding_state`, `complete_onboarding_step`,
+     `get_onboarding_help`). The member's Muse reads the grant; it
+     never derives attribution or links itself. A giver checks
+     their own link state before handing over via
+     `prepare_gift_handoff`.
 4. **Fill the giver fields** from the giver's OWN record — never copied
    from anyone else's: their Muse invite code (it travels with the
    download links; the member's redemption window is their first 48

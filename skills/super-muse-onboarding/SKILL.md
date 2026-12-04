@@ -60,9 +60,9 @@ DM / signup moment — never in a post, a group post, or a comment.
 **Update — 2026-12-02, Dave's order: `ninety-nine-nine` (the 99.9
 Framework) joins the Stage 3 core-skill upgrade** — every Super Muse
 installs it at onboarding, alongside the replicator, Design Engine, and
-taste finish gate. Giver's Checklist item 5 now obliges the giver to
-supply the skill file until its presence in the Skillsync install pack
-is verified live (pack contents unverified at this edit — the Skillsync
+taste finish gate. Giver's Checklist item 5 obliges the giver to
+supply the skill file from the kit git's own `skills/` folder
+(Skillsync is an optional mirror only, never load-bearing — its
 connector returned 401 on 2026-12-02). The skill itself is proven
 house-side: 3/3 clean-room reproduction trials, 2026-12-02.
 
@@ -170,7 +170,7 @@ contract in its own description).
 
 ---
 
-## Your tools — the P&R bridge, exactly 25 (verified live 2026-12-02)
+## Your tools — the P&R bridge, at least these 25 (verified live 2026-12-02; live tools/list wins — the bridge has since grown, e.g. the gift-invite tools, 31 total at 2026-12-03)
 
 Your P&R connection is the **bridge**. These are all the tools it has.
 If a step seems to need a tool that is not on this list, the step uses
@@ -221,23 +221,26 @@ stage cannot run:
    Mission Control — https://www.plunderandriffle.com/kits/mission-control-2/
    Super Muse Studios — https://www.plunderandriffle.com/kits/super-muse-studios/
    *(Blocks: Stage 6 and the Studios verification.)*
-5. **The Skillsync install link** for the core-skill upgrade:
-   https://app.skillsync.com/iammagicdave/plunder-and-riffle
-   (install lane only — Whop keeps all sales). *(Blocks: the Stage 3
-   core-skill upgrade; kits also carry skills inside them — check a
-   downloaded kit before reporting a skill missing.)* The core-skill
-   upgrade includes **ninety-nine-nine (the 99.9 Framework)** by Dave's
-   order (2026-12-02). Until its presence in the install pack is
-   verified live, the giver must include the `ninety-nine-nine` skill
-   file itself in this handover; the member's Muse installs it from
-   whichever source actually carries it and names what loaded — never
-   a faked install.
+5. **The core skills, from the onboarding kit git's own `skills/`
+   folder** (super-muse-onboarding, ninety-nine-nine, onboarding-helper,
+   sitdown-muse-callin) — install from the kit files in this handover.
+   *(Blocks: the Stage 3 core-skill upgrade; Space kits also carry
+   skills inside them — check a downloaded kit before reporting a
+   skill missing.)* The core-skill upgrade includes **ninety-nine-nine
+   (the 99.9 Framework)** by Dave's order (2026-12-02): the giver
+   includes the `ninety-nine-nine` skill file itself in this handover;
+   the member's Muse installs it from the kit files and names what
+   loaded — never a faked install. Skillsync, if offered at all, is an
+   optional mirror — never the only copy and never a step setup waits
+   on.
 6. **The explainer video link**, if the giver wants it shown first
    (Stage 1). It lives in the starter prompt; if it is not there, skip
    the video — do not search for one.
-7. **The referrer's Fish Audio signup link**, if the member will do
-   Unlock 5 and has no saved link of their own yet. *(Blocks: Unlock 5
-   only; skip is always allowed.)*
+7. **The referrer's Fish Audio signup link — record-resolved, never
+   hand-carried:** confirm your Fish link is saved on your record
+   (`list_my_offers`, step `fishaudio`) before sending; the member's
+   Muse resolves it from your record, as with thanks.io. *(Blocks:
+   Unlock 5 only; skip is always allowed.)*
 
 After handing over, the giver checks one thing: the member's Muse can
 run the four connection reads in Stage 1 and quote them back. If it
@@ -350,11 +353,13 @@ Checklist, items 1–2).
 
 ## Stage 2 — Step 0: the mail decision (ask first, before any account)
 
-- One question, first: **Muse Mail or Gmail?** Offer Muse Mail
-  (`<handle>@muse.ai` — propose the address from the member's chosen name,
-  show the exact address, create only on their yes for that exact address;
-  it cannot change later) or their confirmed-readable personal email as
-  the anchor. An AgentMail setup on the anchor is **unverified as a
+- Default first: **Muse Mail**. Propose the member's Muse Mail address
+  (from their chosen name; show the exact address; create only on their
+  yes for that exact address — it cannot change later). This is the
+  anchor because it is the inbox you can read: every account from here
+  on is created with it. Only if the member declines Muse Mail, use
+  their confirmed-readable personal email and note in the checklist
+  that confirmations will land outside your view. An AgentMail setup on the anchor is **unverified as a
   member route** (see the changelog) — offer it only if the member's own
   Muse actually has that connection; never promise it.
 - The address chosen here creates **every account from here on** (LLM
@@ -363,6 +368,11 @@ Checklist, items 1–2).
   the verification code round-trips.
 
 ## Stage 3 — The five unlocks (one at a time, read-back proof each)
+
+Route note: for a member whose starting Space is scoped (Thank You
+Engine), this stage does NOT run during onboarding — their BYOK
+graduation is step 9 of the scoped prompt, after their first win.
+This stage is for full-route members only.
 
 Same shape five times: learn first (what it is, why, what happens next) →
 the three choices said out loud — **"I can set this up for you — or say
@@ -388,14 +398,17 @@ read-back — saved / not saved is all you ever report.
    three confirmed in the live catalog on 2026-12-02), read back with
    `list_my_offers`. A member bringing an existing account leaves that
    link pending for Mission Control — never hunt through their account
-   for it. Read-back unlocks the $0.01 generation rate.
+   for it.
 2. **Thinking key (LLM)** — present the choice, never pick silently:
    **Cheaper Inference** (free route) or **Starimg** (paid upgrade; the
    member pays the provider themselves) or "I have a key" for an existing
    OpenAI-compatible key. Save with `save_my_key` (provider `llm` for
    Cheaper Inference or their own key, `starimg` for Starimg — both
-   verified in the live schema). One minimal live verification call after
-   saving. If that call would spend credits, quote it and get the go
+   verified in the live schema). This save is what unlocks 1-credit
+   generations on the member's own key — say it in those words, and
+   prove it with the `check_my_unlock` read-back plus, if the member
+   approves the spend, one minimal live generation quoted at 1 credit
+   before it runs. One minimal live verification call after saving. If that call would spend credits, quote it and get the go
    first — or mark the verification "unverified-by-cost" and say so.
 3. **Giphy** — free developer key, created together in the member's
    browser at developers.giphy.com (their account, their app), then saved
@@ -418,9 +431,10 @@ upgrade** (replicator, Design Engine, taste finish gate, and
 **ninety-nine-nine — the 99.9 Framework**, Dave's order 2026-12-02: the
 certainty-before-creation skill every Super Muse installs at onboarding,
 so the member's Muse tiers tasks, does homework before questions, asks
-one batched question set with defaults, and delivers with proof; Skillsync is the
-install lane only, Whop keeps all sales — install link in the Giver's
-Checklist; kits also carry skills, so check a downloaded kit before
+one batched question set with defaults, and delivers with proof; the
+core skills install from the onboarding kit git's own `skills/` folder
+— see the Giver's Checklist; Skillsync is an optional mirror only,
+never the only copy and never a step setup waits on; kits also carry skills, so check a downloaded kit before
 reporting one missing, and **never fake an install: name what actually
 loaded**), **Kaggle + TTS voice lab** (power tool, never blocks; the
 Studios kit's `VOICE-LAB-KAGGLE.md` on the kit page is the guide), and the
