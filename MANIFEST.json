@@ -1,6 +1,6 @@
 {
   "repo": "plunderandriffle/onboarding-kit",
-  "generated": "2026-12-03",
+  "generated": "2026-12-05",
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
@@ -36,8 +36,8 @@
       "bytes": 9144
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "sha256": "502821908dc690993c92b69b5244aceee402e2b22dfccd51d32b4515fe7283ca",
-      "bytes": 43693
+      "sha256": "a47d00998e091a84ff3b7c15ae3d4713a5671618f46f4ad0614be454d091f4f5",
+      "bytes": 39845
     }
   }
 }
