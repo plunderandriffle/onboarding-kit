@@ -432,6 +432,65 @@ checked server-side, is the gate.
 
 ---
 
+## 5. Song Studio
+
+- **Onboarding depth:** `full` — decided from the S1 audit: this is a
+  hosted store Space on the Day-0 route (bridge connect → entitlement
+  → the Space in the member's shell), the same shape as Super Muse
+  Studios, not a member-accounts-only scoped build like Call Desk.
+- **Landing page URL:** https://www.plunderandriffle.com/songs —
+  LIVE (200 read back 2026-12-05, whoparmy deploy dc6d416; the page
+  carries the bridge-code CTA and no form).
+- **Kit page URL:** https://www.plunderandriffle.com/kits/song-studio/
+  — LIVE (200 read back 2026-12-05; signed-out file route refuses
+  401; the page's Buy href is the Whop checkout URL below, verified
+  character-for-character against the plan read-back).
+- **Repo URL:** https://github.com/plunderandriffle/truth-bomb-studio-kit
+  — LIVE, PUBLIC, pinned commit
+  `67566e3a35d81ae58c2aa74be4569db0c0240dba` (kit v1.0.0; MANIFEST.json
+  re-verified 19/19 from the public side at the pin). Naming follows
+  the `<space-slug>-kit` rule from the Space slug `truth-bomb-studio`;
+  catalog slug `song-studio`. The kit is instructions + the buyer's
+  own engine connection — inert without a member's own P&R bridge
+  key; the engine entitlement, checked server-side, is the gate.
+- **Whop:** product `prod_NOZ3a6H1AFw7m` ("Song Studio"), plan
+  `plan_lMvZtbhYyFswu` — $19 one-time, visible, buy-now, read back
+  from Whop production 2026-12-05. Checkout:
+  https://whop.com/checkout/plan_lMvZtbhYyFswu. Access only — no
+  credits are bundled with the purchase (the bundle was retired
+  2026-12-04).
+- **Prompt variant:** full route — the Day-0 Handover Packet with this
+  kit link carried in its paste block; the kit's own `BUILD-PROMPT.md`
+  carries the starter prompt for a direct build.
+- **Required connections (this Space only):** the P&R bridge
+  connection (the hosted Space + house-engine renders run through it).
+  Optional graduations, never gates: the member's own GPU lane
+  (their own account; the house registers only the lane's app URL +
+  app secret via secure capture — the account token is never
+  collected). The funnel: the member's first song is **FREE** on the
+  public studio page and comes first → then Whop, **$19 one-time**,
+  which includes this kit → then Super Muse free (the fee never
+  buys Super Muse).
+- **First proof (day-0 win):** their first real generated song,
+  heard — free, before any payment is discussed.
+- **First-win lane:** `plain` — decided from the S1 audit: the first
+  win is delivered on the public front door with no account and no
+  connection at all, so it lives on the plain side of the split; the
+  connection is the graduation after the win, never the gate. (The
+  Space's deeper use — Ralph threads on the member's record, the
+  saved library, in-Space generation — is the connected side.)
+- **Giver fill-ins:** none named yet.
+- **Verified:** S0 end-to-end in the house Space, 2026-12-05 (create →
+  Ralph chat with draft edit → Generate → engine render → `ready`
+  read back in the Space with a playable audio URL; audio verified
+  30.000s). S2–S5 read-backs 2026-12-05 (repo public at the pin;
+  kit page + /songs live; Whop product + plan read back; catalog
+  wired, kit-gate tests 9/9). Fresh-account leg **unproven** — closes
+  with the S7 fresh-account coupon purchase proof (a buyer tap on a
+  non-owner account; no coupon exists for this product yet).
+
+---
+
 ## Not yet registered (named so the helper never improvises)
 
 - **SEO Audit Stage (hosted)** — **P&R-KEY-REQUIRED / graduation-only,
