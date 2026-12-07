@@ -1,6 +1,6 @@
 {
   "repo": "plunderandriffle/onboarding-kit",
-  "generated": "2026-12-05",
+  "generated": "2026-12-03",
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
@@ -12,8 +12,8 @@
       "bytes": 7055
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
-      "sha256": "3cd44b2952c0e10a0232591aa41e9dc0e1337cebfab76ac717640d15d26299b5",
-      "bytes": 30259
+      "sha256": "7447674037e5d8ca595a8a7e501804f6ee6f76b8f9e5672578b01a4528bcd300",
+      "bytes": 30777
     },
     "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
       "sha256": "437642c00e5a66e5432336dbe5e2e7e9885e98a36fe9d16ed8e05e93b9bc84af",

@@ -78,10 +78,18 @@ checked server-side, is the gate.
   — **created 2026-12-03** (space-to-git-to-whop run, Dave's tap):
   PUBLIC (buildable kit — full source ships in-kit; inert without a
   member's own thanks.io account / Muse; the S2 visibility rule),
-  kit **v1.1.3**,
-  pinned commit `a6c7d7c402d8e2ba60111e1e31b9dae24fdf99d0`
-  (teeth-alignment commit, 2026-12-03 — docs only, no source change;
-  see Verified (v1.1.3) below. It supersedes the v1.1.2
+  kit **v1.1.5**,
+  pinned commit `8d9fd991d353c591d291583826c6938bd034fc2a`
+  (re-sync to the live Space's current build, 2026-12-06 —
+  $10-free-credit line per Dave's 2026-12-04 ruling, clarified
+  first-50-sends copy, bounded board loads (server 6s / gateway 6s /
+  client 15s), Trifecta warm skin, fresh-member harness 25/25 +
+  harness 19/19, MANIFEST verified 64/64, secret scan clean;
+  supersedes the v1.1.3 pin `a6c7d7c402d8e2ba60111e1e31b9dae24fdf99d0`
+  — v1.1.4 (Find Leads UNLIMITED + Telegram upsell card) shipped
+  2026-12-05 without a registry re-pin. The v1.1.3 pin was the
+  teeth-alignment commit, 2026-12-03 — docs only, no source change;
+  see Verified (v1.1.3) below. It superseded the v1.1.2
   Phase E N-fix-cycle pin `efe48bff3fa4baed89a8373634812e467ec675a9`,
   which superseded the v1.1.1
   pin `69588723d6014dfff52d63e2c3f179ec52e8823a`: N1 vendor-client
