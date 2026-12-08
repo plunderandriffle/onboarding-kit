@@ -56,7 +56,17 @@ entry only, `save_my_key`). Full protocol: "Account capture" in
 `skills/super-muse-onboarding/SKILL.md`. **Rule 0 — check first, create never-first** — opens every
 member-side flow: existing Muse Mail check, `get_account`,
 `check_my_unlock`, `list_my_offers`, in that order; anything already
-saved is done, never re-created, never re-asked. And no member is
+saved is done, never re-created, never re-asked — **on the member's
+own record only**: `themusefactory@muse.ai` / "Whop Content Factory"
+is Dave's house/admin account, and keys saved there (Fish Audio,
+Agent37, Starimg) are the admin's, never the member's — an agent
+reading that record is connected as the inviter/admin and must
+complete the member's own connect before Rule 0 counts anything as
+done (identity guard, SKILL.md Rule 0). **Telegram registration is
+Ada, in the first sitting:** the member opens
+**https://t.me/TheMuseFactoryBot** (@TheMuseFactoryBot), sends
+/start, and picks their Space — no BotFather, no member-created
+bot, no token (SKILL.md Stage 2B). And no member is
 ever sent to set up hosting or a worker: never set up Railway —
 if rendering quotes at house rates, that is house rendering for
 now.

@@ -34,13 +34,31 @@ and report what already exists:
 - **`check_my_unlock`** — which keys are already saved.
 - **`list_my_offers`** — which links are already saved.
 
-Anything already saved is **DONE** — never re-created, never
-re-asked. A signup flow starts only for an item a live read proved
-missing, and only when that item is actually needed for the current
-step. (Reset, Dave, 2026-12-07: a pre-existing account is the normal
-case, not an edge case — the failed run this rule answers created a
-second Muse Mail address and a duplicate vendor signup for a member
-who already had both.)
+**Identity guard — the reads only count on the MEMBER'S OWN record
+(Dave, 2026-12-08).** Before anything below counts as DONE, confirm
+the record you just read is this member's: `get_account`'s account
+name is the member's (or their business), and the Muse Mail address
+in play is the member's own @muse.ai address. **`themusefactory@muse.ai`
+and the account named "Whop Content Factory" are Dave's house/admin
+account — never the member's.** If the reads return that identity,
+you are connected as the inviter/admin (a gift invite read before
+its exchange, or a house test hand-off): the Fish Audio, Agent37,
+and Starimg keys saved on that record are the **ADMIN's keys, not
+the member's** — never report them to the member as theirs, never
+skip a vendor capture because of them, and never create or log into
+a vendor account using `themusefactory@muse.ai` or any address that
+is not the member's own. Stop, complete the member's own connect /
+gift exchange first, then re-run Rule 0 on the member's own record.
+The same applies to any inviter's record, not just the house one:
+an inviter's saved keys are never the member's DONE.
+
+Anything already saved **on the member's own record** is **DONE** —
+never re-created, never re-asked. A signup flow starts only for an
+item a live read proved missing, and only when that item is actually
+needed for the current step. (Reset, Dave, 2026-12-07: a pre-existing
+account is the normal case, not an edge case — the failed run this
+rule answers created a second Muse Mail address and a duplicate
+vendor signup for a member who already had both.)
 
 **The goal ladder (replaces every older ladder):** (1) Connect —
 gift-bound when a gift code exists; (2) first win in the member's
@@ -72,9 +90,14 @@ section exists to prevent:
 **The capture visit — you do it, in one sitting, only when the
 member's Space actually needs that vendor:**
 
-1. **Rule 0 first.** If `list_my_offers` already shows the link or
-   `check_my_unlock` already shows the key saved, that artifact is
-   DONE — never re-capture, never re-ask.
+1. **Rule 0 first — on the member's own record (identity guard
+   above).** If `list_my_offers` already shows the link or
+   `check_my_unlock` already shows the key saved **on the member's
+   own record**, that artifact is DONE — never re-capture, never
+   re-ask. A link or key visible on the inviter's or the house/admin
+   record (`themusefactory@muse.ai` / "Whop Content Factory") is
+   NOT the member's — it proves nothing about the member's accounts
+   and never skips this capture.
 2. **Sign up / log in yourself, on the member's Muse Mail address.**
    Every vendor account in this route is created with the member's
    @muse.ai address (Stage 2), so the verification code lands in the
@@ -410,6 +433,29 @@ and mean it for the whole route:
   voice). Say that one line back to lock it in. Proof: inbox exists,
   verification code round-trips.
 
+## Stage 2B — Ada on Telegram: register the member's Telegram (first sitting)
+
+Ada is the house Telegram bot — **@TheMuseFactoryBot**,
+**https://t.me/TheMuseFactoryBot**. She is how the member reaches
+their Spaces from Telegram and how approval cards, verdicts, and
+deliveries reach the member. Registering is a first-sitting step,
+not a graduation:
+
+1. Send the member the Ada link: **https://t.me/TheMuseFactoryBot**
+2. The member opens it, sends **/start**, and picks their Space.
+   That tap is the whole registration — Ada connects their Telegram
+   to their own record and works from the keys saved on their own
+   /keys page.
+3. **No BotFather, no member-created bot, no bot token** — never
+   walk a member through creating their own bot for Ada. (Stage 5's
+   own-bot lane is a different, later graduation and stays blocked;
+   it is not this step and never substitutes for it.)
+4. Proof: the member sends /start and Ada answers with their Space
+   picker. If Ada shows another person's Spaces — or the house/admin
+   account's — the identity guard (Rule 0) applies: they are
+   connected on the wrong record; fix the connect first, then
+   register again.
+
 ## Stage 3 — BYOK: one LLM key (THE goal after the first win)
 
 Route note: for a member whose starting Space is scoped (Thank You
@@ -551,6 +597,11 @@ recall/capture through the routes that exist, and any gap is
 reported, never faked.
 
 ## Stage 5 — Telegram agent (later graduation only — not part of first-sitting onboarding) — BLOCKED on the bridge lane
+
+**This stage is NOT Telegram registration.** The member registers
+their Telegram with Ada (@TheMuseFactoryBot) in Stage 2B, in the
+first sitting, with no bot of their own. This stage is only the
+later, optional own-bot graduation below.
 
 - **Gate: no house-provisioned instance, no bot.** The bot is the
   remote; the instance is the home it commands. Standing one up is
