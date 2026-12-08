@@ -30,6 +30,50 @@ Nothing pitches the catalog, the whole ecosystem, P&R, BYOK, or the
 Affiliate Manager up front — and a suggestion the member declines or
 doesn't answer rests; it is not chased.
 
+**The goal ladder (onboarding reset, Dave, 2026-12-07):** (1)
+connect — gift-bound when a gift code exists; (2) first win in the
+member's 1 Space, before any key or purchase ask; (3) **BYOK: one
+LLM key** — THE goal after the first win. The LLM route order is
+fixed: **Cheaper Inference is the first/default route**; "I have a
+key" (any OpenAI-compatible key) is second; **Starimg is a later
+premium upgrade only**, named in one line, never walked through at
+onboarding. **"Full BYOK" = the LLM key saved + verified** — Giphy
+is optional only (never required, never counted), and Fish Audio is
+asked for only when the member's Space needs voice.
+**Affiliate-offer signups are deleted as an onboarding goal/step** —
+they happen later, as a result of the member succeeding with Muse,
+at the member's request. **Account capture is product setup, not a
+signup goal (Dave, 2026-12-08):** when a Space actually needs an
+Agent37 or Fish Audio account, the member's Muse signs up / logs
+in itself on the member's Muse Mail address (verification codes
+land in the inbox it can read), retrieves the member's OWN affiliate
+link itself from the account's Referral page, and saves it via
+`save_my_offer` (`agent37_ref` / `fishaudio`) with a `list_my_offers`
+read-back. **The member is never asked for an affiliate link, and
+an affiliate link is never asked for in place of an API key** —
+the API key is a different artifact (Settings → API Keys, secure
+entry only, `save_my_key`). Full protocol: "Account capture" in
+`skills/super-muse-onboarding/SKILL.md`. **Rule 0 — check first, create never-first** — opens every
+member-side flow: existing Muse Mail check, `get_account`,
+`check_my_unlock`, `list_my_offers`, in that order; anything already
+saved is done, never re-created, never re-asked. And no member is
+ever sent to set up hosting or a worker: never set up Railway —
+if rendering quotes at house rates, that is house rendering for
+now.
+
+**Help is built in.** For any onboarding question or stuck step, the
+member's Muse calls `get_onboarding_help` on the bridge MCP first
+(free; it reads the member's live server state). For any other
+problem it runs the diagnose-first drill — `support_diagnose` →
+fix and retry → `support_report` → `support_reply_check` — over the
+same bridge connection (P&R Support MCP). The member-facing
+reminder rides in every handover: their Muse can fix most problems
+itself, can reach the Plunder & Riffle team directly when it can't,
+and the member never troubleshoots alone and never sets up
+infrastructure. **Help — free, always available:**
+`get_onboarding_help`, `get_onboarding_state`, `support_diagnose`,
+`support_report`, `support_reply_check`.
+
 **Promotion sends no links.** Muse and Ralph do not send or post
 links when promoting. What is promoted is the **angle** or the
 **Space** — Muse + the 1 Space, led with value for that person's
@@ -56,13 +100,14 @@ the steps are:
      The member's Muse runs the full route in
      `skills/super-muse-onboarding/SKILL.md`.
    - `scoped` → the Space's prompt variant only, plus that Space's own
-     connections. Nothing from the full route leaks in — no five
-     unlocks, no Board, no Mission Control, no /build prompt. **One
+     connections. Nothing from the full route leaks in — no
+     unlock ladder, no Board, no Mission Control, no /build prompt. **One
      named exception, Thank You Engine: its prompt opens with a single
      bridge-lite connect used only for attribution, signup-link
-     resolution, and the member's own affiliate-code save, and its
-     final step may name Fish Audio and Agent37 as starter offers.
-     That exception is part of the scoped flow, not a leak.** The
+     resolution, and saving a link the member volunteers for product
+     setup (their own Thanks.io link). That exception is part of the
+     scoped flow, not a leak — and it never names starter offers:
+     affiliate signups are not an onboarding step (2026-12-07).** The
      assembled handover is leak-checked before it ships.
      **Teeth (2026-12-03):** that connect is now server-enforced —
      the bridge code is bound to the gift invite, the exchange
@@ -108,11 +153,13 @@ INTO the ecosystem: P&R arrives after the first win, as an invitation —
 never as a gate before it.
 
 **Full** — the Space is part of the Super Muse route: connect
-(permanent bridge token, minted by the member at /bridge-code, entered
-once on the secure card), the mail decision, the five unlocks, Agent37,
-the Telegram agent, the Vercel Board, Mission Control + Affiliate
-Manager, and first real work — every stage closed by read-back proof on
-the member's own record.
+(permanent bridge token — gift-bound through the gift link when a
+gift exists, otherwise minted by the member at /bridge-code, entered
+once on the secure card, never in chat), the Rule 0 check-first
+reads, the mail decision, the first win in the member's 1 Space,
+BYOK (one LLM key, Cheaper Inference first), Mission Control, and
+first real work — every stage closed by read-back proof on the
+member's own record.
 
 ## Rules that never bend
 

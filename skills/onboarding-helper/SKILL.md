@@ -49,7 +49,7 @@ landed.
 
 - **Depth is the Space's, never the giver's habit.** A `scoped` Space's
   handover contains NOTHING from the full route: no bridge connect, no
-  five unlocks, no Agent37, no Vercel Board, no Mission Control, no
+  unlock ladder, no Agent37, no Vercel Board, no Mission Control, no
   /build prompt, no Skillsync link. Leaking full-route content into a
   scoped handover is the failure this skill exists to prevent.
 - **Scoped is a front door, not a lesser product.** Scoped setups do not
@@ -118,16 +118,36 @@ line back from the file you actually read.
    paste block, as one sendable message.
 
 *Proof the step closed:* the leak check — search the assembled handover
-for the full-route terms (five unlocks, Board, Mission Control build,
-/build, Skillsync) and for ANY $19 / Grow / Find Leads upgrade pitch.
-Zero hits, or the handover does not ship. **Named exceptions (Dave,
-2026-12-03):** (a) the Thank You Engine variant's own bridge-lite
-connect (attribution + signup-link resolution + own-code save) is
-part of that Space's scoped flow, not a leak; (b) its offer step may
-name Fish Audio and Agent37 as quiz-matched starter-offer
-recommendations Muse offers to sign the member up for. The upgrade
+for the full-route terms (unlock ladder, Board, Mission Control build,
+/build, Skillsync), for ANY $19 / Grow / Find Leads upgrade pitch,
+and for ANY affiliate-signup goal or starter-offer step (deleted
+everywhere, Dave, 2026-12-07).
+Zero hits, or the handover does not ship. **Named exception (Dave,
+2026-12-03; reset 2026-12-07):** the Thank You Engine variant's own
+bridge-lite
+connect (attribution + signup-link resolution + saving a link the
+member volunteers for product setup) is
+part of that Space's scoped flow, not a leak. The upgrade
 rule still binds absolutely: no paid-package ask anywhere in a
 scoped handover.
+
+**Help section — required in every assembled handover (both
+depths):** the handover must carry the "Help is built in — ask the
+MCP, and Muse fixes it" section, placed right after the
+connect/verify step: `get_onboarding_help` first for any onboarding
+question (free; reads the member's live server state), the
+diagnose-first drill for anything else (`support_diagnose` → fix
+and retry → `support_report` → `support_reply_check`, over the same
+bridge connection / P&R Support MCP), the help set listed as its
+own labeled group — **Help — free, always available:**
+`get_onboarding_help`, `get_onboarding_state`, `support_diagnose`,
+`support_report`, `support_reply_check` — and the member-facing
+reminder line ("If anything breaks or confuses you, just tell me —
+I can diagnose and fix most problems myself, and when I can't, I
+can reach the Plunder & Riffle team directly through my connection
+and get their answer back. You never have to troubleshoot this
+alone, and you never need to set up servers or infrastructure.").
+A handover missing the help section does not ship.
 
 ### Step 3B — Full assembly (e.g. Super Muse Studios, Mission Control 2)
 
@@ -167,13 +187,16 @@ The handover worked only when the member's side proves it:
 
 - **Scoped:** the member's Muse reports the Space's own first-proof
   state — for Thank You Engine: list connected + cleaned count shown,
-  Thanks.io account connected, first drafts presented, **the member's
-  own affiliate code saved + read back (`list_my_offers`)**, and
+  Thanks.io account connected, first drafts presented, **a Thanks.io
+  link the member volunteered saved + read back (`list_my_offers`)
+  — product setup, only if volunteered**, and
   **the Muse Mail address confirmed** (send happens only on the
   member's approval, which is theirs to give, not a check the giver
   runs).
-- **Full:** the member's Muse runs the connection reads
-  (`check_my_unlock`, `list_my_offers`, `get_account`) on the member's
+- **Full:** the member's Muse runs the Rule 0 connection reads —
+  call whichever of these the bridge lists: `check_my_unlock`,
+  `get_account`, `list_my_offers`, `get_onboarding_state` — on the
+  member's
   own record and quotes them back — the packet's own check.
 
 If the proof doesn't come back, the handover — not the member — is

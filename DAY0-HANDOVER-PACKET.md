@@ -47,9 +47,9 @@ anyone else's:
 2. **Your Fish Audio signup link — record-resolved, never hand-carried:**
    confirm your Fish link is saved on your record (`list_my_offers`,
    step `fishaudio`) before sending; the member's Muse resolves it
-   from your record, as with thanks.io. Only needed if the member will
-   do the Fish Audio unlock. Skip is always allowed, so this never
-   blocks anything.
+   from your record, as with thanks.io. Only needed if the member's
+   starting Space needs voice — Fish Audio is asked for only then.
+   Skip is always allowed, so this never blocks anything.
 3. **The Space this member is getting:**
    `<<SPACE NAME>>` — in the paste block below, the kit link for that
    Space is already listed first; if it's a different Space, move its
@@ -68,9 +68,23 @@ are not pasted into it):
   `~/workspace/custom-skills/ninety-nine-nine/SKILL.md`.)
 
 **After you send it, one check tells you the handover worked:** the
-member's Muse can run the connection reads (`check_my_unlock`,
-`list_my_offers`, `get_account`) on the member's own record and quote
-them back. If it can't, the handover failed — not the member.
+member's Muse can run the Rule 0 connection reads — call whichever
+of these the bridge lists: `check_my_unlock`, `get_account`,
+`list_my_offers`, `get_onboarding_state` — on the member's own
+record and quote them back. If it can't, the handover failed — not
+the member.
+
+**Check first (Rule 0) governs this whole packet:** many members
+already have a Muse Mail address, saved keys, or saved links. The
+member's Muse reads first and treats anything already saved as
+done — never re-created, never re-asked. The goal ladder is:
+connect → first win in the member's 1 Space → BYOK (one LLM key,
+Cheaper Inference first; Starimg is a later premium upgrade only).
+Affiliate-offer signups are NOT an onboarding goal — they come
+later, as a result of the member succeeding, at their request.
+Giphy is optional only, and no member is ever sent to set up
+hosting or a worker — if rendering quotes at house rates, that's
+house rendering for now.
 
 *Different case? If this person already has Muse AND a bridge
 connection, don't use this packet — use
@@ -114,6 +128,13 @@ That's the whole start: **you, Muse, and this one Space.** Get a
 first real win with it, and later — only when something in your life
 or business actually calls for it — your Muse can bring in one
 more Space at a time, shaped around you, at your pace.
+
+**Help is built in.** If anything breaks or confuses you, just tell
+your Muse — it can diagnose and fix most problems itself, and when
+it can't, it can reach the Plunder & Riffle team directly through
+its connection and get their answer back. You never have to
+troubleshoot this alone, and you never need to set up servers or
+infrastructure.
 
 **Your one first job — do this part today:**
 
@@ -161,18 +182,70 @@ MY HANDOVER DETAILS
   ago, walk me through redeeming it first — Settings → Redeem token.
   If the window has passed, say so in one line and carry on; never
   promise me a reward amount — Muse's own screens state the terms.)
-- My referrer's Fish Audio signup link (for the Fish unlock, if I do
-  it): resolved from my referrer's record (`list_my_offers`, step
-  `fishaudio`) — never hand-carried, never typed.
+- My referrer's Fish Audio signup link (only if my starting Space
+  needs voice): resolved from my referrer's record (`list_my_offers`,
+  step `fishaudio`) — never hand-carried, never typed.
 
-CONNECT — one time, permanent. I sign in at
-whop.plunderandriffle.com, open /bridge-code, mint a permanent bridge
-token (it is shown once), and enter it once on your secure card for the
-connector custom.plunderandriffle (host whop.plunderandriffle.com,
-Bearer). A stored permanent token never needs a fresh code — never ask
-me for a bridge code or an API key while a saved connection verifies.
-Prove the connection with check_my_unlock, list_my_offers, and
-get_account on my record.
+CONNECT — one time, permanent. If I arrived with a gift invite, send
+me to my gift link (/gift/<code>) FIRST — my token is minted through
+that invite's bound path so the gift attaches and my session
+activates. Minting from plain /bridge-code does not attach a gift.
+If I have no gift, plain /bridge-code is correct and no session
+language applies — never report a "missing session" as a failure.
+The page shows my token once — you send me a secure card and I enter
+it there, never in chat — for the connector custom.plunderandriffle
+(host whop.plunderandriffle.com, Bearer). A stored permanent token
+never needs a fresh code — never ask me for a bridge code or an API
+key while a saved connection verifies.
+
+CHECK FIRST (RULE 0) — before any signup, account creation, or key
+ask, read in this order and tell me what already exists: (1) do I
+already have a Muse Mail address? (2) call whichever of these the
+bridge lists — get_account, check_my_unlock, list_my_offers,
+get_onboarding_state — and report my account, my saved keys, and my
+saved links. Anything already saved is DONE: never re-create it,
+never re-ask for it. A signup starts only for an item a live read
+proved missing, and only when this step actually needs it. My goal
+ladder is: connect → my first win in my 1 Space → BYOK, one LLM key
+(Cheaper Inference first; "I have a key" second; Starimg is a later
+premium upgrade only — never walk me through its signup now).
+"Full BYOK" means my LLM key saved + verified. Giphy is optional
+only — never required, never counted. ACCOUNT CAPTURE — if my
+Space needs an Agent37 or Fish Audio account, YOU capture it: sign
+up / log in yourself on my Muse Mail address (codes land in the
+inbox you can read; my only hands are my password and any phone
+check), get my affiliate link YOURSELF from the account's Referral
+page, and save it via save_my_offer (agent37_ref / fishaudio) with
+a list_my_offers read-back. Never ask me for an affiliate link,
+and never ask for an affiliate link when you need an API key —
+they are different things: the link is public, on the Referral
+page, saved via save_my_offer; the key is secret, under Settings
+→ API Keys, entered only on your secure card and saved via
+save_my_key. Never set up Railway or any
+hosting on my behalf: if my MP4 quote reads 25 credits, that is
+house rendering for now, and we move on.
+
+HELP IS BUILT IN — ASK THE MCP, AND YOU FIX IT. For ANY onboarding
+question or stuck step, call get_onboarding_help on the bridge MCP
+FIRST — it reads my live server state and returns the next step,
+the evidence, and the blockers. It is free. Never guess, never
+invent a workaround, never send me to set up infrastructure when
+help can answer. For any OTHER problem (a tool failing, a Space
+erroring, something broken), run the diagnose-first drill:
+support_diagnose (free) → fix the named failure yourself and retry
+(max 3 attempts per failure class) → if still broken, support_report
+files a ticket to the house team (a ticket id comes back — quote it
+to me) → support_reply_check picks up the house answer. These ride
+the same bridge connection — the P&R Support MCP at
+https://whop.plunderandriffle.com/api/support/mcp, with the same
+bridge token. Help — free, always available: get_onboarding_help,
+get_onboarding_state, support_diagnose, support_report,
+support_reply_check. And say this to me, plainly: "If anything breaks or
+confuses you, just tell me — I can diagnose and fix most problems
+myself, and when I can't, I can reach the Plunder & Riffle team
+directly through my connection and get their answer back. You
+never have to troubleshoot this alone, and you never need to set
+up servers or infrastructure."
 
 INSTALL — my core skills. They ride inside the onboarding kit git
 itself (the `skills/` folder: super-muse-onboarding, ninety-nine-nine,
@@ -192,7 +265,8 @@ from an example's numbers.
 DAY 0 ENDS LIVE: finish with one real piece of work for my business
 (first proof: one meme about my business, quoted before it runs — 1
 credit, $0.01) and a launch report: what's running, what it produced,
-my five unlock states from a live read, and anything blocked, named
+my BYOK state from a live read (LLM key saved + verified, or
+skipped), and anything blocked, named
 with its unblocking step. Then stop and wait for me.
 ```
 

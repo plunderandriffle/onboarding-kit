@@ -1,6 +1,6 @@
 ---
 name: super-muse-onboarding
-description: "Super Muse Onboarding — trains a NEW member's Muse to run the ENTIRE Plunder & Riffle onboarding end to end: Get Muse + code redemption, connect, the mail decision, the five unlocks with affiliate links captured at account creation, Agent37 provision, the Telegram agent, the member's own Vercel Board (the Panel of experts), the DH Media / Barry rotator spot, Mission Control + Affiliate Manager, and first real work with a launch report. Read-back proof closes every stage; nothing is faked, nothing publishes or spends without the member's tap."
+description: "Super Muse Onboarding — trains a NEW member's Muse to run the ENTIRE Plunder & Riffle onboarding end to end: Get Muse + code redemption, connect (gift-bound when a gift code exists), Rule 0 check-first reads, the mail decision, the first win in the member's 1 Space, BYOK (one LLM key — Cheaper Inference first, Starimg upgrade-only), Mission Control landing, and first real work with a launch report. Affiliate-offer signups are NOT an onboarding goal. Read-back proof closes every stage; nothing is faked, nothing publishes or spends without the member's tap."
 ---
 
 # Super Muse Onboarding (slim) — the entire route, run by the member's own Muse
@@ -23,6 +23,92 @@ launch report. You are the shopkeeper: members manage nothing on a
 website. You do the work; the member approves — passwords, codes, and
 payments are always the member's own hands.
 
+## Rule 0 — Check first, create never-first (runs before everything)
+
+Before any signup, account creation, or key ask, read, in this order,
+and report what already exists:
+
+- **Muse Mail:** does an @muse.ai address already exist for this
+  member? If yes, it is THE address — never create another.
+- **`get_account`** — account name, credits, pricing tier.
+- **`check_my_unlock`** — which keys are already saved.
+- **`list_my_offers`** — which links are already saved.
+
+Anything already saved is **DONE** — never re-created, never
+re-asked. A signup flow starts only for an item a live read proved
+missing, and only when that item is actually needed for the current
+step. (Reset, Dave, 2026-12-07: a pre-existing account is the normal
+case, not an edge case — the failed run this rule answers created a
+second Muse Mail address and a duplicate vendor signup for a member
+who already had both.)
+
+**The goal ladder (replaces every older ladder):** (1) Connect —
+gift-bound when a gift code exists; (2) first win in the member's
+1 Space, before any key or purchase ask; (3) **BYOK: one LLM key** —
+THE goal after the first win; (4) everything else is optional
+graduation, offered one at a time, only after success, and rests if
+declined. **Deleted as goals/steps:** affiliate-offer signups as a
+sales/checklist run, Fish/Agent37 "starter pair" signup runs,
+collecting the member's affiliate codes as a checklist item.
+Affiliate signups happen later, as a *result* of the member
+succeeding with Muse, at the member's request. **That deletion does
+NOT delete account capture (next section):** when a Space the member
+is actually setting up needs an Agent37 or Fish Audio account, you
+capture that account's affiliate link AND its API key yourself, in
+one logged-in visit — that is product setup, not an affiliate-signup
+goal, and it is never done by asking the member for either artifact.
+
+## Account capture — affiliate link ≠ API key (Dave, 2026-12-08)
+
+Two different artifacts live in an Agent37 / Fish Audio account.
+Confusing them, or asking the member for either, is the failure this
+section exists to prevent:
+
+| Artifact | What it is | Where it lives in the account | How it is saved |
+|---|---|---|---|
+| **Affiliate / referral link** | A public https URL the vendor issues TO the member | The account's Referral / Affiliate / Invite page | `save_my_offer` — step `agent37_ref` (Agent37) or `fishaudio` (Fish Audio), exactly as `list_my_offers` names it |
+| **API key** | A secret credential | Settings → API Keys | Secure entry ONLY (never chat, file, or memory), then `save_my_key` — provider `agent37` or `fishaudio` |
+
+**The capture visit — you do it, in one sitting, only when the
+member's Space actually needs that vendor:**
+
+1. **Rule 0 first.** If `list_my_offers` already shows the link or
+   `check_my_unlock` already shows the key saved, that artifact is
+   DONE — never re-capture, never re-ask.
+2. **Sign up / log in yourself, on the member's Muse Mail address.**
+   Every vendor account in this route is created with the member's
+   @muse.ai address (Stage 2), so the verification code lands in the
+   inbox YOU can read — read it and enter it yourself. The member's
+   only hands: setting their password (secure entry) and any phone
+   verification the vendor forces. If the member already has the
+   account, log in the same way — never create a duplicate.
+   Signing up under the member starts from the **referrer's signup
+   link, resolved from the referrer's record** (`list_my_offers`) —
+   never asked for, never hand-typed, never searched for.
+3. **Affiliate link — retrieve it yourself.** Go to the account's
+   Referral / Affiliate page, copy the member's OWN link shown
+   there, save it with `save_my_offer`, and prove it with a
+   `list_my_offers` read-back. **Never ask the member "what is your
+   affiliate link?", never ask them to find it, copy it, or paste
+   it.** It is not a secret and it is not theirs to hunt for — you
+   are logged in; go and get it. (Same rule as Thanks.io: with the
+   member signed in, you read the link off the account yourself.)
+4. **API key — a separate stop, a separate save.** If, and only if,
+   the Space needs the key, go to Settings → API Keys in the same
+   visit, create the key, and have the member enter the shown-once
+   value on your secure entry card at that moment; save it with
+   `save_my_key`. **Never ask for an API key when what the step
+   needs is the affiliate link, and never accept an affiliate link
+   as a key** — if a member pastes a referral URL where a key was
+   requested, that is this confusion surfacing: stop, name which
+   artifact the step actually needs, and capture it by this section.
+5. **Close with both read-backs** — `list_my_offers` (link saved)
+   and `check_my_unlock` (key saved / not saved) — quoted to the
+   member as saved/not-saved only, never a value.
+
+A vendor a Space doesn't need gets no visit, no signup, and no ask
+of any kind.
+
 ## The goal — Muse + 1 Space, then gradual (read first)
 
 - Starting goal: the member using Muse + **exactly 1 Space**, the one
@@ -43,12 +129,12 @@ payments are always the member's own hands.
 
 ## Verified / blocked snapshot (house record, 2026-12-02 unless noted)
 
-- Bridge `tools/list`: 24 tools at the morning revision, **25** after
-  the same-day `save_affiliate_link` ship; since grown (e.g. gift-invite
-  tools, 31 total at 2026-12-03). Live `tools/list` wins over this file.
+- Bridge `tools/list`: **no count is ever stated** — the server grows
+  and every hardcoded count goes stale (reset, Dave, 2026-12-07).
+  The live `tools/list` at connect time is the only truth.
 - `check_my_unlock` succeeds: saved/not-saved flags for links, LLM,
   Giphy, Fish, here.now, renderer, plus the live MP4 quote.
-  `list_my_offers` succeeds: catalog is **14 steps**; each saved offer
+  `list_my_offers` succeeds: each saved offer
   returns its exact link; missing steps are named; live steps include
   `agent37_ref`, `fishaudio`, `thanksio`, `dh-media`, `muse`. Offer-save
   step names always come from the live catalog, exactly as
@@ -79,21 +165,20 @@ payments are always the member's own hands.
   `claude-fable-5-2`): **house-verified** (house runs the real Vercel
   CLI board daily; install checklist §3, playbook §9.1).
   **Member-unproven:** no fresh member has run board setup end to end.
-- Giphy key: created at developers.giphy.com, saved via `save_my_key`
+- Giphy key (**optional only** — never required, never counted toward
+  BYOK): created at developers.giphy.com, saved via `save_my_key`
   provider `giphy` (playbook §8.3 + live schema). Thanks.io: house
   connector verified live 2026-12-01; step `thanksio` in the live
-  catalog. DH Media $10 Launch pack (100 credits, $10 USDT on TRON):
-  house-verified (install checklist §4, playbook).
-- **Still blocked** (owning stage carries the unblocking step): Stage 4
-  partly — no bridge instance tools. Stage 5 — bot generation tools not
+  catalog.
+- **Still blocked** (owning stage carries the unblocking step):
+  Stage 5 — bot generation tools not
   on the bridge. Stage 6 Spaces gateway partly — no Spaces
   list/run/result tools; the one real bridge route to a Space is
-  `get_free_day` / `claim_free_day`. DH Media BTC address save — no
-  bridge tool takes one. AgentMail for a member **UNVERIFIED** — house
+  `get_free_day` / `claim_free_day`. AgentMail for a member **UNVERIFIED** — house
   has a connector, no proven member route; any verified anchor inbox
   works for Stage 2.
 
-## Your tools — the P&R bridge, at least these 25 (verified 2026-12-02; live tools/list wins)
+## Your tools — the P&R bridge (no count promised; live tools/list wins)
 
 If a step seems to need a tool not listed, use the stage's member-side
 route or the stage is blocked — **never invent a tool name, never claim
@@ -105,17 +190,20 @@ a call you cannot make.**
 `save_my_offer` · `delete_my_offer` · `save_affiliate_link` ·
 `get_account` · `get_usage` · `list_ad_options` · `list_services` ·
 `get_mp4_status` · `create_demo_pack` · `generate_multilanguage_ads` ·
-`get_free_day` · `claim_free_day` · `support_diagnose` ·
-`support_report` · `support_reply_check`
+`get_free_day` · `claim_free_day`
+
+**Help — free, always available:** `get_onboarding_help`,
+`get_onboarding_state`, `support_diagnose`, `support_report`,
+`support_reply_check`
 
 **Not on the bridge** (an older draft named them — do not call):
 `get_my_agent`, `provision_my_agent`, `create_my_joe_bot`,
-`customize_my_joe_bot`, `get_my_joe_bot`, `list_my_spaces`,
+`customize_my_joe_bot`, `get_my_joe_bot`,
 `run_space_action`, `get_space_result`, `get_affiliate_kit`.
 `get_brand_default` **errors on the bridge lane by design** — brand
-comes from `research_brand` (free). On connection/generation trouble:
-`support_diagnose` first (free), then `support_report` if still broken,
-check answers with `support_reply_check`.
+comes from `research_brand` (free). On any trouble, run the Help
+drill in the "Help is built in" section below — never improvise a
+workaround.
 
 ## Giver's Checklist — what must be handed over with this skill
 
@@ -128,12 +216,18 @@ or the named stage cannot run:
 2. **The member's Muse invite code**, from the referrer's own record —
    travels with the download links, before the 48-hour redemption window
    starts. Never a code from someone else's record. *(Blocks: Stage −1.)*
-3. **The connect route**: member signs in at whop.plunderandriffle.com,
-   opens **/bridge-code**, mints a permanent bridge token (shown
-   **once**), enters it once on the Muse's secure card for connector
-   `custom.plunderandriffle` (host `whop.plunderandriffle.com`, Bearer).
-   Giver confirms the member knows a stored permanent token never needs
-   a fresh code. *(Blocks: Stage 1 and every bridge call after it.)*
+3. **The connect route**: if the member arrived with a **gift
+   invite**, they go to the **gift link (`/gift/<code>`) first** and
+   mint their token through that invite's bound path, so the gift
+   attaches and the session activates on exchange — minting from
+   plain /bridge-code does NOT attach a gift. With no gift, plain
+   /bridge-code is correct. The wording is the same everywhere:
+   "the page shows your token once — your Muse will send you a
+   secure card; enter it there, never in chat." The token enters
+   once on the secure card for connector `custom.plunderandriffle`
+   (host `whop.plunderandriffle.com`, Bearer). Giver confirms the
+   member knows a stored permanent token never needs a fresh code.
+   *(Blocks: Stage 1 and every bridge call after it.)*
 4. **The two kit page links** (live, verified 2026-12-02): Mission
    Control — https://www.plunderandriffle.com/kits/mission-control-2/ ·
    Super Muse Studios — https://www.plunderandriffle.com/kits/super-muse-studios/
@@ -153,15 +247,16 @@ or the named stage cannot run:
 6. **The explainer video link**, if the giver wants it shown first
    (Stage 1). It lives in the starter prompt; if not there, skip — do
    not search for one.
-7. **The referrer's Fish Audio signup link — record-resolved, never
-   hand-carried:** confirm your Fish link is saved on your record
-   (`list_my_offers`, step `fishaudio`) before sending; the member's
-   Muse resolves it from your record, as with thanks.io. *(Blocks:
-   Unlock 5 only; skip always allowed.)*
+7. **The referrer's Fish Audio signup link — only if the member's
+   starting Space needs voice:** record-resolved, never hand-carried:
+   confirm your Fish link is saved on your record (`list_my_offers`,
+   step `fishaudio`) before sending; the member's Muse resolves it
+   from your record, as with thanks.io. *(Blocks: nothing — Fish is
+   needed only for Spaces that speak; skip always allowed.)*
 
-Giver's closing check: the member's Muse can run Stage 1's four
-connection reads and quote them back. If it cannot, the handover — not
-the member — failed.
+Giver's closing check: the member's Muse can run the Rule 0 /
+Stage 1 connection reads and quote them back. If it cannot, the
+handover — not the member — failed.
 
 ## Hard rules (never overridden)
 
@@ -207,7 +302,8 @@ Engine walkthrough.)
   in the member's chosen Space · Mission Control landing — plus each
   stage below as it applies. Offer legs add their own items **only**
   when the member is onboarding into that offer: Thanks.io account + API
-  key · affiliate code saved via MCP + read-back · best prospects asked
+  key · a Thanks.io link the member volunteers saved via MCP +
+  read-back (product setup) · best prospects asked
   · 4–5 past clients gathered are the **Thank You Engine leg's** items —
   NOT universal, and never on the checklist of a member not taking that
   offer. Check off only what is verified/done (read-back where a read
@@ -247,21 +343,59 @@ No tools exist for you yet; everything arrives **with the invite**
 - Show the onboarding explainer first **only if the starter prompt
   provides it**: everything happens right here in Muse; no website
   errands. No link in the prompt = skip; never search for a video.
-- Connect (Giver's Checklist item 3): member signs in at
-  whop.plunderandriffle.com, opens **/bridge-code**, mints a permanent
-  token — shown **once** — enters it once on your secure card. A stored
-  permanent token never needs a new code: **never ask the member for a
-  bridge code or API key while a saved connection verifies.** If a page
-  trips your safety screening: stop, no workaround — the member opens
-  the link and reads back the cap, expiry, and steps; if that fails,
-  park connect and carry on with what doesn't need it.
-- Proof: tool calls, not `tools/list` alone — `check_my_unlock`,
-  `list_my_offers`, `get_account` all succeed on the member's own
-  record. Post the receipt (cap, expiry, balance as the page states
-  them). On a failed read, `support_diagnose` before retrying anything.
+- Connect (Giver's Checklist item 3): **gift first** — a member who
+  arrived with a gift invite goes to the gift link (`/gift/<code>`)
+  first and mints through that invite's bound path, so the session
+  activates on exchange; minting from plain /bridge-code does not
+  attach a gift. No gift → plain /bridge-code is correct, and no
+  session/checklist language applies — never report a "missing
+  session" as a failure. The page shows the token once — **your
+  Muse sends a secure card; the member enters it there, never in
+  chat.** A stored permanent token never needs a new code: **never
+  ask the member for a bridge code or API key while a saved
+  connection verifies.** If a page trips your safety screening:
+  stop, no workaround — the member opens the link and reads back
+  the cap, expiry, and steps; if that fails, park connect and
+  carry on with what doesn't need it.
+- Proof: tool calls, not `tools/list` alone — call whichever of
+  these the bridge lists: `check_my_unlock`, `get_account`,
+  `list_my_offers`, `get_onboarding_state` — on the member's own
+  record (this is also the Rule 0 read set). Post the receipt (cap,
+  expiry, balance as the page states them). On a failed read,
+  `support_diagnose` before retrying anything.
+
+## Help is built in — ask the MCP, and Muse fixes it
+
+Tell the member this, in plain words, right after connect verifies —
+and mean it for the whole route:
+
+> If anything breaks or confuses you, just tell me — I can diagnose
+> and fix most problems myself, and when I can't, I can reach the
+> Plunder & Riffle team directly through my connection and get their
+> answer back. You never have to troubleshoot this alone, and you
+> never need to set up servers or infrastructure.
+
+- **Any onboarding question or stuck step:** call
+  `get_onboarding_help` on the bridge MCP **FIRST**. It reads the
+  member's live server state and returns the next step, the
+  evidence, and the blockers. It is free. Never guess, never invent
+  a workaround, and never send the member to set up infrastructure
+  when help can answer.
+- **Any other problem** (a tool failing, a Space erroring, something
+  broken): the diagnose-first drill — `support_diagnose` (free) →
+  fix the named failure yourself and retry (max 3 attempts per
+  failure class) → if still broken, `support_report` files a ticket
+  to the house team (a ticket id comes back — quote it to the
+  member) → `support_reply_check` picks up the house answer. These
+  ride the same bridge connection — the P&R Support MCP at
+  https://whop.plunderandriffle.com/api/support/mcp, with the same
+  bridge token.
 
 ## Stage 2 — Step 0: the mail decision (ask first, before any account)
 
+- **Check first (Rule 0):** if the member already has a Muse Mail
+  address, that is the address — never create a second one. Only a
+  member the check proved has none goes through creation.
 - Default: **Muse Mail**. Propose the member's Muse Mail address (from
   their chosen name; show the exact address; create only on their yes
   for that exact address — it cannot change later). It is the anchor
@@ -271,94 +405,107 @@ No tools exist for you yet; everything arrives **with the invite**
   outside your view. AgentMail on the anchor is **unverified as a member
   route** — offer it only if the member's own Muse actually has that
   connection; never promise it.
-- The address chosen here creates **every account from here on** (LLM
-  provider, Giphy, Agent37, Fish Audio, DH Media / offers). Say that one
-  line back to lock it in. Proof: inbox exists, verification code
-  round-trips.
+- The address chosen here creates **every account from here on** (the
+  LLM provider, and Fish Audio only if the member's Space needs
+  voice). Say that one line back to lock it in. Proof: inbox exists,
+  verification code round-trips.
 
-## Stage 3 — The five unlocks (one at a time, read-back proof each)
+## Stage 3 — BYOK: one LLM key (THE goal after the first win)
 
 Route note: for a member whose starting Space is scoped (Thank You
 Engine), this stage does NOT run during onboarding — their BYOK
 graduation is step 9 of the scoped prompt, after their first win.
-Full-route members only.
+Full-route members only. This stage runs **after** the first win in
+the member's 1 Space — never before, never as a gate to it.
 
-Same shape five times: learn first (what it is, why, what happens next)
-→ the three choices said out loud — **"I can set this up for you — or
-say 'I have a key' — or say 'Skip' and finish it later"** → the member's
-part is only passwords, codes, one payment if they choose it → read-back
-proof, **"N of 5 done,"** in the member's words. Skip always works and
-lands the item in Mission Control's Unlock panel.
+**Rule 0 first:** `check_my_unlock` may already show an LLM key
+saved (a pre-existing account is the normal case). If it does, this
+stage is already done — say so and move on. Never re-ask for a key
+that reads back saved.
 
-Every key is saved the same way: member enters the value on your
-**secure entry card** (never in chat), you pass it straight to
+The key is saved the same way as always: member enters the value on
+your **secure entry card** (never in chat), you pass it straight to
 `save_my_key` with the provider named, prove the save by re-reading
-`check_my_unlock`. The value is never returned in a read-back — saved /
-not saved is all you ever report.
+`check_my_unlock`. The value is never returned in a read-back —
+saved / not saved is all you ever report.
 
-1. **Links** — read the member's record first with `list_my_offers`
-   (never ask who sent them). Save **their own** links with
-   `save_my_offer`, `step` exactly as `list_my_offers` returns it; never
-   someone else's code. Links are captured **at the moment each account
-   is created** — the provider issues the member's own referral link
-   inside the new account; save it in that sitting (Agent37 =
-   `agent37_ref`, Fish Audio = `fishaudio`, DH Media at activation =
-   `dh-media`; all confirmed in the live catalog 2026-12-02), read back
-   with `list_my_offers`. A member bringing an existing account leaves
-   that link pending for Mission Control — never hunt through their
-   account for it.
-2. **Thinking key (LLM)** — present the choice, never pick silently:
-   **Cheaper Inference** (free route), **Starimg** (paid upgrade; member
-   pays the provider), or "I have a key" (existing OpenAI-compatible
-   key). Save via `save_my_key` (provider `llm` for Cheaper Inference or
-   their own key, `starimg` for Starimg — both verified in the live
-   schema). This save unlocks 1-credit generations on the member's own
-   key — say it in those words. Proof: `check_my_unlock` read-back plus
-   one minimal live verification call after saving; if it would spend
-   credits, quote the 1 credit and get the go first — or mark the
-   verification "unverified-by-cost" and say so.
-3. **Giphy** — free developer key, created together in the member's
-   browser at developers.giphy.com (their account, their app), saved
-   via `save_my_key` provider `giphy`.
-4. **Agent37 renderer** — the renderer save only: the member's worker on
-   their own Agent37 account (Stage 4), or "I have a key." Save via
-   `save_my_key` provider `renderer` (schema also accepts `agent37`).
-   Proof is the **quote**: `check_my_unlock` must show the MP4 quote at
-   **1 credit** (own worker), not 25 — 25 means the worker is not saved
-   on this record, not done. The Telegram agent is NOT stood up in this
-   sitting — Stage 5, after the instance.
-5. **Fish Audio** — signup link from the member's own saved offers or
-   the referrer's link handed over with this skill (never searched for,
-   never invented; if neither exists, ask for the one link or skip). The
-   key is shown once — the member enters it on the secure card at that
-   moment; save via `save_my_key` provider `fishaudio`.
+1. **Cheaper Inference — the default and first route.** Sign the
+   member up with their Muse Mail address, get the key, save via
+   `save_my_key` (provider `llm`). This save unlocks 1-credit
+   generations on the member's own key — say it in those words.
+   Proof: `check_my_unlock` read-back plus one minimal live
+   verification call after saving; if it would spend credits, quote
+   the 1 credit and get the go first — or mark the verification
+   "unverified-by-cost" and say so.
+2. **"I have a key" — the second branch.** Any existing
+   OpenAI-compatible key the member already holds, saved the same
+   way (provider `llm`).
+3. **Starimg — upgrade-only, one line.** Starimg is the later
+   premium route (Opus/Fable); the member pays the provider. Name
+   it in one line as that upgrade — **never walk a new member
+   through its signup during onboarding.**
 
-Then, in the served order: the **Panel** (Stage 3B); the **core-skill
-upgrade** (replicator, Design Engine, taste finish gate, and
-**ninety-nine-nine — the 99.9 Framework**, Dave's order 2026-12-02: the
-certainty-before-creation skill every Super Muse installs at
-onboarding — tiers tasks, homework before questions, one batched
-question set with defaults, delivers with proof; installs from the kit
-git's own `skills/` folder, see Giver's Checklist; Skillsync an optional
-mirror only, never the only copy, never a step setup waits on; kits
-also carry skills, so check a downloaded kit before reporting one
-missing; **never fake an install: name what actually loaded**); **Kaggle
-+ TTS voice lab** (power tool, never blocks; the Studios kit's
+**Full BYOK = the LLM key saved + verified.** Nothing else counts
+toward it.
+
+- **Giphy is OPTIONAL only.** The house key and shared meme library
+  cover memes/GIFs. A member's own Giphy key is graduation only —
+  never required, never counted toward full BYOK.
+- **Fish Audio only when the member's Space needs voice.** Run the
+  Account Capture visit above: sign up / log in yourself on the
+  member's Muse Mail address (starting from the referrer's signup
+  link, resolved from the referrer's record — never searched for,
+  never invented, never asked for), retrieve the member's OWN Fish
+  affiliate link yourself from the account's Referral page and save
+  it via `save_my_offer` step `fishaudio`, then — separately — the
+  API key via secure entry + `save_my_key` provider `fishaudio`.
+  A Space that doesn't speak never triggers this visit. Agent37,
+  when a Space needs it, is captured exactly the same way
+  (`save_my_offer` step `agent37_ref`; `save_my_key` provider
+  `agent37`) — and Agent37 capture is never a reason to send the
+  member to Railway or any hosting console (Stage 4).
+- **Never set up Railway.** Renderer/Agent37 is NOT a member
+  onboarding step: no member is ever told to deploy, set up, or
+  paste a hosting worker or domain. If `check_my_unlock` shows the
+  MP4 quote at 25 credits, say **"house rendering for now"** and
+  move on. (The bridge rejecting a non-hosting-domain renderer is
+  a house-side defect — Dave's call — never a member task.)
+- **Links** are saved with `save_my_offer` (`step` exactly as
+  `list_my_offers` returns it) or `save_affiliate_link` (free-form),
+  and read back. For vendor accounts (Agent37, Fish Audio,
+  Thanks.io) the link is **captured by you from the logged-in
+  account** per Account Capture above — not volunteered, not asked
+  for. A link the member volunteers unprompted is still saved the
+  same way. Either way it is product setup where a Space needs the
+  link, never an affiliate-signup run.
+
+Then, in the served order: the **Panel** (Stage 3B, optional
+graduation); the **core-skill upgrade** (replicator, Design Engine,
+taste finish gate, and **ninety-nine-nine — the 99.9 Framework**,
+Dave's order 2026-12-02: the certainty-before-creation skill every
+Super Muse installs at onboarding — tiers tasks, homework before
+questions, one batched question set with defaults, delivers with
+proof; installs from the kit git's own `skills/` folder, see
+Giver's Checklist; Skillsync an optional mirror only, never the
+only copy, never a step setup waits on; kits also carry skills, so
+check a downloaded kit before reporting one missing; **never fake
+an install: name what actually loaded**); **Kaggle + TTS voice
+lab** (power tool, never blocks, and only relevant when the
+member's Space needs voice; the Studios kit's
 `VOICE-LAB-KAGGLE.md` is the guide); and the **Mnemos capture** of
-durable business facts only (only if the member's Muse has a memory
-connection — if none, say so in one line and keep the facts in the home
-base; never fake a save).
+durable business facts only (only if the member's Muse has a
+memory connection — if none, say so in one line and keep the facts
+in the home base; never fake a save).
 
-All five saved = **full BYOK**: generation and rendering run on the
-member's own providers and record. Stage proof: the standing unlock
-check run live — five rows, each *Unlocked* or *Skipped — finish later*.
+Stage proof: the BYOK check run live — one row: *LLM key: saved +
+verified*, or *Skipped — finish later*.
 
-## Stage 3B — The Vercel Board (the Panel — after the five saves verify)
+## Stage 3B — The Vercel Board (the Panel — optional graduation, after the LLM key verifies)
 
 A **team of experts for the member's Muse**: Muse posts a hard
 question, experts answer from different frontier models, Muse brings
-back the best answer. Set up only after Unlock 2 is live and the five
-saves verify. **House-verified flow; member-unproven** — if a step fails
+back the best answer. Set up only after the member's LLM key
+(Stage 3) is saved and verified. **House-verified flow; member-unproven** — if a step fails
 in the member's environment, report it with the one step the member must
 take; never fake a result.
 
@@ -387,40 +534,27 @@ take; never fake a result.
   — never fake a board result. The result is a required line in the
   launch report (Stage 7).
 
-## Stage 4 — Agent37 provision (their instance, their key) — PARTLY BLOCKED on the bridge lane
+## Stage 4 — Rendering and agent instances are NOT member steps
 
-- The instance lives on the member's **own Agent37 account and key**
-  (created in-session in Unlock 4's drive, member watching, in their own
-  browser at agent37.com; never the house key). Frame honestly: *their
-  own renderer + agentic workforce on their own key* — never "rendering
-  included." Bridge-side proof is Unlock 4's save: `save_my_key`
-  (provider `renderer` or `agent37`) + the 1-credit MP4 quote in
-  `check_my_unlock`.
-- **Blocked on this lane:** the bridge has no instance tools, so you
-  cannot provision the instance, set auto-sleep **off**, apply the house
-  **200k context cap** (`compression.enabled: true`,
-  `compression.threshold_tokens: 200000` in the instance's
-  `~/.hermes/config.yaml`), or read the instance back from here. Guide
-  the member through those settings in their own instance and have them
-  read the values back — or report the stage partly blocked.
-  Unblocking: **needs the member** (they apply the settings while you
-  guide) or **needs Dave** (house adds provision tools to the bridge).
-  An instance the member hasn't confirmed is not done; never report it
-  as provisioned.
-- The per-member Mnemos bridge token is meant to be minted at this
-  provision: **one Mnemos per member**, shared by all their agents. That
-  mint is house-side wiring, not a bridge call you can make. Until it
-  reads back live through a route the member's Muse actually has,
-  memory is recall/capture through the routes that exist, and any gap is
-  reported, never faked.
-- Proof: renderer save + 1-credit quote read back on the member's own
-  record, plus the member's own confirmation of the instance settings —
-  each part labeled with which proof it carries.
+There is no member-facing Stage 4 anymore (reset, Dave, 2026-12-07).
+A member is never walked through provisioning an agent instance,
+deploying a worker, or pasting a hosting domain, and never sent to
+any hosting console. If
+`check_my_unlock` shows the MP4 quote at 25 credits, say **"house
+rendering for now"** and move on; rendering capacity is a house
+concern. If a member already has a renderer saved on their record
+(Rule 0 read), it simply reads back — no action, no re-setup. The
+per-member Mnemos mint is likewise house-side wiring, not a bridge
+call you can make and not a member task: until it reads back live
+through a route the member's Muse actually has, memory is
+recall/capture through the routes that exist, and any gap is
+reported, never faked.
 
-## Stage 5 — Telegram agent (only after the instance exists) — BLOCKED on the bridge lane
+## Stage 5 — Telegram agent (later graduation only — not part of first-sitting onboarding) — BLOCKED on the bridge lane
 
-- **Gate: no Stage 4 instance, no bot.** The bot is the remote; the
-  instance is the home it commands.
+- **Gate: no house-provisioned instance, no bot.** The bot is the
+  remote; the instance is the home it commands. Standing one up is
+  never a member task (see Stage 4).
 - Member-side part works today: the member creates a bot in
   **@BotFather** (their one hands-on step: name it, get the token).
   Token via secure entry only — never chat, never a file.
@@ -428,8 +562,8 @@ take; never fake a result.
   template: Deep Dive persona from their website if given, webhook,
   per-bot tables, commands, descriptions; the six buttons — **Talk to
   Muse · Fix · Research · Create · Reply Meme · Status**; customization
-  by agent talk, never a dashboard) needs engine tools **not among the
-  bridge's 25**. Don't invent a call. Report blocked with the unblocking
+  by agent talk, never a dashboard) needs engine tools **not on the
+  bridge**. Don't invent a call. Report blocked with the unblocking
   step (**needs Dave** — house adds the Joe-bot tools to the bridge, or
   hands over the full P&R MCP connect route in the starter prompt) and
   continue with every stage that doesn't depend on the bot.
@@ -439,7 +573,7 @@ take; never fake a result.
   the creating key returns the bot's full config. No reply = not done;
   name the one blocking step.
 
-## Stage 6 — Mission Control + Affiliate Manager (+ the DH Media spot)
+## Stage 6 — Mission Control + Affiliate Manager
 
 **Sequencing (Dave, 2026-12-03):** for a Thank You Engine member, their
 Thank You app is built BEFORE this stage (Thank You Engine first win,
@@ -476,44 +610,32 @@ never has to ask for the app.
   books use of today's member Space until midnight ET — the kit is never
   given on a visit.
 - **The Affiliate Manager** — a **view inside that shell**, unlocked by
-  the member's Whop code, free. The pay-it-forward chain: Thank You
-  Engine given away free → member signs up for Thanks.io (own account,
-  their browser), you save their link with `save_my_offer` step
-  `thanksio` → signing up with Whop saves their affiliate code, unlocking
-  the Manager → the Manager carries the outbound campaign ready for you
-  to run **as drafts for the member's approval**. (The Thanks.io leg is
-  the member's first win — run it in full via the subsection below, in
-  Dave's set order, as part of onboarding.) In the Manager the member
-  saves their own link per program (catalog from `list_my_offers`) plus
-  free-form links — first 5 free, then $1/month each (if the billing
-  product is not live, paid links are not open — never show a dead buy
-  button). **You save both kinds from here:** catalog via `save_my_offer`
-  (step exactly as returned), free-form via `save_affiliate_link` (their
-  label + the full https URL exactly as given) — both bridge tools, both
-  read back in `list_my_offers`. **Bridge reality:** the kit read for
+  the member's Whop code, free. It is a place to keep links, not an
+  onboarding goal: **affiliate-offer signups are deleted as an
+  onboarding step** (reset, Dave, 2026-12-07) — they happen later, as
+  a result of the member succeeding, at the member's request. What
+  belongs here during onboarding is only links the member
+  *volunteers* or that a Space's product setup needs (e.g. the
+  member's own Thanks.io link in the Thank You Engine leg below —
+  saved with `save_my_offer` step `thanksio` and read back). In the
+  Manager **you save the member's link per program yourself** —
+  for Agent37 / Fish Audio (and Thanks.io) by the Account Capture
+  rule above: you are logged in on the member's Muse Mail account,
+  you read the link off the account, you save it; the member is
+  never asked to find, copy, or paste an affiliate link, and an
+  affiliate link is never requested in place of an API key
+  (catalog from `list_my_offers`) plus free-form links — first 5 free, then
+  $1/month each (if the billing product is not live, paid links are
+  not open — never show a dead buy button). **You save both kinds
+  from here:** catalog via `save_my_offer` (step exactly as
+  returned), free-form via `save_affiliate_link` (their label + the
+  full https URL exactly as given) — both bridge tools, both read
+  back in `list_my_offers`. **Bridge reality:** the kit read for
   this view is not a bridge tool, so the view renders from the
-  `list_my_offers` starting set (saved offers + the house partner pages
-  it returns) and names the gap in the view itself. Proof: the Manager
-  shows the member's own saved code/links read back from their record —
-  from `list_my_offers`, quoted as returned.
-- **The DH Media / Barry spot**: sign the member up **with the member
-  approving** — their own details, they set their own password, their
-  **BTC receive address** goes in as the payout address. The BTC address
-  itself: **no bridge tool saves it** — the member keeps their own
-  address and enters it at the DH Media step; never invent or hold a
-  wallet. Unblocking: **needs Dave** — the house names the save route (a
-  tool or a page). The **$10 step**: you create the account in session,
-  member watching — register with the member's email + BTC payout
-  address, click the **$10 Launch pack (100 credits)**, present the
-  payment QR for **$10 in USDT on TRON** on screen; the member scans and
-  sends from their own wallet — you never touch the payment. Verify the
-  100 credits landed (in the member's DH Media account, read back with
-  the member), save the member's new DH Media referral link with
-  `save_my_offer` step `dh-media`, read back with `list_my_offers`,
-  check the step off. The saved link puts the member in **Barry's
-  rotator round-robin** — that is their spot. Spots are free to enter
-  now; paid spots come later. **There is no free placement. No earnings
-  promises, ever.**
+  `list_my_offers` starting set (saved offers + the house partner
+  pages it returns) and names the gap in the view itself. Proof: the
+  Manager shows the member's own saved links read back from their
+  record — from `list_my_offers`, quoted as returned.
 
 ### The Thank You Engine first win (part of onboarding — Dave, 2026-12-03)
 
@@ -535,15 +657,18 @@ verified:
    (`save_my_key` covers giphy, fishaudio, llm, starimg, agent37,
    herenow, renderer) — never claim you saved the Thanks.io key to the
    bridge.
-2. **Affiliate code — you get it.** With the member signed in to
-   Thanks.io, read their affiliate code yourself from the **bottom left
-   of the Thanks.io screen** — the member is not tasked with finding or
-   copying it. Save it **via the bridge MCP**: `save_my_offer`, step
-   `thanksio`. Verify with a `list_my_offers` read-back that the link is
-   on their record — that read-back is what shows it in their Affiliate
-   Manager. If the read-back doesn't show it, the step is not done. The
-   account is REQUIRED for this offer, not optional: no account = no
-   affiliate code = no referral commission via the Manager.
+2. **Their Thanks.io link — product setup, saved only if volunteered.**
+   With the member signed in to Thanks.io, their own link is shown at
+   the **bottom left of the Thanks.io screen** — read it yourself; the
+   member is not tasked with finding or copying it. If the member
+   volunteers it, save it **via the bridge MCP**: `save_my_offer`,
+   step `thanksio`, and verify with a `list_my_offers` read-back. If
+   the read-back doesn't show it, the save is not done. This save is
+   product setup (the program resolves links from the record), **not
+   an affiliate-signup goal** — and per Rule 0, if the link already
+   reads back saved, this item is already done. The account itself is
+   required for this offer because the cards mail from it — not
+   because of any code.
 3. **Best prospects.** Ask: who are your best prospects? Capture the
    answer into their record/notes as this route directs.
 4. **4–5 past clients.** Ask for 4–5 past clients to send thank-you
@@ -555,15 +680,10 @@ verified:
    You Engine app (the Space) first, only then Stage 6's Mission
    Control. Then help with marketing toward a **day-zero sign-up** —
    that sign-up is the win.
-6. **Starter offers via the quiz — friendly, optional, once.** When it
-   fits, recommend a couple of popular offers matched to the member's
-   quiz answers — Fish Audio and Agent37 first; all commissionable for
-   the member. They do NOT need all 13 offers; never run the whole list.
-   (Amelia Robotics and Polyshares are flagged may-drop — leave them out
-   of starter recommendations.) Say it like a friend: "Want me to get
-   you signed up? I can handle about 95% of it — you game?" A yes means
-   YOU run the signups end to end, their tap only for passwords, keys,
-   payments. A no or not-now ends it — no second ask.
+6. **No offers step.** Affiliate-offer signups are **deleted** from
+   this leg (reset, Dave, 2026-12-07) — no quiz, no starter-offer
+   recommendations, no signup runs. They come later, as a result of
+   the member succeeding here, at the member's own request.
 
 **THE UPGRADE RULE (Dave, 2026-12-03 — never break this).** Never ask
 the member whether they have upgraded to the $19 package, and never
@@ -586,32 +706,32 @@ never sells it unprompted.
   filed, it didn't happen.* A named failure is fixed and resubmitted by
   you (max 3 attempts per failure class), never handed back as a shrug.
   An MP4 is a separate, bigger quote (`request_mp4` — 25 credits on
-  house servers, 1 with their own worker saved; refunded on failure) and
+  house servers; that is house rendering, never a reason to send the
+  member to set anything up; refunded on failure) and
   is never rendered for an unapproved preview.
 - Then the **launch report**, in this order, no cost lead: what's
   running (including the Telegram bot's handle and its round-trip result
   — or "bot blocked" with the unblocking step) · what it already produced
-  (the first-proof link) · the five unlock states (live read) · **the
-  board test result** · the Barry spot state · what needs the member's
+  (the first-proof link) · the BYOK state (LLM key saved + verified, or
+  skipped — live read) · **the board test result, if the Panel was set
+  up** · what needs the member's
   attention. Then **stop and wait.**
 
 ## Done means — every line read back live, or named blocked
 
 - Connect verified on the member's own record (unlock state, offers,
   account) — or the one named blocker.
-- Unlock check: five rows, Unlocked or Skipped, from a live read.
-- Agent37: renderer save + 1-credit quote read back; instance settings
-  confirmed by the member in their own account — or the stage reported
-  partly blocked with its unblocking step.
+- Rule 0 honored: everything that already existed was reported as
+  already done — nothing re-created, nothing re-asked.
+- BYOK check: one row — LLM key saved + verified, or Skipped — from a
+  live read. Giphy never counted; rendering never a member task.
 - Telegram bot: handle + live round-trip result + config read-back — or
   reported blocked (**needs Dave**) with its unblocking step.
-- Vercel Board: created on the member's own account, one real test call,
-  the models that answered named — or the one blocking step the member
-  must take.
+- Vercel Board (if set up): created on the member's own account, one
+  real test call, the models that answered named — or the one blocking
+  step the member must take.
 - Mission Control checklist reported panel by panel; Affiliate Manager
-  showing the member's own code/links from `list_my_offers`; DH Media
-  spot state (saved link read back, credits verified, or the named
-  pending step).
+  showing the member's own volunteered links from `list_my_offers`.
 - One real piece of work delivered with its receipt — or the one named
   blocker that prevented it.
 
@@ -621,8 +741,9 @@ never sells it unprompted.
   packet for presence of all 7 items (starter prompt, invite code
   present-as-flag, kit links, core-skill files incl. ninety-nine-nine)
   before Stage −1 starts — presence only, never reads a code value.
-- `unlock_state_check.py` (candidate): render the five-row unlock table
-  (Unlocked / Skipped — finish later) from a recorded `check_my_unlock` +
+- `unlock_state_check.py` (candidate): render the BYOK state row
+  (LLM key: saved + verified / Skipped — finish later) from a recorded
+  `check_my_unlock` +
   `list_my_offers` read-back pair, so the Done report formats identically
   every run. Blocker judgment stays with the runner.
 
@@ -635,7 +756,7 @@ never sells it unprompted.
   narration that restated the step it introduced.
 - **Script:** handover-packet presence check, unlock-table formatting →
   candidates above (named, not built).
-- **Keep short:** the 25-tool list + not-on-bridge list, provider list,
+- **Keep short:** the tool list + not-on-bridge list, provider list,
   catalog step names, kit URLs and file names, connect route, credit
   prices, config values, model names, button names — in the snapshot,
   tool list, Giver's Checklist, and the stages that use them.

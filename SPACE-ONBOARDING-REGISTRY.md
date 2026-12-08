@@ -11,16 +11,21 @@ only as deep as that Space needs.
 
 - **`scoped`** — the Space runs inside the member's Muse on its own. The
   handover is that Space's prompt variant + its own connections only.
-  No P&R route: no bridge connect, no five unlocks, no Agent37, no
+  No P&R route: no bridge connect, no unlock ladder, no Agent37, no
   Vercel Board, no Mission Control, no /build prompt. Scoped setups are
   a front door INTO the ecosystem — P&R arrives after the first win,
   never as a gate before it.
-  **One named exception — Thank You Engine (Dave, 2026-12-03):**
-  scoped **plus bridge-lite**. Its prompt is delivered with a bridge
-  code and opens with a single bridge connect used for exactly three
+  **One named exception — Thank You Engine (Dave, 2026-12-03;
+  reset 2026-12-07):**
+  scoped **plus bridge-lite**. Its prompt routes the member through
+  the gift link first (the token mint is gift-bound — plain
+  /bridge-code does not attach a gift) and opens with a single
+  bridge connect used for exactly three
   things: the attribution snapshot (who referred the member), the
   thanks.io signup-link resolution from the referrer's record, and
-  the member's own affiliate-code save. Still no unlocks, no Agent37,
+  saving a link the member volunteers for product setup (their own
+  thanks.io link — product setup, not an affiliate-signup goal).
+  Still no unlock ladder, no Agent37,
   no Mission Control, no /build prompt, no BYOK spend — the connect
   exists because a cold download of the public kit cannot resolve
   the signup link, and an unattributed signup cannot be fixed
@@ -134,14 +139,15 @@ checked server-side, is the gate.
      link resolved from the referrer's record** — ladder in the
      bridge-lite note below and in Giver fill-ins; their hands on
      every password and payment), connected so their Muse can prepare
-     orders in it. After signup their Muse saves the member's OWN
-     thanks.io code on their own record, read back — joining ≠ owning.
+     orders in it. After signup, if the member volunteers their OWN
+     thanks.io link, their Muse saves it on their own record, read
+     back — product setup, not an affiliate-signup goal.
   **Plus bridge-lite (Dave, 2026-12-03 09:55, superseding the older
-  "no P&R connection" line):** the member
-  arrives through a prompt carrying a bridge code (the gift invite
-  carries the inviter), so their Muse can resolve the INVITER's
+  "no P&R connection" line; gift routing reset 2026-12-07):** the member
+  arrives through the gift link first (the gift invite carries the
+  inviter; the token mint is gift-bound), so their Muse can resolve the INVITER's
   thanks.io link for the signup, snapshot the attribution, and save
-  the member's own thanks.io code after signup. Still NO BYOK spend,
+  a thanks.io link the member volunteers after signup. Still NO BYOK spend,
   NO Mission Control requirement, NO full onboarding route.
 - **First proof (day-0 win):** the first batch — drafts for real
   customers shown to the member with the exact total, approved by their
@@ -174,8 +180,9 @@ checked server-side, is the gate.
   (a capability armed by the kit's AGENT.md + skill pack) — search
   → DM + email drafts, approved per item and per channel, sending
   via the member's own channels; postal thank-you cards to
-  prospects are retired. Its Day-0 offer step is part of the scoped
-  prompt. The Gratitude Department layer
+  prospects are retired. (The old Day-0 offer step is DELETED —
+  affiliate signups are not an onboarding step, reset 2026-12-07.)
+  The Gratitude Department layer
   (Muse managing the program ongoing) is priced by a custom
   onboarding fee quoted per customer — never a percentage, never
   quoted in this handover.
@@ -345,9 +352,12 @@ checked server-side, is the gate.
   kit link carried in its paste block; the served starter prompt from
   https://www.plunderandriffle.com/build is the route's authority.
 - **Required connections (this Space only):** the full route's — Muse
-  + invite code, the /bridge-code permanent bridge connect, the mail
-  decision, and the five unlocks as the `super-muse-onboarding` skill
-  runs them. The funnel: the member's first personalized commercial is
+  + invite code, the permanent bridge connect (gift-bound via the
+  gift link when a gift exists, else /bridge-code), the Rule 0
+  check-first reads, the mail
+  decision, and BYOK — one LLM key, Cheaper Inference first — as the
+  `super-muse-onboarding` skill
+  runs it, after the first win. The funnel: the member's first personalized commercial is
   FREE and comes first → then Whop, **$19 one-time**, which includes
   this kit → then Super Muse free (the fee never buys Super Muse).
 - **First proof (day-0 win):** their first personalized commercial,
