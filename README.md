@@ -63,7 +63,8 @@ Agent37, Starimg) are the admin's, never the member's — an agent
 reading that record is connected as the inviter/admin and must
 complete the member's own connect before Rule 0 counts anything as
 done (identity guard, SKILL.md Rule 0). **Telegram registration is
-Ada, in the first sitting:** the member opens
+Ada, sent right after the member's Agent37 key is saved and read
+back on their own record:** the member opens
 **https://t.me/TheMuseFactoryBot** (@TheMuseFactoryBot), sends
 /start, and picks their Space — no BotFather, no member-created
 bot, no token (SKILL.md Stage 2B). And no member is

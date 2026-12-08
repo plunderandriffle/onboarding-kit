@@ -186,11 +186,13 @@ MY HANDOVER DETAILS
   needs voice): resolved from my referrer's record (`list_my_offers`,
   step `fishaudio`) — never hand-carried, never typed.
 
-TELEGRAM — register mine with Ada, in this first sitting. Send me
-the Ada link — https://t.me/TheMuseFactoryBot (@TheMuseFactoryBot)
-— I open it, send /start, and pick my Space. That registers my
-Telegram with Ada; she works from the keys saved on my own record.
-Never walk me through BotFather or creating my own bot for this.
+TELEGRAM — register mine with Ada, AFTER my Agent37 key is saved
+and read back on my own record (she works from my saved keys, so
+that order matters). Then send me the Ada link —
+https://t.me/TheMuseFactoryBot (@TheMuseFactoryBot) — I open it,
+send /start, and pick my Space. That registers my Telegram with
+Ada. Never walk me through BotFather or creating my own bot for
+this.
 
 CONNECT — one time, permanent. If I arrived with a gift invite, send
 me to my gift link (/gift/<code>) FIRST — my token is minted through

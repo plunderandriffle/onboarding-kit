@@ -433,24 +433,35 @@ and mean it for the whole route:
   voice). Say that one line back to lock it in. Proof: inbox exists,
   verification code round-trips.
 
-## Stage 2B — Ada on Telegram: register the member's Telegram (first sitting)
+## Stage 2B — Ada on Telegram: send AFTER the Agent37 key is saved
 
 Ada is the house Telegram bot — **@TheMuseFactoryBot**,
 **https://t.me/TheMuseFactoryBot**. She is how the member reaches
 their Spaces from Telegram and how approval cards, verdicts, and
-deliveries reach the member. Registering is a first-sitting step,
-not a graduation:
+deliveries reach the member — and she works from the keys saved on
+the member's own record, so the order matters (Dave, 2026-12-08):
 
-1. Send the member the Ada link: **https://t.me/TheMuseFactoryBot**
-2. The member opens it, sends **/start**, and picks their Space.
+1. **First:** the member's Agent37 key is saved on their OWN record
+   — the Account Capture visit (`save_my_key`, provider `agent37`)
+   plus the `check_my_unlock` read-back proving it saved. Never send
+   the Ada link before that read-back: Ada with no Agent37 key
+   behind her has nothing to run.
+2. **Then, immediately after that read-back,** send the member the
+   Ada link: **https://t.me/TheMuseFactoryBot**
+3. The member opens it, sends **/start**, and picks their Space.
    That tap is the whole registration — Ada connects their Telegram
-   to their own record and works from the keys saved on their own
-   /keys page.
-3. **No BotFather, no member-created bot, no bot token** — never
+   to their own record and works from their saved keys, Agent37
+   included.
+4. **No BotFather, no member-created bot, no bot token** — never
    walk a member through creating their own bot for Ada. (Stage 5's
    own-bot lane is a different, later graduation and stays blocked;
    it is not this step and never substitutes for it.)
-4. Proof: the member sends /start and Ada answers with their Space
+5. If the member's route never saves an Agent37 key (their Space
+   doesn't need one), send the Ada link at the end of the first
+   sitting instead — Ada registration is never skipped, and never
+   sent before the Rule 0 identity guard has passed on the member's
+   own record.
+6. Proof: the member sends /start and Ada answers with their Space
    picker. If Ada shows another person's Spaces — or the house/admin
    account's — the identity guard (Rule 0) applies: they are
    connected on the wrong record; fix the connect first, then
@@ -510,6 +521,9 @@ toward it.
   (`save_my_offer` step `agent37_ref`; `save_my_key` provider
   `agent37`) — and Agent37 capture is never a reason to send the
   member to Railway or any hosting console (Stage 4).
+  **Immediately after the Agent37 key's read-back verifies, send
+  the member to Ada (Stage 2B)** — that is the next step, in that
+  order, not a later graduation.
 - **Never set up Railway.** Renderer/Agent37 is NOT a member
   onboarding step: no member is ever told to deploy, set up, or
   paste a hosting worker or domain. If `check_my_unlock` shows the
@@ -599,9 +613,10 @@ reported, never faked.
 ## Stage 5 — Telegram agent (later graduation only — not part of first-sitting onboarding) — BLOCKED on the bridge lane
 
 **This stage is NOT Telegram registration.** The member registers
-their Telegram with Ada (@TheMuseFactoryBot) in Stage 2B, in the
-first sitting, with no bot of their own. This stage is only the
-later, optional own-bot graduation below.
+their Telegram with Ada (@TheMuseFactoryBot) in Stage 2B — sent
+right after their Agent37 key is saved and read back — with no bot
+of their own. This stage is only the later, optional own-bot
+graduation below.
 
 - **Gate: no house-provisioned instance, no bot.** The bot is the
   remote; the instance is the home it commands. Standing one up is
