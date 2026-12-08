@@ -62,15 +62,19 @@ is Dave's house/admin account, and keys saved there (Fish Audio,
 Agent37, Starimg) are the admin's, never the member's — an agent
 reading that record is connected as the inviter/admin and must
 complete the member's own connect before Rule 0 counts anything as
-done (identity guard, SKILL.md Rule 0). **Telegram registration is
-Ada, sent right after the member's Agent37 key is saved and read
-back on their own record:** the member opens
+done (identity guard, SKILL.md Rule 0). **Provisioning is a real
+step (SKILL.md Stage 4):** once the member's Agent37 key is saved,
+their Muse provisions their instance by bridge call
+(`provision_my_agent`, read back with `get_my_agent`) — that
+instance is their agent, their renderer, and where their memories
+are written (their Mnemos token mints at provision). **Telegram
+registration is Ada, sent right after that provision read-back:**
+the member opens
 **https://t.me/TheMuseFactoryBot** (@TheMuseFactoryBot), sends
 /start, and picks their Space — no BotFather, no member-created
 bot, no token (SKILL.md Stage 2B). And no member is
 ever sent to set up hosting or a worker: never set up Railway —
-if rendering quotes at house rates, that is house rendering for
-now.
+provisioning is Muse's call, never a member console task.
 
 **Help is built in.** For any onboarding question or stuck step, the
 member's Muse calls `get_onboarding_help` on the bridge MCP first

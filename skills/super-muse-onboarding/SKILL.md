@@ -219,9 +219,18 @@ a call you cannot make.**
 `get_onboarding_state`, `support_diagnose`, `support_report`,
 `support_reply_check`
 
+**The provision lane** (Stage 4 — Dave, 2026-12-08):
+`provision_my_agent`, `get_my_agent`. These stand up the member's
+own Agent37 instance (agent + renderer + Mnemos memory token).
+Verify them in the live `tools/list` at connect time — that list is
+the only truth: if they are present, Stage 4 runs; if they are
+absent from the member's lane, Stage 4 reports blocked BY NAME
+(never improvise a workaround, never silently substitute house
+capacity). A live `get_my_agent` proof exists on record
+(2026-12-05, a running member instance read back with its address).
+
 **Not on the bridge** (an older draft named them — do not call):
-`get_my_agent`, `provision_my_agent`, `create_my_joe_bot`,
-`customize_my_joe_bot`, `get_my_joe_bot`,
+`create_my_joe_bot`, `customize_my_joe_bot`, `get_my_joe_bot`,
 `run_space_action`, `get_space_result`, `get_affiliate_kit`.
 `get_brand_default` **errors on the bridge lane by design** — brand
 comes from `research_brand` (free). On any trouble, run the Help
@@ -433,19 +442,22 @@ and mean it for the whole route:
   voice). Say that one line back to lock it in. Proof: inbox exists,
   verification code round-trips.
 
-## Stage 2B — Ada on Telegram: send AFTER the Agent37 key is saved
+## Stage 2B — Ada on Telegram: send AFTER the Agent37 instance is provisioned
 
 Ada is the house Telegram bot — **@TheMuseFactoryBot**,
 **https://t.me/TheMuseFactoryBot**. She is how the member reaches
 their Spaces from Telegram and how approval cards, verdicts, and
-deliveries reach the member — and she works from the keys saved on
-the member's own record, so the order matters (Dave, 2026-12-08):
+deliveries reach the member — and she talks to the member's own
+Agent37 agent, so the order matters (Dave, 2026-12-08):
 
-1. **First:** the member's Agent37 key is saved on their OWN record
-   — the Account Capture visit (`save_my_key`, provider `agent37`)
-   plus the `check_my_unlock` read-back proving it saved. Never send
-   the Ada link before that read-back: Ada with no Agent37 key
-   behind her has nothing to run.
+1. **First:** the member's Agent37 instance is PROVISIONED on their
+   OWN record — key saved (Account Capture), then Stage 4:
+   `provision_my_agent` + the `get_my_agent` read-back showing the
+   instance address. Never send the Ada link before that read-back:
+   Ada needs the member's agent to talk to, and the member's
+   memories write to that instance (its Mnemos token mints at
+   provision). An Ada registration with no instance behind it is a
+   remote with no home.
 2. **Then, immediately after that read-back,** send the member the
    Ada link: **https://t.me/TheMuseFactoryBot**
 3. The member opens it, sends **/start**, and picks their Space.
@@ -456,7 +468,7 @@ the member's own record, so the order matters (Dave, 2026-12-08):
    walk a member through creating their own bot for Ada. (Stage 5's
    own-bot lane is a different, later graduation and stays blocked;
    it is not this step and never substitutes for it.)
-5. If the member's route never saves an Agent37 key (their Space
+5. If the member's route never provisions an instance (their Space
    doesn't need one), send the Ada link at the end of the first
    sitting instead — Ada registration is never skipped, and never
    sent before the Rule 0 identity guard has passed on the member's
@@ -521,15 +533,17 @@ toward it.
   (`save_my_offer` step `agent37_ref`; `save_my_key` provider
   `agent37`) — and Agent37 capture is never a reason to send the
   member to Railway or any hosting console (Stage 4).
-  **Immediately after the Agent37 key's read-back verifies, send
-  the member to Ada (Stage 2B)** — that is the next step, in that
-  order, not a later graduation.
-- **Never set up Railway.** Renderer/Agent37 is NOT a member
-  onboarding step: no member is ever told to deploy, set up, or
-  paste a hosting worker or domain. If `check_my_unlock` shows the
-  MP4 quote at 25 credits, say **"house rendering for now"** and
-  move on. (The bridge rejecting a non-hosting-domain renderer is
-  a house-side defect — Dave's call — never a member task.)
+  **Next: provision the instance (Stage 4), and immediately after
+  the `get_my_agent` read-back verifies, send the member to Ada
+  (Stage 2B)** — that is the order, not a later graduation.
+- **Never set up Railway — and never make the member provision
+  anything.** Provisioning (Stage 4) is YOUR bridge call on the
+  member's saved key: no member is ever told to deploy, set up, or
+  paste a hosting worker or domain. If `check_my_unlock` still
+  shows the MP4 quote at 25 credits after provision, the renderer
+  didn't land — report it as a named defect through the support
+  drill; "house rendering for now" is an honest interim line with
+  the blocker named, never the design and never a silent pass.
 - **Links** are saved with `save_my_offer` (`step` exactly as
   `list_my_offers` returns it) or `save_affiliate_link` (free-form),
   and read back. For vendor accounts (Agent37, Fish Audio,
@@ -594,29 +608,50 @@ take; never fake a result.
   — never fake a board result. The result is a required line in the
   launch report (Stage 7).
 
-## Stage 4 — Rendering and agent instances are NOT member steps
+## Stage 4 — Provision the member's Agent37 instance (agent + renderer + memory)
 
-There is no member-facing Stage 4 anymore (reset, Dave, 2026-12-07).
-A member is never walked through provisioning an agent instance,
-deploying a worker, or pasting a hosting domain, and never sent to
-any hosting console. If
-`check_my_unlock` shows the MP4 quote at 25 credits, say **"house
-rendering for now"** and move on; rendering capacity is a house
-concern. If a member already has a renderer saved on their record
-(Rule 0 read), it simply reads back — no action, no re-setup. The
-per-member Mnemos mint is likewise house-side wiring, not a bridge
-call you can make and not a member task: until it reads back live
-through a route the member's Muse actually has, memory is
-recall/capture through the routes that exist, and any gap is
-reported, never faked.
+**Provisioning IS a step — Muse's step, never the member's**
+(Dave, 2026-12-08; supersedes the 2026-12-07 "not a member step"
+framing). The member is never walked through a console, never sent
+to Railway or any hosting page, never pastes a worker domain —
+**you** make the call. But the instance must stand up, because
+three things only exist once it does:
+
+1. **Their agent** — the home Ada talks to. The bot is the remote;
+   the instance is the workforce it commands. No instance = Ada has
+   no member agent to talk to.
+2. **Their renderer** — the member's own render instance rides the
+   same provision; it is what drops their MP4 quote from house
+   rates to the member rate. A renderer is not optional decoration:
+   without one, every render runs on house capacity at house rates.
+3. **Their memory** — the member's Mnemos token **mints at
+   provision**, scoped to their member id alone. Memories are being
+   written from the member's first work onward, and they write to
+   the member's own instance — an unprovisioned member has nowhere
+   that is theirs for those memories to land.
+
+**The step, in order:** Agent37 key saved on the member's own
+record (Account Capture) → `provision_my_agent` → `get_my_agent`
+read-back. **Proof = the instance address on the read-back.** No
+address = NOT done: name the one blocking step and continue with
+everything that doesn't depend on it. After the read-back, confirm
+the renderer landed: `check_my_unlock` should show the member
+render rate; if it still shows the house rate, that is a named
+defect to report (support drill), never a silent pass. If
+`provision_my_agent` is absent from the live `tools/list`, report
+Stage 4 blocked by name — never fake a provision, and "house
+rendering for now" may be said to the member only as an honest
+interim with the blocker named, never as the design. If Rule 0
+already showed an instance on the member's own record, it simply
+reads back — no re-provision.
 
 ## Stage 5 — Telegram agent (later graduation only — not part of first-sitting onboarding) — BLOCKED on the bridge lane
 
 **This stage is NOT Telegram registration.** The member registers
 their Telegram with Ada (@TheMuseFactoryBot) in Stage 2B — sent
-right after their Agent37 key is saved and read back — with no bot
-of their own. This stage is only the later, optional own-bot
-graduation below.
+right after their Agent37 instance is provisioned and read back
+(Stage 4) — with no bot of their own. This stage is only the
+later, optional own-bot graduation below.
 
 - **Gate: no house-provisioned instance, no bot.** The bot is the
   remote; the instance is the home it commands. Standing one up is

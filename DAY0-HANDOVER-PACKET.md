@@ -83,8 +83,8 @@ Cheaper Inference first; Starimg is a later premium upgrade only).
 Affiliate-offer signups are NOT an onboarding goal — they come
 later, as a result of the member succeeding, at their request.
 Giphy is optional only, and no member is ever sent to set up
-hosting or a worker — if rendering quotes at house rates, that's
-house rendering for now.
+hosting or a worker — their Muse provisions their Agent37
+instance (agent + renderer + memory) by bridge call in Stage 4.
 
 *Different case? If this person already has Muse AND a bridge
 connection, don't use this packet — use
@@ -186,9 +186,10 @@ MY HANDOVER DETAILS
   needs voice): resolved from my referrer's record (`list_my_offers`,
   step `fishaudio`) — never hand-carried, never typed.
 
-TELEGRAM — register mine with Ada, AFTER my Agent37 key is saved
-and read back on my own record (she works from my saved keys, so
-that order matters). Then send me the Ada link —
+TELEGRAM — register mine with Ada, AFTER my Agent37 instance is
+provisioned and read back on my own record (she talks to my agent
+on that instance, and my memories write there — so that order
+matters). Then send me the Ada link —
 https://t.me/TheMuseFactoryBot (@TheMuseFactoryBot) — I open it,
 send /start, and pick my Space. That registers my Telegram with
 Ada. Never walk me through BotFather or creating my own bot for
@@ -230,8 +231,12 @@ they are different things: the link is public, on the Referral
 page, saved via save_my_offer; the key is secret, under Settings
 → API Keys, entered only on your secure card and saved via
 save_my_key. Never set up Railway or any
-hosting on my behalf: if my MP4 quote reads 25 credits, that is
-house rendering for now, and we move on.
+hosting on my behalf — but DO provision my Agent37 instance
+yourself by bridge call (provision_my_agent, read back with
+get_my_agent): that instance is my agent, my renderer, and where
+my memories are written (my Mnemos token mints at provision). If
+my MP4 quote still reads 25 credits after provision, name it as a
+defect — don't silently move on.
 
 HELP IS BUILT IN — ASK THE MCP, AND YOU FIX IT. For ANY onboarding
 question or stuck step, call get_onboarding_help on the bridge MCP
