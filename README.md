@@ -1,5 +1,8 @@
 # Onboarding Kit — Plunder & Riffle
 
+> **Screenshots: N/A for this kit** — it replicates no single Space, so there is no one surface to capture; see `screenshots/README.md` for why, and for what to match against instead. Each Space's own kit carries its real screenshots — open/view those FIRST when building that Space.
+
+
 The canonical source for bringing a new member into Plunder & Riffle
 through a specific Space: the per-Space registry, the Day-0 handover
 packet, the scoped prompt variants, and the member-facing skills.

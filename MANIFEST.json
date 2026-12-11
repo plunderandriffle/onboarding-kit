@@ -1,1 +1,47 @@
-{"files": {"DAY0-HANDOVER-PACKET.md": {"bytes": 15092, "sha256": "8e79f1a55d4f7c9d8305bf7fb2da21fe81f57d2d6127ba9cf2668f1fe594126a"}, "README.md": {"bytes": 10913, "sha256": "db071cc7bd25b2c69004c931bf9526e5cce6a4ae4e1433da8867ba98d401e98e"}, "SPACE-ONBOARDING-REGISTRY.md": {"bytes": 31305, "sha256": "a58ca79fb99251e60ca7b50157a9327fc08a2f72c8f9d349568ccd5a42cfb3c0"}, "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {"bytes": 25460, "sha256": "5abf725e28c3fa4ecb273db09b0215ebf28b8961a44663586bf97f201f3725a3"}, "skills/ninety-nine-nine/SKILL.md": {"bytes": 10877, "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25"}, "skills/onboarding-helper/SKILL.md": {"bytes": 12315, "sha256": "841b0d6cae743fa68aea849bb098af1229db0056269e4f45be49b44bb258be1d"}, "skills/onboarding-helper/skill.yaml": {"bytes": 330, "sha256": "3e86ca84a07993419e7b3d1a04579e5ee395709ba9a8a9f94a85212373373d3c"}, "skills/sitdown-muse-callin/SKILL.md": {"bytes": 9144, "sha256": "9463f850b7da216c6f685e011bb40940d1b803532157a29cd14e14e99bb91bd7"}, "skills/super-muse-onboarding/SKILL.md": {"bytes": 51473, "sha256": "8014084a3334661e7b5fd281dde6815af314e529922fee2a0b3c2398f1a9f8d4"}}, "generated": "2026-12-08", "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.", "repo": "plunderandriffle/onboarding-kit"}
+{
+  "files": {
+    "DAY0-HANDOVER-PACKET.md": {
+      "bytes": 15092,
+      "sha256": "8e79f1a55d4f7c9d8305bf7fb2da21fe81f57d2d6127ba9cf2668f1fe594126a"
+    },
+    "README.md": {
+      "sha256": "bbee358108bf19e5cd28aca36ede581a8e8259b08ebae9d65d388338f398ad01",
+      "bytes": 11203
+    },
+    "SPACE-ONBOARDING-REGISTRY.md": {
+      "bytes": 31305,
+      "sha256": "a58ca79fb99251e60ca7b50157a9327fc08a2f72c8f9d349568ccd5a42cfb3c0"
+    },
+    "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
+      "bytes": 25460,
+      "sha256": "5abf725e28c3fa4ecb273db09b0215ebf28b8961a44663586bf97f201f3725a3"
+    },
+    "screenshots/README.md": {
+      "sha256": "47b6e376032ea567eb821fcfb005ef311b22bb6f02e86f7d6a83b47cbaf02494",
+      "bytes": 976
+    },
+    "skills/ninety-nine-nine/SKILL.md": {
+      "bytes": 10877,
+      "sha256": "4c7a0e9c01bdf6351eed1b1eb181257510711cedc322fcdc5aafbcaaae4c8e25"
+    },
+    "skills/onboarding-helper/SKILL.md": {
+      "bytes": 12315,
+      "sha256": "841b0d6cae743fa68aea849bb098af1229db0056269e4f45be49b44bb258be1d"
+    },
+    "skills/onboarding-helper/skill.yaml": {
+      "bytes": 330,
+      "sha256": "3e86ca84a07993419e7b3d1a04579e5ee395709ba9a8a9f94a85212373373d3c"
+    },
+    "skills/sitdown-muse-callin/SKILL.md": {
+      "bytes": 9144,
+      "sha256": "9463f850b7da216c6f685e011bb40940d1b803532157a29cd14e14e99bb91bd7"
+    },
+    "skills/super-muse-onboarding/SKILL.md": {
+      "bytes": 51473,
+      "sha256": "8014084a3334661e7b5fd281dde6815af314e529922fee2a0b3c2398f1a9f8d4"
+    }
+  },
+  "generated": "2026-12-11",
+  "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
+  "repo": "plunderandriffle/onboarding-kit"
+}
