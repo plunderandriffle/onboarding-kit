@@ -48,7 +48,7 @@ anyone else's:
    confirm your Fish link is saved on your record (`list_my_offers`,
    step `fishaudio`) before sending; the member's Muse resolves it
    from your record, as with thanks.io. Only needed if the member's
-   starting Space needs voice — Fish Audio is asked for only then.
+   Day-0 setup — Agent37 + Fish Audio are set up first by Muse.
    Skip is always allowed, so this never blocks anything.
 3. **The Space this member is getting:**
    `<<SPACE NAME>>` — in the paste block below, the kit link for that
@@ -182,8 +182,8 @@ MY HANDOVER DETAILS
   ago, walk me through redeeming it first — Settings → Redeem token.
   If the window has passed, say so in one line and carry on; never
   promise me a reward amount — Muse's own screens state the terms.)
-- My referrer's Fish Audio signup link (only if my starting Space
-  needs voice): resolved from my referrer's record (`list_my_offers`,
+- My referrer's Agent37 + Fish Audio signup links (Day-0 goals,
+  Muse sets them up first): resolved from my referrer's record (`list_my_offers`,
   step `fishaudio`) — never hand-carried, never typed.
 
 TELEGRAM — register mine with Ada, AFTER my Agent37 instance is
@@ -214,13 +214,19 @@ bridge lists — get_account, check_my_unlock, list_my_offers,
 get_onboarding_state — and report my account, my saved keys, and my
 saved links. Anything already saved is DONE: never re-create it,
 never re-ask for it. A signup starts only for an item a live read
-proved missing, and only when this step actually needs it. My goal
+proved missing. Agent37 + Fish Audio are Day-0 goals, set up first. My goal
 ladder is: connect → my first win in my 1 Space → BYOK, one LLM key
 (Cheaper Inference first; "I have a key" second; Starimg is a later
 premium upgrade only — never walk me through its signup now).
 "Full BYOK" means my LLM key saved + verified. Giphy is optional
-only — never required, never counted. ACCOUNT CAPTURE — if my
-Space needs an Agent37 or Fish Audio account, YOU capture it: sign
+only — never required, never counted. DAY ZERO OFFER — this is for
+people still figuring out AI and how to make money with it: as 2027
+approaches and AI takes more market share from the computer, the one
+thing agents can't do alone is earn from referrals — that takes my
+relationships, plus Muse doing setup and promotion. Earning can
+start Day Zero; no income guarantee, confirmed revenue is $0 until
+real payments exist. ACCOUNT CAPTURE — Agent37 + Fish Audio are
+Day-0 goals and YOU set them up first: sign
 up / log in yourself on my Muse Mail address (codes land in the
 inbox you can read; my only hands are my password and any phone
 check), get my affiliate link YOURSELF from the account's Referral
@@ -244,7 +250,7 @@ keyword comment/DM call to action, no links in posts or comments,
 link resolved internally behind the keyword/DM. For signups, call
 list_my_offers and use effectiveOffers (my own link first, source
 "own"; my referrer's where source is "referrer") — Agent37 and Fish
-Audio first when those accounts are needed, on my Muse Mail
+Audio first as Day-0 goals, on my Muse Mail
 address, saving my own new link with save_my_offer and a
 list_my_offers read-back. Never ask me to fetch or paste a link. For ANY onboarding
 question or stuck step, call get_onboarding_help on the bridge MCP

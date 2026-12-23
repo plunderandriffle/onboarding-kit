@@ -14,10 +14,9 @@ Engine first-win leg of it — not a standalone sidetrack** (Dave,
 2026-12-03). It stays scoped to the one job (no unlocks, no Agent37).
 Step 3 saves a Thanks.io link only when the member volunteers it,
 because the program needs it to run — that is product setup, not an
-affiliate-signup goal (onboarding reset, Dave, 2026-12-07: affiliate
-signups are deleted as an onboarding goal/step everywhere; they come
-later, as a result of the member succeeding here, at the member's
-request). The giver
+affiliate-signup goal (Agent37 + Fish Audio Day-0 setup, Dave
+2026-12-22, runs in main onboarding — not inside this scoped prompt;
+the other offers are natural-flow only). The giver
 fills in the ONE marked spot from their own record before sending, and
 the prompt itself is delivered WITH a bridge code (see the giver
 section below — the code is what makes the referral chain work).
@@ -418,11 +417,9 @@ Start at the top: learn my business (one question at a time), then work the numb
   Muse and search and their own Thanks.io account, so there is no
   house gate to sell. The Thank You app is built BEFORE Mission
   Control in the sequence. After the first win, Muse helps with
-  marketing toward a day-zero sign-up. Affiliate-offer signups are
-  NOT an onboarding step (reset, Dave, 2026-12-07): they happen
-  later, as a result of the member succeeding here, at the
-  member's own request — the old quiz-matched starter-offer step
-  (Fish Audio, Agent37 first) is deleted.
+  marketing toward a day-zero sign-up. Agent37 + Fish Audio Day-0
+  setup (Dave, 2026-12-22) runs in main onboarding, not this scoped
+  prompt; the other offers are natural-flow only.
 - **Free SEO audit door = SEO Lite, never the hosted Stage
   (KEY-GATE audit, Dave 2026-12-03):** no step in this flow routes a
   member to hosted SEO or to Mission Control — both are P&R-key

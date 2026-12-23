@@ -1,20 +1,20 @@
 {
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
-      "bytes": 15623,
-      "sha256": "b15156c80186baa1840ec02c7faa7aeb0cd225ce585d0bde827099ba800a43ff"
+      "bytes": 16008,
+      "sha256": "268c30a46a123bc97356d9744958c506336e41eb7f284d67ec7153b6b05a8bde"
     },
     "README.md": {
-      "bytes": 12724,
-      "sha256": "f3915a0f72e2ae564f0e63b040169c5ca782ba5501d02e6401b348693a121663"
+      "bytes": 13897,
+      "sha256": "3fb9ac273faf49e34e1b094ef057081ff86fccc01c7e964a14ae980616d6e14e"
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
       "bytes": 31305,
       "sha256": "a58ca79fb99251e60ca7b50157a9327fc08a2f72c8f9d349568ccd5a42cfb3c0"
     },
     "THANK-YOU-ENGINE-SCOPED-PROMPT.md": {
-      "bytes": 25460,
-      "sha256": "5abf725e28c3fa4ecb273db09b0215ebf28b8961a44663586bf97f201f3725a3"
+      "bytes": 25305,
+      "sha256": "0f0cc1c71b1a60aec8ff35c6316995d56c466ba825aa923c34572093c46bb004"
     },
     "screenshots/README.md": {
       "bytes": 976,
@@ -37,8 +37,8 @@
       "sha256": "9463f850b7da216c6f685e011bb40940d1b803532157a29cd14e14e99bb91bd7"
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "bytes": 52129,
-      "sha256": "7b075065b689147c2c771a8a5f4cf9f36b63419cab274f9be3061110163482a1"
+      "bytes": 52566,
+      "sha256": "72b094fa2e5362174797b35a5fe3c944dc845d530f49ea85a90b404fa21d4326"
     }
   },
   "generated": "2026-12-23T02:53:32.382786+00:00",

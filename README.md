@@ -19,6 +19,20 @@ was assembled from, and when exactness matters a file is fetched at a
 pinned commit SHA — never from a floating branch.
 
 
+## The Day Zero offer (Dave, 2026-12-22)
+
+This is THE offer for people still figuring out AI and how to make money with it.
+
+As 2027 approaches and AI takes more market share from the computer, give your Muse this on Day Zero. The one thing agents can't do alone is earn from referrals — that takes a human's relationships, plus Muse doing the setup and promotion.
+
+Your Day Zero package:
+1. Muse does the setup. First, Agent37 and Fish Audio — Muse signs you up using your referrer's links (pulled from the P&R MCP, your own link wins if you have one), on your Muse Mail. You only step in for payment, captcha, or approval. You are never sent to click, fetch, or paste a link. Muse saves your own new Agent37 and Fish links and reads them back as proof. You receive free credits from those signups.
+2. Affiliate Manager holds your book: 9 offers, plus your first 5 own links free (then $1/month each).
+3. Your rotator door puts the right link in the first comment: /api/bridge/rotator/go?ref=<your refCode> — never homepage+ref.
+4. Ask Muse when you're stuck. Ask Ralph drafts one promotion — Muse plus exactly one Space, keyword CTA, no links in the post. You tap approve; nothing posts without you.
+
+Earning can start Day Zero. No income guarantee — confirmed revenue is $0 until real payments exist.
+
 ## The goal — Muse + 1 Space, then gradual
 
 **The whole starting goal is: get the member using Muse + exactly
@@ -41,13 +55,11 @@ fixed: **Cheaper Inference is the first/default route**; "I have a
 key" (any OpenAI-compatible key) is second; **Starimg is a later
 premium upgrade only**, named in one line, never walked through at
 onboarding. **"Full BYOK" = the LLM key saved + verified** — Giphy
-is optional only (never required, never counted), and Fish Audio is
-asked for only when the member's Space needs voice.
-**Affiliate-offer signups are deleted as an onboarding goal/step** —
-they happen later, as a result of the member succeeding with Muse,
-at the member's request. **Account capture is product setup, not a
-signup goal (Dave, 2026-12-08):** when a Space actually needs an
-Agent37 or Fish Audio account, the member's Muse signs up / logs
+is optional only (never required, never counted).
+**Agent37 + Fish Audio are Day-0 goals — Muse sets them up first
+(Dave, 2026-12-22, superseding the Dec 7 deletion).** The other 7
+offers are natural-flow only, no batch signup. **Account capture is
+how Muse does that setup:** the member's Muse signs up / logs
 in itself on the member's Muse Mail address (verification codes
 land in the inbox it can read), retrieves the member's OWN affiliate
 link itself from the account's Referral page, and saves it via
