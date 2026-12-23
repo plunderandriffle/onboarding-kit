@@ -1,12 +1,12 @@
 {
   "files": {
     "DAY0-HANDOVER-PACKET.md": {
-      "bytes": 15092,
-      "sha256": "8e79f1a55d4f7c9d8305bf7fb2da21fe81f57d2d6127ba9cf2668f1fe594126a"
+      "bytes": 15623,
+      "sha256": "b15156c80186baa1840ec02c7faa7aeb0cd225ce585d0bde827099ba800a43ff"
     },
     "README.md": {
-      "sha256": "bbee358108bf19e5cd28aca36ede581a8e8259b08ebae9d65d388338f398ad01",
-      "bytes": 11203
+      "bytes": 12169,
+      "sha256": "ce3f4b5b506b962b530371af94de9b3fe35a8c7a2d699a2807449ad2e2eedd1b"
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
       "bytes": 31305,
@@ -17,8 +17,8 @@
       "sha256": "5abf725e28c3fa4ecb273db09b0215ebf28b8961a44663586bf97f201f3725a3"
     },
     "screenshots/README.md": {
-      "sha256": "47b6e376032ea567eb821fcfb005ef311b22bb6f02e86f7d6a83b47cbaf02494",
-      "bytes": 976
+      "bytes": 976,
+      "sha256": "47b6e376032ea567eb821fcfb005ef311b22bb6f02e86f7d6a83b47cbaf02494"
     },
     "skills/ninety-nine-nine/SKILL.md": {
       "bytes": 10877,
@@ -37,11 +37,11 @@
       "sha256": "9463f850b7da216c6f685e011bb40940d1b803532157a29cd14e14e99bb91bd7"
     },
     "skills/super-muse-onboarding/SKILL.md": {
-      "bytes": 51473,
-      "sha256": "8014084a3334661e7b5fd281dde6815af314e529922fee2a0b3c2398f1a9f8d4"
+      "bytes": 52129,
+      "sha256": "7b075065b689147c2c771a8a5f4cf9f36b63419cab274f9be3061110163482a1"
     }
   },
-  "generated": "2026-12-11",
+  "generated": "2026-12-23T02:47:29.831430+00:00",
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "repo": "plunderandriffle/onboarding-kit"
 }

@@ -79,7 +79,7 @@ bot, no token (SKILL.md Stage 2B). And no member is
 ever sent to set up hosting or a worker: never set up Railway —
 provisioning is Muse's call, never a member console task.
 
-**Help is built in.** For any onboarding question or stuck step, the
+**Ask Muse — help is built in.** For any onboarding question or stuck step, the
 member's Muse calls `get_onboarding_help` on the bridge MCP first
 (free; it reads the member's live server state). For any other
 problem it runs the diagnose-first drill — `support_diagnose` →
@@ -92,7 +92,23 @@ infrastructure. **Help — free, always available:**
 `get_onboarding_help`, `get_onboarding_state`, `support_diagnose`,
 `support_report`, `support_reply_check`.
 
-**Promotion sends no links.** Muse and Ralph do not send or post
+**Referrer links come from the MCP — `effectiveOffers`.** When a
+program signup is actually needed, the member's Muse calls
+`list_my_offers` and uses `effectiveOffers`: the member's own saved
+link first (`source: "own"`), and where they have a gap, their
+referrer's link (`source: "referrer"`, also in `referrerOffers`;
+`referrer` names who referred them). Agent37 (`agent37_ref`) and
+Fish Audio (`fishaudio`) are the priority pair when those accounts
+are needed — sign up through the effective link on the member's
+Muse Mail address, then save the member's OWN new link via
+`save_my_offer` with a `list_my_offers` read-back. Never ask the
+member to fetch or paste an affiliate link, and never present a
+referrer's link as the member's own.
+
+**Ask Ralph — promotion sends no links.** Ask Ralph is the
+Affiliate Manager promotion lane built in for every new member:
+Ralph promotes Muse + exactly ONE Space, shaped around the
+recipient, with a keyword comment/DM call to action. Muse and Ralph do not send or post
 links when promoting. What is promoted is the **angle** or the
 **Space** — Muse + the 1 Space, led with value for that person's
 life or business. Conversion runs through a keyword comment or DM;

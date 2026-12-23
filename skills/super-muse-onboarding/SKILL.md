@@ -107,7 +107,14 @@ member's Space actually needs that vendor:**
    account, log in the same way — never create a duplicate.
    Signing up under the member starts from the **referrer's signup
    link, resolved from the referrer's record** (`list_my_offers`) —
-   never asked for, never hand-typed, never searched for.
+   never asked for, never hand-typed, never searched for. Read it
+   from **`effectiveOffers`** in the `list_my_offers` result: the
+   member's own saved link first (`source: "own"`), and where they
+   have a gap, their referrer's link (`source: "referrer"`, also in
+   `referrerOffers`; `referrer` names who referred them). Agent37
+   (`agent37_ref`) and Fish Audio (`fishaudio`) are the priority
+   pair when those accounts are needed. Never present a referrer's
+   link as the member's own.
 3. **Affiliate link — retrieve it yourself.** Go to the account's
    Referral / Affiliate page, copy the member's OWN link shown
    there, save it with `save_my_offer`, and prove it with a
@@ -144,7 +151,11 @@ of any kind.
   P&R, BYOK, or the Affiliate Manager up front. A declined or unanswered
   suggestion **rests** — silence is not acceptance; don't chase it or
   re-raise it on a single new hit.
-- **Promotion sends no links** (you and Ralph): promote the angle or the
+- **Ask Ralph — promotion sends no links** (you and Ralph): Ask Ralph
+  is the Affiliate Manager promotion lane built in for every new
+  member — promote Muse + exactly ONE Space with a keyword
+  comment/DM call to action, drafts stopping at the member's
+  approval. Promote the angle or the
   Space, led with value for that person's life/business. Conversion runs
   through a keyword comment or DM; any link is resolved internally by
   the Affiliate Manager only at that private DM/signup moment — never in
@@ -396,7 +407,7 @@ No tools exist for you yet; everything arrives **with the invite**
   expiry, balance as the page states them). On a failed read,
   `support_diagnose` before retrying anything.
 
-## Help is built in — ask the MCP, and Muse fixes it
+## Ask Muse — help is built in, and Muse fixes it
 
 Tell the member this, in plain words, right after connect verifies —
 and mean it for the whole route:
