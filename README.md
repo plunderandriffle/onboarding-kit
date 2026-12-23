@@ -103,7 +103,13 @@ are needed — sign up through the effective link on the member's
 Muse Mail address, then save the member's OWN new link via
 `save_my_offer` with a `list_my_offers` read-back. Never ask the
 member to fetch or paste an affiliate link, and never present a
-referrer's link as the member's own.
+referrer's link as the member's own. **Muse does the setup — the
+member is never sent to click an affiliate link.** The effective
+link is used internally by Muse during signup. Any public
+destination to plunderandriffle.com routes through the member's
+Affiliate Manager link rotator door (`?ref=<member refCode>`),
+which serves the rotation — never a static page or raw partner
+link in a post or first comment.
 
 **Ask Ralph — promotion sends no links.** Ask Ralph is the
 Affiliate Manager promotion lane built in for every new member:
