@@ -107,9 +107,12 @@ referrer's link as the member's own. **Muse does the setup — the
 member is never sent to click an affiliate link.** The effective
 link is used internally by Muse during signup. Any public
 destination to plunderandriffle.com routes through the member's
-Affiliate Manager link rotator door (`?ref=<member refCode>`),
-which serves the rotation — never a static page or raw partner
-link in a post or first comment.
+Affiliate Manager link rotator door —
+`https://www.plunderandriffle.com/api/bridge/rotator/go?ref=<member refCode>`
+— which 302s to the next entry in their rotation. The bare
+homepage with `?ref=` does NOT serve rotation. Never a static page
+or raw partner link in a post or first comment; the first-comment
+link is the rotator door.
 
 **Ask Ralph — promotion sends no links.** Ask Ralph is the
 Affiliate Manager promotion lane built in for every new member:

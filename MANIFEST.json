@@ -5,8 +5,8 @@
       "sha256": "b15156c80186baa1840ec02c7faa7aeb0cd225ce585d0bde827099ba800a43ff"
     },
     "README.md": {
-      "bytes": 12547,
-      "sha256": "d8737dfb73896eff1adb65fa05e5ca19136526a684708d9aaafd4ab91c693274"
+      "bytes": 12724,
+      "sha256": "f3915a0f72e2ae564f0e63b040169c5ca782ba5501d02e6401b348693a121663"
     },
     "SPACE-ONBOARDING-REGISTRY.md": {
       "bytes": 31305,
@@ -41,7 +41,7 @@
       "sha256": "7b075065b689147c2c771a8a5f4cf9f36b63419cab274f9be3061110163482a1"
     }
   },
-  "generated": "2026-12-23T02:51:27.448143+00:00",
+  "generated": "2026-12-23T02:53:32.382786+00:00",
   "note": "sha256 + byte size for every file in this repo except MANIFEST.json itself. Recompute and compare before relying on a copy.",
   "repo": "plunderandriffle/onboarding-kit"
 }
